@@ -1,0 +1,16 @@
+torch
+transformers
+accelerate
+bitsandbytes
+datasets
+sentencepiece
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+tqdm
+jupyter
+ipykernel
+pytest
+python-dotenv

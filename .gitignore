@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+results/figures/
+*.pt
+*.safetensors
+.ipynb_checkpoints/
+.DS_Store
+results/**/*.pkl
