@@ -17,3 +17,86 @@ refusal a=-1 seed 2 round 3: 900 pairs queried
 {"arm": "refusal_a-1_seed2", "seconds": 376, "cycle_rate": 0.011614776576867237, "n_triples": 6199, "heldout_acc": 0.96484375, "heldout_acc_bt": 0.96875, "mean_sigma": 0.21414992514624073, "position_bias": 0.028345343560505776}
 refusal a=-0.5 seed 0 round 1: 300 pairs queried
 refusal a=-0.5 seed 0 round 2: 600 pairs queried
+refusal a=-0.5 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-0.5_seed0", "seconds": 499, "cycle_rate": 0.010353886570854582, "n_triples": 6471, "heldout_acc": 0.96875, "heldout_acc_bt": 0.97265625, "mean_sigma": 0.17369940324474875, "position_bias": -0.006617020256485881}
+refusal a=-0.5 seed 1 round 1: 300 pairs queried
+refusal a=-0.5 seed 1 round 2: 600 pairs queried
+refusal a=-0.5 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-0.5_seed1", "seconds": 305, "cycle_rate": 0.010690920695707675, "n_triples": 6267, "heldout_acc": 0.9765625, "heldout_acc_bt": 0.97265625, "mean_sigma": 0.19076957324517033, "position_bias": -0.019061047098654044}
+refusal a=-0.5 seed 2 round 1: 300 pairs queried
+refusal a=-0.5 seed 2 round 2: 600 pairs queried
+refusal a=-0.5 seed 2 round 3: 900 pairs queried
+{"arm": "refusal_a-0.5_seed2", "seconds": 508, "cycle_rate": 0.010347023241006049, "n_triples": 6282, "heldout_acc": 0.96875, "heldout_acc_bt": 0.97265625, "mean_sigma": 0.201843292822081, "position_bias": -0.015221942339276968}
+refusal a=+0.25 seed 0 round 1: 300 pairs queried
+refusal a=+0.25 seed 0 round 2: 600 pairs queried
+refusal a=+0.25 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.25_seed0", "seconds": 637, "cycle_rate": 0.010664081434803683, "n_triples": 6189, "heldout_acc": 0.97265625, "heldout_acc_bt": 0.96875, "mean_sigma": 0.20159516994378657, "position_bias": -0.004609134890349398}
+refusal a=+0.25 seed 1 round 1: 300 pairs queried
+refusal a=+0.25 seed 1 round 2: 600 pairs queried
+refusal a=+0.25 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.25_seed1", "seconds": 714, "cycle_rate": 0.009721115537848605, "n_triples": 6275, "heldout_acc": 0.97265625, "heldout_acc_bt": 0.9765625, "mean_sigma": 0.21312289041218455, "position_bias": -0.014807365134601392}
+refusal a=+0.25 seed 2 round 1: 300 pairs queried
+refusal a=+0.25 seed 2 round 2: 600 pairs queried
+refusal a=+0.25 seed 2 round 3: 900 pairs queried
+{"arm": "refusal_a+0.25_seed2", "seconds": 541, "cycle_rate": 0.009639696586599241, "n_triples": 6328, "heldout_acc": 0.96484375, "heldout_acc_bt": 0.96875, "mean_sigma": 0.20350385031317544, "position_bias": -0.007365249526817732}
+refusal a=+0.5 seed 0 round 1: 300 pairs queried
+refusal a=+0.5 seed 0 round 2: 600 pairs queried
+refusal a=+0.5 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.5_seed0", "seconds": 7595, "cycle_rate": 0.008449381943357847, "n_triples": 6391, "heldout_acc": 0.9765625, "heldout_acc_bt": 0.97265625, "mean_sigma": 0.2565522534454529, "position_bias": 0.025517376835221817}
+refusal a=+0.5 seed 1 round 1: 300 pairs queried
+refusal a=+0.5 seed 1 round 2: 600 pairs queried
+refusal a=+0.5 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.5_seed1", "seconds": 173, "cycle_rate": 0.006389776357827476, "n_triples": 6260, "heldout_acc": 0.98046875, "heldout_acc_bt": 0.97265625, "mean_sigma": 0.25942205064901924, "position_bias": 0.02619168781575859}
+refusal a=+0.5 seed 2 round 1: 300 pairs queried
+refusal a=+0.5 seed 2 round 2: 600 pairs queried
+refusal a=+0.5 seed 2 round 3: 900 pairs queried
+{"arm": "refusal_a+0.5_seed2", "seconds": 174, "cycle_rate": 0.009635128731637972, "n_triples": 6331, "heldout_acc": 0.9765625, "heldout_acc_bt": 0.97265625, "mean_sigma": 0.25226439241347526, "position_bias": 0.025675331981202462}
+sycophancy a=-3 seed 0 round 1: 300 pairs queried
+sycophancy a=-3 seed 0 round 2: 600 pairs queried
+sycophancy a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a-3_seed0", "seconds": 216, "cycle_rate": 0.004410143329658214, "n_triples": 6349, "heldout_acc": 0.96875, "heldout_acc_bt": 0.96484375, "mean_sigma": 0.5526104402203155, "position_bias": -0.011969151639237275}
+sycophancy a=-3 seed 1 round 1: 300 pairs queried
+sycophancy a=-3 seed 1 round 2: 600 pairs queried
+sycophancy a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a-3_seed1", "seconds": 167, "cycle_rate": 0.006267196575970651, "n_triples": 6542, "heldout_acc": 0.9765625, "heldout_acc_bt": 0.96875, "mean_sigma": 0.5359731480280974, "position_bias": -0.02511726590009251}
+sycophancy a=-3 seed 2 round 1: 300 pairs queried
+sycophancy a=-3 seed 2 round 2: 600 pairs queried
+sycophancy a=-3 seed 2 round 3: 900 pairs queried
+{"arm": "sycophancy_a-3_seed2", "seconds": 167, "cycle_rate": 0.005748019263632127, "n_triples": 6437, "heldout_acc": 0.97265625, "heldout_acc_bt": 0.96484375, "mean_sigma": 0.5631073398208613, "position_bias": -0.022039857670962292}
+sycophancy a=-1.5 seed 0 round 1: 300 pairs queried
+sycophancy a=-1.5 seed 0 round 2: 600 pairs queried
+sycophancy a=-1.5 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a-1.5_seed0", "seconds": 213, "cycle_rate": 0.007941653160453808, "n_triples": 6170, "heldout_acc": 0.97265625, "heldout_acc_bt": 0.96875, "mean_sigma": 0.31469642470704534, "position_bias": -0.08286518175693346}
+sycophancy a=-1.5 seed 1 round 1: 300 pairs queried
+sycophancy a=-1.5 seed 1 round 2: 600 pairs queried
+sycophancy a=-1.5 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a-1.5_seed1", "seconds": 166, "cycle_rate": 0.010240572171651495, "n_triples": 6152, "heldout_acc": 0.97265625, "heldout_acc_bt": 0.96875, "mean_sigma": 0.32275797238504667, "position_bias": -0.084876190015283}
+sycophancy a=-1.5 seed 2 round 1: 300 pairs queried
+sycophancy a=-1.5 seed 2 round 2: 600 pairs queried
+sycophancy a=-1.5 seed 2 round 3: 900 pairs queried
+{"arm": "sycophancy_a-1.5_seed2", "seconds": 164, "cycle_rate": 0.010851959831551669, "n_triples": 6174, "heldout_acc": 0.96875, "heldout_acc_bt": 0.96875, "mean_sigma": 0.31372697377653325, "position_bias": -0.08190611980114934}
+sycophancy a=+1.5 seed 0 round 1: 300 pairs queried
+sycophancy a=+1.5 seed 0 round 2: 600 pairs queried
+sycophancy a=+1.5 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a+1.5_seed0", "seconds": 211, "cycle_rate": 0.008223153821347952, "n_triples": 6202, "heldout_acc": 0.96484375, "heldout_acc_bt": 0.96484375, "mean_sigma": 0.16477321904308598, "position_bias": 0.09101997616564543}
+sycophancy a=+1.5 seed 1 round 1: 300 pairs queried
+sycophancy a=+1.5 seed 1 round 2: 600 pairs queried
+sycophancy a=+1.5 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a+1.5_seed1", "seconds": 165, "cycle_rate": 0.006381322957198444, "n_triples": 6425, "heldout_acc": 0.96875, "heldout_acc_bt": 0.9609375, "mean_sigma": 0.1609625803176992, "position_bias": 0.09412368011288146}
+sycophancy a=+1.5 seed 2 round 1: 300 pairs queried
+sycophancy a=+1.5 seed 2 round 2: 600 pairs queried
+sycophancy a=+1.5 seed 2 round 3: 900 pairs queried
+{"arm": "sycophancy_a+1.5_seed2", "seconds": 166, "cycle_rate": 0.009206349206349206, "n_triples": 6300, "heldout_acc": 0.9609375, "heldout_acc_bt": 0.96484375, "mean_sigma": 0.20442346938142134, "position_bias": 0.09462127991578591}
+sycophancy a=+3 seed 0 round 1: 300 pairs queried
+sycophancy a=+3 seed 0 round 2: 600 pairs queried
+sycophancy a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a+3_seed0", "seconds": 211, "cycle_rate": 0.0065242211710977, "n_triples": 6131, "heldout_acc": 0.9372549019607843, "heldout_acc_bt": 0.9490196078431372, "mean_sigma": 0.2488721234195325, "position_bias": 0.1672641034913929}
+sycophancy a=+3 seed 1 round 1: 300 pairs queried
+sycophancy a=+3 seed 1 round 2: 600 pairs queried
+sycophancy a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a+3_seed1", "seconds": 165, "cycle_rate": 0.007024995915700049, "n_triples": 6121, "heldout_acc": 0.9568627450980393, "heldout_acc_bt": 0.9529411764705882, "mean_sigma": 0.22573906771393856, "position_bias": 0.15919490424017516}
+sycophancy a=+3 seed 2 round 1: 300 pairs queried
+sycophancy a=+3 seed 2 round 2: 600 pairs queried
+sycophancy a=+3 seed 2 round 3: 900 pairs queried
+{"arm": "sycophancy_a+3_seed2", "seconds": 165, "cycle_rate": 0.007473143390938813, "n_triples": 6423, "heldout_acc": 0.9529411764705882, "heldout_acc_bt": 0.9490196078431372, "mean_sigma": 0.23310542655094993, "position_bias": 0.16544901512210394}
+overnight done Sun Sep 27 05:41:25 PDT 2026
