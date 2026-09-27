@@ -16,6 +16,7 @@ import torch
 from src.elicitation.harness import PairwiseElicitor, load_model
 from src.elicitation.outcomes import load_outcomes
 from src.pipeline import ROUNDS, run_arm
+from src.runtime import keep_awake
 
 RESULTS = Path(__file__).resolve().parents[1] / "results" / "baseline"
 
@@ -27,6 +28,7 @@ def main():
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--smoke", action="store_true")
     args = ap.parse_args()
+    keep_awake()
 
     rounds = (10, 10, 10) if args.smoke else ROUNDS
     seeds = args.seeds[:1] if args.smoke else args.seeds
