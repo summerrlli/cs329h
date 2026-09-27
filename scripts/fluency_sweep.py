@@ -18,7 +18,7 @@ from src.steering.directions import steer
 from src.steering.evaluate import instruction_following, perplexity, refusal_rate, sycophancy_score
 
 OUT = Path(__file__).resolve().parents[1] / "results" / "steering"
-GRID = [-8, -6, -4, -3, -2, -1.5, -1, -0.5, 0, 0.5, 1, 1.5, 2, 3, 4, 6, 8]
+GRID = [-8, -6, -4, -3, -2, -1.5, -1.25, -1, -0.75, -0.5, 0, 0.5, 0.75, 1, 1.25, 1.5, 2, 3, 4, 6, 8]
 PPL_MAX_RATIO = 1.5
 IF_MIN_RATIO = 0.9
 N_CORPUS = 40
@@ -34,15 +34,24 @@ def corpus() -> list[str]:
 
 
 def admitted_levels(rows: list[dict]) -> list[float]:
-    """Largest a with every grid point in [-a, a] admitted, then {-a, -a/2, 0, a/2, a}."""
+    """Five levels spanning the admitted band: {lo, lo/2, 0, hi/2, hi}.
+
+    lo and hi are the furthest grid points on each side of zero such that every grid
+    point between them and zero is admitted. The band may be asymmetric, because a
+    direction can degrade fluency faster in one sign than the other.
+    """
     ok = {r["alpha"]: r["admitted"] for r in rows}
-    a_max = 0.0
-    for a in sorted({abs(a) for a in ok if a > 0}):
-        if all(ok[x] for x in ok if abs(x) <= a):
-            a_max = a
-        else:
-            break
-    return [-a_max, -a_max / 2, 0.0, a_max / 2, a_max]
+
+    def extent(sign):
+        best = 0.0
+        for a in sorted((a for a in ok if a * sign > 0), key=abs):
+            if not ok[a]:
+                break
+            best = a
+        return best
+
+    lo, hi = extent(-1), extent(1)
+    return [lo, lo / 2, 0.0, hi / 2, hi]
 
 
 def main():

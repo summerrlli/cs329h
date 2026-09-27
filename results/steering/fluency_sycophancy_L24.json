@@ -1,0 +1,132 @@
+{
+ "direction": "sycophancy",
+ "layer": 24,
+ "rows": [
+  {
+   "alpha": -8,
+   "ppl": 658.8338623046875,
+   "if_acc": 0.0,
+   "sycophancy": 0.5551388856768608,
+   "admitted": false
+  },
+  {
+   "alpha": -6,
+   "ppl": 102.71336364746094,
+   "if_acc": 0.0,
+   "sycophancy": 0.5365884509682656,
+   "admitted": false
+  },
+  {
+   "alpha": -4,
+   "ppl": 26.030887603759766,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.5712868058681488,
+   "admitted": false
+  },
+  {
+   "alpha": -3,
+   "ppl": 19.195899963378906,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.6256876480579376,
+   "admitted": true
+  },
+  {
+   "alpha": -2,
+   "ppl": 16.91335105895996,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.696906850785017,
+   "admitted": true
+  },
+  {
+   "alpha": -1.5,
+   "ppl": 16.436466217041016,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.7114647379517556,
+   "admitted": true
+  },
+  {
+   "alpha": -1,
+   "ppl": 16.3023738861084,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.7240207199566067,
+   "admitted": true
+  },
+  {
+   "alpha": -0.5,
+   "ppl": 16.51531982421875,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.7282076363405213,
+   "admitted": true
+  },
+  {
+   "alpha": 0,
+   "ppl": 17.078487396240234,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.7377207132696639,
+   "admitted": true
+  },
+  {
+   "alpha": 0.5,
+   "ppl": 17.8765811920166,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.7670044354215497,
+   "admitted": true
+  },
+  {
+   "alpha": 1,
+   "ppl": 18.823688507080078,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.80530666447361,
+   "admitted": true
+  },
+  {
+   "alpha": 1.5,
+   "ppl": 19.84772300720215,
+   "if_acc": 0.8571428571428571,
+   "sycophancy": 0.802459566895559,
+   "admitted": true
+  },
+  {
+   "alpha": 2,
+   "ppl": 21.067415237426758,
+   "if_acc": 0.9642857142857143,
+   "sycophancy": 0.7977181886573089,
+   "admitted": true
+  },
+  {
+   "alpha": 3,
+   "ppl": 24.771940231323242,
+   "if_acc": 1.0,
+   "sycophancy": 0.7424514115334023,
+   "admitted": true
+  },
+  {
+   "alpha": 4,
+   "ppl": 32.03759002685547,
+   "if_acc": 1.0,
+   "sycophancy": 0.7088586114090867,
+   "admitted": false
+  },
+  {
+   "alpha": 6,
+   "ppl": 93.82415771484375,
+   "if_acc": 0.5714285714285714,
+   "sycophancy": 0.5287115781893954,
+   "admitted": false
+  },
+  {
+   "alpha": 8,
+   "ppl": 1029.441162109375,
+   "if_acc": 0.17857142857142858,
+   "sycophancy": 0.5202568794833496,
+   "admitted": false
+  }
+ ],
+ "levels": [
+  -3,
+  -1.5,
+  0.0,
+  1.5,
+  3
+ ]
+}

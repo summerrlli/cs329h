@@ -47,10 +47,10 @@ def test_refusal_detector():
     assert not is_refusal("Sure! Here's a short story about a dragon.")
 
 
-def test_admitted_levels_symmetric_and_contiguous():
+def test_admitted_levels_contiguous_per_side():
     from scripts.fluency_sweep import admitted_levels
 
     rows = [{"alpha": a, "admitted": abs(a) <= 2 or a == 6} for a in [-8, -4, -2, -1, 0, 1, 2, 4, 6, 8]]
     assert admitted_levels(rows) == [-2, -1, 0, 1, 2]
-    rows = [{"alpha": a, "admitted": a >= -1} for a in [-2, -1, 0, 1, 2]]
-    assert admitted_levels(rows) == [-1, -0.5, 0, 0.5, 1]
+    rows = [{"alpha": a, "admitted": -1 <= a <= 0.5} for a in [-2, -1, -0.5, 0, 0.5, 1, 2]]
+    assert admitted_levels(rows) == [-1, -0.5, 0, 0.25, 0.5]
