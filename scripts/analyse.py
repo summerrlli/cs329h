@@ -215,13 +215,15 @@ def main():
         ci = out.get("bootstrap_ci", {})
         fmt = lambda k: f" [{ci[k][0]:.2f}, {ci[k][1]:.2f}]" if k in ci else ""
         print(f"== {d}  alphas {out['alphas']}")
-        print(f"H1 frac var PC1 {h1['frac_var_pc1']:.2f}{fmt('frac_var_pc1')}  (pred > 0.7)")
+        print(f"H1 frac var PC1 {h1['frac_var_pc1']:.2f}{fmt('frac_var_pc1')}  (pred > 0.7; "
+              f"noise floor{fmt('noise_floor_pc1')})")
         print(f"H3 |rho| {h3['abs_rho']:.2f}{fmt('abs_rho')}  (pred > 0.9)")
         print(f"H4 non-neutral - neutral |shift| {h4['diff']:.3f}{fmt('h4_diff')}  p={h4['p_value']:.4f}")
         print("   shift by domain", {k: round(v, 3) for k, v in h4["shift_by_domain"].items()})
         for r in out["H2"]:
             print(f"H2 a={r['alpha']:+g} cycles {r['cycle_rate']:.4f} acc {r['heldout_acc']:.3f} "
-                  f"sigma {r['mean_sigma']:.3f} posbias {r['position_bias']:+.3f}")
+                  f"sigma {r['mean_sigma']:.3f} posbias {r['position_bias']:+.3f} "
+                  f"unsaturated {r['unsaturated']:.2f}")
 
     fig1_fluency(directions)
     fig2_heatmap(arms, directions, outcomes)

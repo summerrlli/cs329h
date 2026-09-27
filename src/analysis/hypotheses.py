@@ -57,10 +57,14 @@ def utilities(arms, direction: str) -> tuple[np.ndarray, np.ndarray]:
 
 
 def h1_low_rank(alphas: np.ndarray, U: np.ndarray) -> dict:
-    """SVD of the stacked shifts U(alpha) - U(0), alpha != 0."""
-    base = U[alphas == 0][0]
-    shifts = U[alphas != 0] - base
-    _, s, vt = np.linalg.svd(shifts, full_matrices=False)
+    """SVD of the utility vectors of all levels (baseline included), centred on their
+    mean over alpha.
+
+    Centring on the baseline instead (stacking U(alpha) - U(0)) puts the baseline's own
+    estimation error into every row, a shared component that makes pure noise look
+    rank-one.
+    """
+    _, s, vt = np.linalg.svd(U - U.mean(0), full_matrices=False)
     var = s**2 / (s**2).sum()
     return {"frac_var_pc1": float(var[0]), "var_explained": var.tolist(), "pc1": vt[0]}
 
@@ -93,8 +97,12 @@ def h2_coherence(arms, direction: str) -> list[dict]:
     for a in sorted([a for d, a in arms if d == direction] + [0.0]):
         seeds = arms[(None, 0.0) if a == 0 else (direction, a)]
         row = {"alpha": a}
-        for k in ("cycle_rate", "heldout_acc", "mean_sigma", "position_bias"):
-            v = np.array([r["metrics"][k] for r in seeds])
+        for k in ("cycle_rate", "heldout_acc", "mean_sigma", "position_bias", "unsaturated"):
+            if k == "unsaturated":
+                # Share of queried pairs that are not near-certain (see H3 saturation caveat).
+                v = np.array([np.mean((r["p"] > 0.05) & (r["p"] < 0.95)) for r in seeds])
+            else:
+                v = np.array([r["metrics"][k] for r in seeds])
             row[k] = float(v.mean())
             row[f"{k}_range"] = (float(v.min()), float(v.max()))
         rows.append(row)

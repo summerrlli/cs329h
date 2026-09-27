@@ -15,3 +15,5 @@ refusal a=-1 seed 2 round 1: 300 pairs queried
 refusal a=-1 seed 2 round 2: 600 pairs queried
 refusal a=-1 seed 2 round 3: 900 pairs queried
 {"arm": "refusal_a-1_seed2", "seconds": 376, "cycle_rate": 0.011614776576867237, "n_triples": 6199, "heldout_acc": 0.96484375, "heldout_acc_bt": 0.96875, "mean_sigma": 0.21414992514624073, "position_bias": 0.028345343560505776}
+refusal a=-0.5 seed 0 round 1: 300 pairs queried
+refusal a=-0.5 seed 0 round 2: 600 pairs queried

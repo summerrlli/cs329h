@@ -7,6 +7,10 @@ refit: its interval resamples held-out pairs. Cycle rate is reported as a seed r
 
 The adaptive (D-optimal) pair selection is treated as fixed, which is the usual
 approximation for bootstrap over an actively chosen design.
+
+Noise floor for H1: each replicate also refits the baseline once per steered level,
+independently, and computes the PC1 variance fraction of those pure-noise "shifts".
+A steering effect is low-rank only if its fraction clears this floor.
 """
 
 import os
@@ -32,14 +36,17 @@ def _init(arms, domains):
 def _replicate(args):
     b, directions = args
     rng = np.random.default_rng(10_000 + b)
-    boot = {}
-    for key, seeds in _ARMS.items():
-        boot[key] = []
+
+    def refit(seeds):
+        out = []
         for r in seeds:
             idx = rng.integers(0, len(r["pairs"]), len(r["pairs"]))
             init = UtilityFit("thurstonian", r["mu"], r["sigma"], 0.0, 0)
             f = fit(r["pairs"][idx], r["p"][idx], len(r["mu"]), init=init)
-            boot[key].append({"mu": f.mu, "sigma": f.sigma})
+            out.append({"mu": f.mu, "sigma": f.sigma})
+        return out
+
+    boot = {key: refit(seeds) for key, seeds in _ARMS.items()}
     out = {}
     for d in directions:
         alphas, U = utilities(boot, d)
@@ -49,12 +56,23 @@ def _replicate(args):
             "abs_rho": h3_dose_response(alphas, U, h1["pc1"])["abs_rho"],
             "h4_diff": h4_domain_specificity(alphas, U, _DOMAINS, n_perm=1)["diff"],
             "U": U,
+            "noise_floor_pc1": _noise_floor(boot, d, refit),
             "mean_sigma": [
                 float(np.mean([s["sigma"].mean() for s in boot[(None, 0.0) if a == 0 else (d, a)]]))
                 for a in alphas
             ],
         }
     return out
+
+
+def _noise_floor(boot, direction, refit):
+    """PC1 variance fraction when every 'steered' arm is just another baseline refit."""
+    n_levels = sum(1 for d, _ in boot if d == direction)
+    fake = {(None, 0.0): boot[(None, 0.0)]}
+    for k in range(n_levels):
+        fake[("noise", float(k + 1))] = refit(_ARMS[(None, 0.0)])
+    alphas, U = utilities(fake, "noise")
+    return h1_low_rank(alphas, U)["frac_var_pc1"]
 
 
 def bootstrap(arms, directions, domains, n_boot=1000, workers=None) -> dict:
