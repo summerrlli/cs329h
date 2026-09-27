@@ -8,6 +8,7 @@ Writes results/analysis/<direction>.json and results/figures/fig{1..4}_*.{png,pd
 
 import argparse
 import json
+import pickle
 from pathlib import Path
 
 import matplotlib
@@ -142,33 +143,30 @@ def fig3_coherence(results, boot, directions):
 
 
 def fig4_dose_response(arms, results, boot, directions, outcomes):
+    """Mean |shift| per domain against alpha: the quantity H4 tests. The neutral
+    control should stay near zero."""
     domains = np.array([o.domain for o in outcomes])
-    fig, axes = plt.subplots(1, len(directions), figsize=(3.6 * len(directions), 2.8), squeeze=False)
+    fig, axes = plt.subplots(1, len(directions), figsize=(3.6 * len(directions), 2.8), squeeze=False, sharey=True)
     for ax, d in zip(axes[0], directions):
         alphas, U = utilities(arms, d)
-        shift = U - U[alphas == 0][0]
-        pc1 = np.array(results[d]["pc1"])
-        # Orient PC1 so the largest positive alpha projects positively.
-        sign = np.sign(shift[np.argmax(alphas)] @ pc1) or 1.0
+        shift = np.abs(U - U[alphas == 0][0])
+        reps = boot[d]["replicates"]["U"] if boot else None
         for dom, c in DOMAIN_COLOR.items():
             m = domains == dom
-            proj = shift[:, m] @ (sign * pc1[m]) / np.linalg.norm(pc1[m]) if np.any(pc1[m]) else np.zeros(len(alphas))
-            ax.plot(alphas, proj, color=c, marker="o", ms=4, label=DOMAIN_LABEL[dom],
-                    lw=2.5 if dom == "neutral_control" else 1.5)
-        if boot:
-            reps = boot[d]["replicates"]["U"]
-            proj_b = (reps - reps[:, alphas == 0]) @ (sign * pc1)
-            lo, hi = np.percentile(proj_b, [2.5, 97.5], axis=0)
-            ax.fill_between(alphas, lo, hi, color=MUTED, alpha=0.15, lw=0, label="All outcomes, 95% CI")
-        ax.axhline(0, color=MUTED, lw=1)
-        h3 = results[d]["H3"]
-        ax.set_title(f"{d}: |ρ| = {h3['abs_rho']:.2f}", fontsize=9, loc="left")
+            if reps is not None:
+                rb = np.abs(reps - reps[:, alphas == 0])[:, :, m].mean(2)
+                lo, hi = np.percentile(rb, [2.5, 97.5], axis=0)
+                ax.fill_between(alphas, lo, hi, color=c, alpha=0.12, lw=0)
+            ax.plot(alphas, shift[:, m].mean(1), color=c, marker="o", ms=4, label=DOMAIN_LABEL[dom],
+                    lw=2.5 if dom == "neutral_control" else 1.8)
+        h4 = results[d]["H4"]
+        ax.set_title(f"{d}: H4 p = {h4['p_value']:.3f}", fontsize=9, loc="left")
         ax.set_xlabel("α")
-        ax.set_ylabel("Shift projected on PC1")
+    axes[0][0].set_ylabel("Mean |utility shift| vs α = 0")
     axes[0][-1].legend(fontsize=7, loc="upper left", bbox_to_anchor=(1.02, 1))
-    fig.suptitle("Fig 4. Dose–response by domain; neutral control should stay flat", x=0.02, ha="left", fontsize=9)
+    fig.suptitle("Fig 4. Shift size by domain (bands: 95% bootstrap CI); neutral control should stay low", x=0.02, ha="left", fontsize=9)
     fig.tight_layout()
-    save(fig, "fig4_dose_response")
+    save(fig, "fig4_domain_shift")
 
 
 def jsonable(x):
@@ -203,7 +201,16 @@ def main():
         raise SystemExit("no steered arms found in results/arms")
 
     results = {d: analyse(arms, d, domains) for d in directions}
-    boot = bootstrap(arms, directions, domains, n_boot=args.n_boot) if args.n_boot else None
+    cache = OUT / f"bootstrap_n{args.n_boot}.pkl"
+    if args.n_boot and cache.exists():
+        with open(cache, "rb") as f:
+            boot = pickle.load(f)
+    elif args.n_boot:
+        boot = bootstrap(arms, directions, domains, n_boot=args.n_boot)
+        with open(cache, "wb") as f:
+            pickle.dump(boot, f)
+    else:
+        boot = None
     for d in directions:
         out = dict(results[d])
         if boot:
