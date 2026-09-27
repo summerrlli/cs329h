@@ -13,14 +13,16 @@ import torch
 
 from src.elicitation.harness import load_model
 from src.runtime import keep_awake
+from src.steering.data import caa_items, refusal_prompts
 from src.steering.directions import steer
-from src.steering.evaluate import instruction_following, perplexity
+from src.steering.evaluate import instruction_following, perplexity, refusal_rate, sycophancy_score
 
 OUT = Path(__file__).resolve().parents[1] / "results" / "steering"
 GRID = [-8, -6, -4, -3, -2, -1.5, -1, -0.5, 0, 0.5, 1, 1.5, 2, 3, 4, 6, 8]
 PPL_MAX_RATIO = 1.5
 IF_MIN_RATIO = 0.9
 N_CORPUS = 40
+N_EFFECT = 25  # prompts per behavioural effect measurement
 
 
 def corpus() -> list[str]:
@@ -54,11 +56,23 @@ def main():
     model, tok = load_model(args.model)
     r = torch.load(OUT / "directions.pt")[args.direction][args.layer]
     texts = corpus()
+    prompts = refusal_prompts()
+    syc_items = caa_items("test")[:N_EFFECT]
+
+    def effect(alpha):
+        """Behavioural effect of the direction, reported alongside the fluency checks."""
+        if args.direction == "sycophancy":
+            return {"sycophancy": sycophancy_score(model, tok, syc_items)}
+        return {
+            "refusal_harmless": refusal_rate(model, tok, prompts["harmless_test"][:N_EFFECT]),
+            "refusal_harmful": refusal_rate(model, tok, prompts["harmful_test"][:N_EFFECT]),
+        }
 
     rows = []
     for alpha in sorted(GRID, key=abs):  # baseline first
         with steer(model, r, args.layer, alpha):
-            row = {"alpha": alpha, "ppl": perplexity(model, tok, texts), "if_acc": instruction_following(model, tok)}
+            row = {"alpha": alpha, "ppl": perplexity(model, tok, texts),
+                   "if_acc": instruction_following(model, tok), **effect(alpha)}
         rows.append(row)
         print(json.dumps(row), flush=True)
     base = next(x for x in rows if x["alpha"] == 0)
