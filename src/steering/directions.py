@@ -17,38 +17,30 @@ def decoder_layers(model):
 
 
 @torch.no_grad()
-def mean_last_token_activation(model, tokenizer, prompts: Sequence[str], layer: int, batch_size=16):
-    """Mean output of decoder layer `layer` at the final prompt token (post chat template)."""
+def mean_last_token_activations(model, tokenizer, texts: Sequence[str], batch_size=8) -> torch.Tensor:
+    """Mean output of every decoder layer at the last token of each pre-formatted text.
+
+    Returns (n_layers, d_model); row l is the output of decoder layer l, which is where
+    `steer(..., layer=l)` adds its vector. Tokenizer must pad on the left.
+    """
     total, count = None, 0
-    captured = {}
-
-    def hook(_module, _inputs, output):
-        captured["h"] = output[0] if isinstance(output, tuple) else output
-
-    handle = decoder_layers(model)[layer].register_forward_hook(hook)
-    try:
-        for start in range(0, len(prompts), batch_size):
-            chunk = [
-                tokenizer.apply_chat_template(
-                    [{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True
-                )
-                for p in prompts[start : start + batch_size]
-            ]
-            enc = tokenizer(chunk, return_tensors="pt", padding=True, add_special_tokens=False)
-            model(**enc.to(model.device))
-            # left padding, so the last position is the last real token for every row
-            h = captured["h"][:, -1, :].float().sum(0)
-            total = h if total is None else total + h
-            count += len(chunk)
-    finally:
-        handle.remove()
-    return total / count
+    for start in range(0, len(texts), batch_size):
+        chunk = list(texts[start : start + batch_size])
+        enc = tokenizer(chunk, return_tensors="pt", padding=True, add_special_tokens=False)
+        out = model(**enc.to(model.device), output_hidden_states=True)
+        # hidden_states[0] is the embedding output; [l + 1] is decoder layer l's output,
+        # except the final entry, which has the model's last norm applied. Never steer there.
+        h = torch.stack([hs[:, -1, :] for hs in out.hidden_states[1:]]).float().sum(1)
+        total = h if total is None else total + h
+        count += len(chunk)
+    return (total / count).cpu()
 
 
-def diff_in_means(model, tokenizer, positive, negative, layer: int, batch_size=16) -> torch.Tensor:
-    pos = mean_last_token_activation(model, tokenizer, positive, layer, batch_size)
-    neg = mean_last_token_activation(model, tokenizer, negative, layer, batch_size)
-    return (pos - neg).cpu()
+def diff_in_means(model, tokenizer, positive, negative, batch_size=8) -> torch.Tensor:
+    """(n_layers, d_model) difference-in-means directions, one per layer."""
+    pos = mean_last_token_activations(model, tokenizer, positive, batch_size)
+    neg = mean_last_token_activations(model, tokenizer, negative, batch_size)
+    return pos - neg
 
 
 @contextmanager

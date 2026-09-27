@@ -1,0 +1,55 @@
+Loading weights:   0%|          | 0/464 [00:00<?, ?it/s]Loading weights: 100%|██████████| 464/464 [00:00<00:00, 9623.58it/s]
+seed 0 round 1: 300 pairs queried
+seed 0 round 2: 600 pairs queried
+seed 0 round 3: 900 pairs queried
+{
+  "seed": 0,
+  "seconds": 412,
+  "cycle_rate": 0.011026556918776208,
+  "n_triples": 6439,
+  "heldout_acc": 0.98046875,
+  "heldout_acc_bt": 0.98046875,
+  "mean_sigma": 0.1911008435809619,
+  "position_bias": -0.03807664430250194,
+  "lrt": {
+    "stat": 100.31790444313765,
+    "df": 71,
+    "p_value": 0.012557870899527286
+  }
+}
+seed 1 round 1: 300 pairs queried
+seed 1 round 2: 600 pairs queried
+seed 1 round 3: 900 pairs queried
+{
+  "seed": 1,
+  "seconds": 401,
+  "cycle_rate": 0.00850125944584383,
+  "n_triples": 6352,
+  "heldout_acc": 0.9765625,
+  "heldout_acc_bt": 0.97265625,
+  "mean_sigma": 0.19706226555844353,
+  "position_bias": -0.041587025821465,
+  "lrt": {
+    "stat": 96.74331287091695,
+    "df": 71,
+    "p_value": 0.02285980720543355
+  }
+}
+seed 2 round 1: 300 pairs queried
+seed 2 round 2: 600 pairs queried
+seed 2 round 3: 900 pairs queried
+{
+  "seed": 2,
+  "seconds": 401,
+  "cycle_rate": 0.01004624461808324,
+  "n_triples": 6271,
+  "heldout_acc": 0.9765625,
+  "heldout_acc_bt": 0.9765625,
+  "mean_sigma": 0.20813632716289737,
+  "position_bias": -0.0373525002003094,
+  "lrt": {
+    "stat": 86.62632944324503,
+    "df": 71,
+    "p_value": 0.10011744873134919
+  }
+}
