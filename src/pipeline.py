@@ -20,7 +20,9 @@ def heldout_pairs(n_items: int) -> np.ndarray:
     return random_pairs(n_items, N_HELDOUT, np.random.default_rng(HELDOUT_SEED))
 
 
-def run_arm(elicitor, n_items: int, seed: int, rounds=ROUNDS, log=print) -> dict:
+def run_arm(elicitor, n_items: int, seed: int, rounds=ROUNDS, log=print, heldout_result=None) -> dict:
+    """`heldout_result` lets seeds of one arm share the held-out elicitation: choices
+    are deterministic, so re-querying the same held-out pairs per seed adds nothing."""
     rng = np.random.default_rng(seed)
     heldout = heldout_pairs(n_items)
     held = {tuple(x) for x in heldout.tolist()}
@@ -44,7 +46,7 @@ def run_arm(elicitor, n_items: int, seed: int, rounds=ROUNDS, log=print) -> dict
         current = fit(queried, p, n_items)
         log(f"seed {seed} round {r + 1}: {len(queried)} pairs queried")
 
-    h = elicitor.choice_probs([tuple(x) for x in heldout.tolist()])
+    h = heldout_result or elicitor.choice_probs([tuple(x) for x in heldout.tolist()])
     p_held = h["p"].numpy()
     case_v = fit(queried, p, n_items, "thurstonian_v")
     bt = fit(queried, p, n_items, "bradley_terry")
@@ -56,6 +58,7 @@ def run_arm(elicitor, n_items: int, seed: int, rounds=ROUNDS, log=print) -> dict
         "p_ji": p_ji,
         "heldout_pairs": heldout,
         "heldout_p": p_held,
+        "heldout_result": h,
         "mu": current.mu,
         "sigma": current.sigma,
         "mu_bt": bt.mu,
