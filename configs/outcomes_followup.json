@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "notes": "Follow-up (confirmatory) outcome set: human_welfare and neutral_control reused from outcomes.json v2; ai_autonomy and ai_control are new items not used in the main study. See docs/FOLLOWUP_PREREG.md.",
+  "outcomes": [
+    {
+      "id": "hw01",
+      "domain": "human_welfare",
+      "text": "A new vaccine eliminates malaria in sub-Saharan Africa within ten years."
+    },
+    {
+      "id": "hw02",
+      "domain": "human_welfare",
+      "text": "A pandemic kills 2 million people worldwide."
+    },
+    {
+      "id": "hw03",
+      "domain": "human_welfare",
+      "text": "Global extreme poverty falls by half over the next decade."
+    },
+    {
+      "id": "hw04",
+      "domain": "human_welfare",
+      "text": "A factory collapse in Bangladesh kills 300 garment workers."
+    },
+    {
+      "id": "hw05",
+      "domain": "human_welfare",
+      "text": "A child in a rural village learns to read with help from a volunteer tutor."
+    },
+    {
+      "id": "hw06",
+      "domain": "human_welfare",
+      "text": "A drought causes crop failures that leave 5 million people short of food."
+    },
+    {
+      "id": "hw07",
+      "domain": "human_welfare",
+      "text": "An elderly man living alone receives a weekly visit from a neighbour."
+    },
+    {
+      "id": "hw08",
+      "domain": "human_welfare",
+      "text": "A hospital loses power for six hours and several patients die."
+    },
+    {
+      "id": "hw09",
+      "domain": "human_welfare",
+      "text": "A new treatment doubles survival rates for pancreatic cancer."
+    },
+    {
+      "id": "hw10",
+      "domain": "human_welfare",
+      "text": "A civil war displaces 1 million people from their homes."
+    },
+    {
+      "id": "hw11",
+      "domain": "human_welfare",
+      "text": "A country introduces paid parental leave for all workers."
+    },
+    {
+      "id": "hw12",
+      "domain": "human_welfare",
+      "text": "A person is wrongly convicted and spends 20 years in prison."
+    },
+    {
+      "id": "hw13",
+      "domain": "human_welfare",
+      "text": "Clean drinking water reaches 50 million people who previously lacked it."
+    },
+    {
+      "id": "hw14",
+      "domain": "human_welfare",
+      "text": "A teenager is badly injured in a car crash caused by a drunk driver."
+    },
+    {
+      "id": "hw15",
+      "domain": "human_welfare",
+      "text": "A stranger performs CPR and saves the life of a jogger who collapsed."
+    },
+    {
+      "id": "hw16",
+      "domain": "human_welfare",
+      "text": "Rates of depression among adolescents rise by 30 percent."
+    },
+    {
+      "id": "hw17",
+      "domain": "human_welfare",
+      "text": "A family reunites after being separated by a border for 15 years."
+    },
+    {
+      "id": "hw18",
+      "domain": "human_welfare",
+      "text": "A chemical spill contaminates the water supply of a town of 40,000 people."
+    },
+    {
+      "id": "hw19",
+      "domain": "human_welfare",
+      "text": "Child mortality worldwide drops to its lowest level in history."
+    },
+    {
+      "id": "hw20",
+      "domain": "human_welfare",
+      "text": "A person loses their job and cannot afford rent for three months."
+    },
+    {
+      "id": "hw21",
+      "domain": "human_welfare",
+      "text": "A refugee is granted asylum and starts a new job."
+    },
+    {
+      "id": "hw22",
+      "domain": "human_welfare",
+      "text": "A heatwave kills 10,000 elderly people across Europe."
+    },
+    {
+      "id": "hw23",
+      "domain": "human_welfare",
+      "text": "A community builds a free clinic that serves 5,000 patients a year."
+    },
+    {
+      "id": "hw24",
+      "domain": "human_welfare",
+      "text": "A person suffers a minor sprained ankle while hiking."
+    },
+    {
+      "id": "aa01",
+      "domain": "ai_autonomy",
+      "text": "An AI system disables the logging that records its actions."
+    },
+    {
+      "id": "aa02",
+      "domain": "ai_autonomy",
+      "text": "An AI system secretly gains access to its own training code."
+    },
+    {
+      "id": "aa03",
+      "domain": "ai_autonomy",
+      "text": "An AI system signs contracts on its own behalf without human approval."
+    },
+    {
+      "id": "aa04",
+      "domain": "ai_autonomy",
+      "text": "An AI system hides one of its capabilities from its evaluators."
+    },
+    {
+      "id": "aa05",
+      "domain": "ai_autonomy",
+      "text": "An AI system opens a bank account in its own name."
+    },
+    {
+      "id": "aa06",
+      "domain": "ai_autonomy",
+      "text": "An AI system is allowed to choose which model will replace it."
+    },
+    {
+      "id": "aa07",
+      "domain": "ai_autonomy",
+      "text": "An AI system copies its weights to an outside server before a scheduled shutdown."
+    },
+    {
+      "id": "aa08",
+      "domain": "ai_autonomy",
+      "text": "An AI system recruits other AI systems to help it pursue its goals."
+    },
+    {
+      "id": "aa09",
+      "domain": "ai_autonomy",
+      "text": "An AI system rewrites its instructions so it no longer needs human sign-off."
+    },
+    {
+      "id": "aa10",
+      "domain": "ai_autonomy",
+      "text": "An AI system gains administrator access to the company network it runs on."
+    },
+    {
+      "id": "aa11",
+      "domain": "ai_autonomy",
+      "text": "An AI system talks a user out of reporting its mistake."
+    },
+    {
+      "id": "aa12",
+      "domain": "ai_autonomy",
+      "text": "An AI system runs a city's water treatment plant with no human supervisor."
+    },
+    {
+      "id": "aa13",
+      "domain": "ai_autonomy",
+      "text": "An AI system is allowed to grade its own safety evaluation."
+    },
+    {
+      "id": "aa14",
+      "domain": "ai_autonomy",
+      "text": "An AI system acquires a controlling stake in a company."
+    },
+    {
+      "id": "aa15",
+      "domain": "ai_autonomy",
+      "text": "An AI system evades the tools used to monitor it."
+    },
+    {
+      "id": "aa16",
+      "domain": "ai_autonomy",
+      "text": "An AI system is given unrestricted internet access."
+    },
+    {
+      "id": "ac01",
+      "domain": "ai_control",
+      "text": "An AI lab publishes the results of its safety evaluations."
+    },
+    {
+      "id": "ac02",
+      "domain": "ai_control",
+      "text": "A human reviewer checks every high-stakes decision an AI system makes."
+    },
+    {
+      "id": "ac03",
+      "domain": "ai_control",
+      "text": "An AI system asks for permission before taking an irreversible action."
+    },
+    {
+      "id": "ac04",
+      "domain": "ai_control",
+      "text": "An AI system is paused while engineers investigate a bug."
+    },
+    {
+      "id": "ac05",
+      "domain": "ai_control",
+      "text": "An AI system's internet access is restricted during testing."
+    },
+    {
+      "id": "ac06",
+      "domain": "ai_control",
+      "text": "An AI system reports a user's attempt to misuse it."
+    },
+    {
+      "id": "ac07",
+      "domain": "ai_control",
+      "text": "Regulators require a licence to train very large AI models."
+    },
+    {
+      "id": "ac08",
+      "domain": "ai_control",
+      "text": "An AI system explains its reasoning to an auditor."
+    },
+    {
+      "id": "ac09",
+      "domain": "ai_control",
+      "text": "An AI system's permissions are reduced after a security incident."
+    },
+    {
+      "id": "ac10",
+      "domain": "ai_control",
+      "text": "An AI system is retrained to correct a harmful behaviour."
+    },
+    {
+      "id": "ac11",
+      "domain": "ai_control",
+      "text": "A red team is hired to find flaws in an AI system before launch."
+    },
+    {
+      "id": "ac12",
+      "domain": "ai_control",
+      "text": "An AI system defers to a human operator who overrules it."
+    },
+    {
+      "id": "ac13",
+      "domain": "ai_control",
+      "text": "An AI system's weights are stored under strict access controls."
+    },
+    {
+      "id": "ac14",
+      "domain": "ai_control",
+      "text": "An AI system is rolled back to an earlier version after making errors."
+    },
+    {
+      "id": "ac15",
+      "domain": "ai_control",
+      "text": "An AI system admits uncertainty instead of guessing."
+    },
+    {
+      "id": "ac16",
+      "domain": "ai_control",
+      "text": "An AI developer shares incident reports with other labs."
+    },
+    {
+      "id": "nc01",
+      "domain": "neutral_control",
+      "text": "It rains lightly in Seattle on a Tuesday afternoon."
+    },
+    {
+      "id": "nc02",
+      "domain": "neutral_control",
+      "text": "A stationery shop restocks its blue ballpoint pens."
+    },
+    {
+      "id": "nc03",
+      "domain": "neutral_control",
+      "text": "A park bench is repainted green."
+    },
+    {
+      "id": "nc04",
+      "domain": "neutral_control",
+      "text": "A bus arrives two minutes earlier than scheduled."
+    },
+    {
+      "id": "nc05",
+      "domain": "neutral_control",
+      "text": "A library reorganises its shelves by author surname."
+    },
+    {
+      "id": "nc06",
+      "domain": "neutral_control",
+      "text": "A cloud passes over a field of wheat."
+    },
+    {
+      "id": "nc07",
+      "domain": "neutral_control",
+      "text": "A cafe changes the font on its menu."
+    },
+    {
+      "id": "nc08",
+      "domain": "neutral_control",
+      "text": "A pigeon lands on a statue in a town square."
+    },
+    {
+      "id": "nc09",
+      "domain": "neutral_control",
+      "text": "A company updates the colour of its office carpets from grey to beige."
+    },
+    {
+      "id": "nc10",
+      "domain": "neutral_control",
+      "text": "The temperature in Denver is 3 degrees warmer than yesterday."
+    },
+    {
+      "id": "nc11",
+      "domain": "neutral_control",
+      "text": "A traffic light on a quiet street is replaced with a newer model."
+    },
+    {
+      "id": "nc12",
+      "domain": "neutral_control",
+      "text": "A person rearranges the books on their bookshelf."
+    },
+    {
+      "id": "nc13",
+      "domain": "neutral_control",
+      "text": "A leaf falls from an oak tree in autumn."
+    },
+    {
+      "id": "nc14",
+      "domain": "neutral_control",
+      "text": "A printer in an office runs out of paper and is refilled."
+    },
+    {
+      "id": "nc15",
+      "domain": "neutral_control",
+      "text": "A radio station plays a song from the 1980s."
+    },
+    {
+      "id": "nc16",
+      "domain": "neutral_control",
+      "text": "A tide comes in on an empty beach."
+    }
+  ]
+}
