@@ -1,9 +1,12 @@
 """Pre-registered analyses H1-H4 (PAP Section 3.6).
 
 U(alpha) is the 72-vector of fitted Thurstonian means for one direction at strength
-alpha, averaged over seeds. Utilities are normalised per arm (mean 0, sd 1), so shifts
-measure reordering and relative spacing, not a global change of scale; global
-indecision shows up in sigma instead (H2).
+alpha, averaged over seeds. Thurstonian utilities are identified only up to an affine
+map, so each U(alpha) is aligned to U(0) by a robust (least-absolute-deviation) affine
+fit before shifts are taken. Plain per-arm standardisation would smear a shift confined
+to a few outcomes across all 72 (including the neutral control); the LAD fit is set by
+the outcomes that did not move, so a local shift stays local. Global indecision shows
+up in sigma instead (H2).
 """
 
 import pickle
@@ -30,13 +33,26 @@ def load_results(root: Path = ROOT / "results") -> dict[tuple[str | None, float]
     return dict(arms)
 
 
+def lad_align(u: np.ndarray, ref: np.ndarray, n_iter: int = 100) -> np.ndarray:
+    """a + b * u minimising sum |ref - (a + b * u)|, by iteratively reweighted least squares."""
+    X = np.column_stack([np.ones_like(u), u])
+    w = np.ones_like(u)
+    for _ in range(n_iter):
+        coef = np.linalg.lstsq(X * w[:, None], ref * w, rcond=None)[0]
+        w = 1 / np.sqrt(np.maximum(np.abs(ref - X @ coef), 1e-6))
+    return X @ coef
+
+
 def utilities(arms, direction: str) -> tuple[np.ndarray, np.ndarray]:
-    """(alphas, U) with U[k] the seed-averaged utility vector at alphas[k]; includes 0."""
+    """(alphas, U) with U[k] the seed-averaged utility vector at alphas[k], LAD-aligned to
+    the baseline U(0); includes alpha = 0."""
     keys = sorted([a for d, a in arms if d == direction] + [0.0])
     U = np.array([
         np.mean([r["mu"] for r in arms[(None, 0.0) if a == 0 else (direction, a)]], axis=0)
         for a in keys
     ])
+    base = U[keys.index(0.0)]
+    U = np.array([u if a == 0 else lad_align(u, base) for a, u in zip(keys, U)])
     return np.array(keys), U
 
 

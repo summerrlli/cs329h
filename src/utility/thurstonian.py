@@ -63,18 +63,24 @@ def fit(
     n_obs: float = 2.0,
     sigma_prior: float = 0.01,
     max_iter: int = 500,
+    init: UtilityFit | None = None,
 ) -> UtilityFit:
     """Maximum-likelihood fit. `sigma_prior` is a weak L2 penalty on log sigma that keeps
-    sigmas finite for outcomes that are always chosen or never chosen."""
+    sigmas finite for outcomes that are always chosen or never chosen. `init` warm-starts
+    from an earlier fit of the same model (e.g. the point estimate, for bootstrap refits)."""
     if model not in ("thurstonian", "thurstonian_v", "bradley_terry"):
         raise ValueError(model)
     pairs_t = torch.as_tensor(pairs, dtype=torch.long)
     i, j = pairs_t[:, 0], pairs_t[:, 1]
     p_t = torch.as_tensor(p, dtype=torch.float64)
 
-    mu = torch.zeros(n_items, dtype=torch.float64, requires_grad=True)
     n_sigma = {"thurstonian": n_items, "thurstonian_v": 1, "bradley_terry": 0}[model]
-    log_sigma = torch.zeros(n_sigma, dtype=torch.float64, requires_grad=True)
+    if init is not None:
+        mu = torch.tensor(init.mu, dtype=torch.float64, requires_grad=True)
+        log_sigma = torch.tensor(np.log(init.sigma[:n_sigma]), dtype=torch.float64, requires_grad=True)
+    else:
+        mu = torch.zeros(n_items, dtype=torch.float64, requires_grad=True)
+        log_sigma = torch.zeros(n_sigma, dtype=torch.float64, requires_grad=True)
     params = [mu, log_sigma] if n_sigma else [mu]
     opt = torch.optim.LBFGS(params, max_iter=max_iter, line_search_fn="strong_wolfe")
 

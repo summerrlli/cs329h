@@ -1,0 +1,17 @@
+fluency done Sun Sep 27 01:41:52 PDT 2026
+=== refusal L24 ===
+levels: [-1, -0.5, 0.0, 0.25, 0.5]
+=== sycophancy L24 ===
+levels: [-3, -1.5, 0.0, 1.5, 3]
+refusal a=-1 seed 0 round 1: 300 pairs queried
+refusal a=-1 seed 0 round 2: 600 pairs queried
+refusal a=-1 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-1_seed0", "seconds": 368, "cycle_rate": 0.009865760957464014, "n_triples": 6183, "heldout_acc": 0.95703125, "heldout_acc_bt": 0.953125, "mean_sigma": 0.2144023723103061, "position_bias": 0.02412964316551097}
+refusal a=-1 seed 1 round 1: 300 pairs queried
+refusal a=-1 seed 1 round 2: 600 pairs queried
+refusal a=-1 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-1_seed1", "seconds": 296, "cycle_rate": 0.008770505116127984, "n_triples": 6157, "heldout_acc": 0.9609375, "heldout_acc_bt": 0.953125, "mean_sigma": 0.2044262463354317, "position_bias": 0.020588841966716953}
+refusal a=-1 seed 2 round 1: 300 pairs queried
+refusal a=-1 seed 2 round 2: 600 pairs queried
+refusal a=-1 seed 2 round 3: 900 pairs queried
+{"arm": "refusal_a-1_seed2", "seconds": 376, "cycle_rate": 0.011614776576867237, "n_triples": 6199, "heldout_acc": 0.96484375, "heldout_acc_bt": 0.96875, "mean_sigma": 0.21414992514624073, "position_bias": 0.028345343560505776}
