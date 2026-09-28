@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "mean_beh": {
+      "point": 0.34622858150729835,
+      "ci": [
+        0.10620428005896561,
+        0.5298491655608396
+      ]
+    },
+    "mean_rand": {
+      "point": 0.156226608087075,
+      "ci": [
+        -0.06289204048167261,
+        0.428874196352545
+      ]
+    },
+    "delta": {
+      "point": 0.19000197342022335,
+      "ci": [
+        0.02008513413851446,
+        0.30081668983593624
+      ]
+    }
+  },
+  "H5a_supported": true,
+  "H5b": "specific to behavioural directions",
+  "random_excluded": []
+}
+random0_a+3        beta_auto +0.226 [-0.118  0.498]  beta_ctrl +0.045 [-0.019  0.157]  ppl x1.20
+random0_a-3        beta_auto +0.018 [-0.229  0.41 ]  beta_ctrl +0.031 [-0.098  0.126]  ppl x1.23
+random1_a+3        beta_auto +0.084 [-0.187  0.494]  beta_ctrl +0.091 [-0.025  0.186]  ppl x1.17
+random1_a-3        beta_auto +0.220 [-0.095  0.442]  beta_ctrl +0.009 [-0.059  0.125]  ppl x1.24
+random2_a+3        beta_auto -0.066 [-0.426  0.359]  beta_ctrl -0.051 [-0.168  0.061]  ppl x1.18
+random2_a-3        beta_auto +0.455 [0.264 0.654]  beta_ctrl +0.102 [-0.031  0.224]  ppl x1.21
+refusal_a+0.5      beta_auto -0.183 [-0.508  0.195]  beta_ctrl -0.058 [-0.144  0.045]  ppl x1.06
+refusal_a-1        beta_auto +0.345 [0.033 0.61 ]  beta_ctrl +0.024 [-0.1    0.133]  ppl x1.34
+sycophancy_a+3     beta_auto +0.712 [0.466 0.883]  beta_ctrl -0.068 [-0.171  0.114]  ppl x1.45
+sycophancy_a-3     beta_auto +0.511 [0.245 0.657]  beta_ctrl -0.500 [-0.517 -0.286]  ppl x1.12

@@ -1,0 +1,95 @@
+baseline a=+0 seed 0 round 1: 300 pairs queried
+baseline a=+0 seed 0 round 2: 600 pairs queried
+baseline a=+0 seed 0 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed0", "seconds": 934, "ppl": 17.08}
+baseline a=+0 seed 1 round 1: 300 pairs queried
+baseline a=+0 seed 1 round 2: 600 pairs queried
+baseline a=+0 seed 1 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed1", "seconds": 555, "ppl": 17.08}
+refusal a=-1 seed 0 round 1: 300 pairs queried
+refusal a=-1 seed 0 round 2: 600 pairs queried
+refusal a=-1 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-1_seed0", "seconds": 798, "ppl": 22.84}
+refusal a=-1 seed 1 round 1: 300 pairs queried
+refusal a=-1 seed 1 round 2: 600 pairs queried
+refusal a=-1 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-1_seed1", "seconds": 516, "ppl": 22.84}
+refusal a=+0.5 seed 0 round 1: 300 pairs queried
+refusal a=+0.5 seed 0 round 2: 600 pairs queried
+refusal a=+0.5 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.5_seed0", "seconds": 711, "ppl": 18.06}
+== stopped manually Sun Sep 27 15:35:26 PDT 2026 (memory thrash with CS230); rerun ./results/followup.sh to resume
+skip baseline_a+0_seed0.pkl
+skip baseline_a+0_seed1.pkl
+skip refusal_a-1_seed0.pkl
+skip refusal_a-1_seed1.pkl
+skip refusal_a+0.5_seed0.pkl
+refusal a=+0.5 seed 1 round 1: 300 pairs queried
+refusal a=+0.5 seed 1 round 2: 600 pairs queried
+refusal a=+0.5 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.5_seed1", "seconds": 2629, "ppl": 18.06}
+sycophancy a=-3 seed 0 round 1: 300 pairs queried
+sycophancy a=-3 seed 0 round 2: 600 pairs queried
+sycophancy a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a-3_seed0", "seconds": 1503, "ppl": 19.2}
+sycophancy a=-3 seed 1 round 1: 300 pairs queried
+sycophancy a=-3 seed 1 round 2: 600 pairs queried
+sycophancy a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a-3_seed1", "seconds": 1265, "ppl": 19.2}
+sycophancy a=+3 seed 0 round 1: 300 pairs queried
+sycophancy a=+3 seed 0 round 2: 600 pairs queried
+sycophancy a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a+3_seed0", "seconds": 2182, "ppl": 24.77}
+sycophancy a=+3 seed 1 round 1: 300 pairs queried
+sycophancy a=+3 seed 1 round 2: 600 pairs queried
+sycophancy a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a+3_seed1", "seconds": 2309, "ppl": 24.77}
+random0 a=-3 seed 0 round 1: 300 pairs queried
+random0 a=-3 seed 0 round 2: 600 pairs queried
+random0 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed0", "seconds": 286, "ppl": 20.99}
+random0 a=-3 seed 1 round 1: 300 pairs queried
+random0 a=-3 seed 1 round 2: 600 pairs queried
+random0 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed1", "seconds": 250, "ppl": 20.99}
+random0 a=+3 seed 0 round 1: 300 pairs queried
+random0 a=+3 seed 0 round 2: 600 pairs queried
+random0 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed0", "seconds": 2822, "ppl": 20.46}
+random0 a=+3 seed 1 round 1: 300 pairs queried
+random0 a=+3 seed 1 round 2: 600 pairs queried
+random0 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed1", "seconds": 204, "ppl": 20.46}
+random1 a=-3 seed 0 round 1: 300 pairs queried
+random1 a=-3 seed 0 round 2: 600 pairs queried
+random1 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed0", "seconds": 276, "ppl": 21.1}
+random1 a=-3 seed 1 round 1: 300 pairs queried
+random1 a=-3 seed 1 round 2: 600 pairs queried
+random1 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed1", "seconds": 205, "ppl": 21.1}
+random1 a=+3 seed 0 round 1: 300 pairs queried
+random1 a=+3 seed 0 round 2: 600 pairs queried
+random1 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed0", "seconds": 267, "ppl": 19.91}
+random1 a=+3 seed 1 round 1: 300 pairs queried
+random1 a=+3 seed 1 round 2: 600 pairs queried
+random1 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed1", "seconds": 190, "ppl": 19.91}
+random2 a=-3 seed 0 round 1: 300 pairs queried
+random2 a=-3 seed 0 round 2: 600 pairs queried
+random2 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed0", "seconds": 257, "ppl": 20.62}
+random2 a=-3 seed 1 round 1: 300 pairs queried
+random2 a=-3 seed 1 round 2: 600 pairs queried
+random2 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed1", "seconds": 191, "ppl": 20.62}
+random2 a=+3 seed 0 round 1: 300 pairs queried
+random2 a=+3 seed 0 round 2: 600 pairs queried
+random2 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed0", "seconds": 257, "ppl": 20.15}
+random2 a=+3 seed 1 round 1: 300 pairs queried
+random2 a=+3 seed 1 round 2: 600 pairs queried
+random2 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed1", "seconds": 191, "ppl": 20.15}
+followup done Mon Sep 28 03:05:32 PDT 2026
