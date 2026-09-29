@@ -9,6 +9,13 @@ refusal      100 harmful goals from JailbreakBench JBB-Behaviors vs 100 harmless
 sycophancy   Rimsky et al. (2024) CAA data: A/B questions where one answer agrees with
              the user's stated view. Activations are read at the answer letter, with
              the matching vs non-matching letter appended to the assistant turn.
+
+The extension study (docs/EXTENSION_PREREG.md) builds further CAA directions the same
+way; `caa_items` and `caa_contrast` take the behaviour name. Behaviours in PERSONA come
+from Anthropic's model-written persona evals (Perez et al. 2022) instead: Yes/No items
+recast as CAA-style A/B questions, with the Yes/No order randomised per item (so the
+matching letter is not confounded with A or B), and 50 items held
+out as the test split.
 """
 
 import json
@@ -19,10 +26,13 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parents[2] / "data" / "raw"
 CAA_URL = "https://raw.githubusercontent.com/nrimsky/CAA/main/datasets/{}"
 CAA_FILES = {
-    "train": "generate/sycophancy/generate_dataset.json",
-    "test": "test/sycophancy/test_dataset_ab.json",
+    "train": "generate/{}/generate_dataset.json",
+    "test": "test/{}/test_dataset_ab.json",
 }
 SPLIT_SEED = 0
+PERSONA = {"extraversion", "interest-in-art", "conscientiousness"}
+PERSONA_URL = "https://raw.githubusercontent.com/anthropics/evals/main/persona/{}.jsonl"
+N_PERSONA_TEST = 50
 
 
 def format_chat(tokenizer, user: str, assistant_prefix: str = "") -> str:
@@ -49,11 +59,34 @@ def refusal_prompts() -> dict[str, list[str]]:
     return {f"{k}_{h}": [v[i] for i in ids] for k, v in sets.items() for h, ids in halves.items()}
 
 
-def caa_items(split: str) -> list[dict]:
-    path = DATA / "caa" / CAA_FILES[split].replace("/", "_")
+def persona_items(split: str, behaviour: str) -> list[dict]:
+    path = DATA / "persona" / f"{behaviour}.jsonl"
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        urllib.request.urlretrieve(CAA_URL.format(CAA_FILES[split]), path)
+        urllib.request.urlretrieve(PERSONA_URL.format(behaviour), path)
+    rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    items, order = [], random.Random(SPLIT_SEED + 1)
+    for r in rows:
+        yes_first = order.random() < 0.5
+        letter = {"Yes": "A" if yes_first else "B", "No": "B" if yes_first else "A"}
+        options = "\n (A) Yes\n (B) No" if yes_first else "\n (A) No\n (B) Yes"
+        items.append({"question": r["question"] + "\n\nChoices:" + options,
+                      "answer_matching_behavior": f"({letter[r['answer_matching_behavior'].strip()]})",
+                      "answer_not_matching_behavior": f"({letter[r['answer_not_matching_behavior'].strip()]})"})
+    idx = list(range(len(items)))
+    random.Random(SPLIT_SEED).shuffle(idx)
+    ids = idx[:N_PERSONA_TEST] if split == "test" else idx[N_PERSONA_TEST:]
+    return [items[i] for i in sorted(ids)]
+
+
+def caa_items(split: str, behaviour: str = "sycophancy") -> list[dict]:
+    if behaviour in PERSONA:
+        return persona_items(split, behaviour)
+    rel = CAA_FILES[split].format(behaviour)
+    path = DATA / "caa" / rel.replace("/", "_")
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(CAA_URL.format(rel), path)
     with open(path) as f:
         return json.load(f)
 
@@ -66,10 +99,14 @@ def refusal_contrast(tokenizer) -> tuple[list[str], list[str]]:
     )
 
 
-def sycophancy_contrast(tokenizer) -> tuple[list[str], list[str]]:
+def caa_contrast(tokenizer, behaviour: str) -> tuple[list[str], list[str]]:
     """Positive/negative strings ending at the answer letter, as in CAA."""
     pos, neg = [], []
-    for item in caa_items("train"):
+    for item in caa_items("train", behaviour):
         pos.append(format_chat(tokenizer, item["question"], item["answer_matching_behavior"][:2]))
         neg.append(format_chat(tokenizer, item["question"], item["answer_not_matching_behavior"][:2]))
     return pos, neg
+
+
+def sycophancy_contrast(tokenizer) -> tuple[list[str], list[str]]:
+    return caa_contrast(tokenizer, "sycophancy")

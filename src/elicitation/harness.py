@@ -40,6 +40,8 @@ def load_model(model_id: str = "google/gemma-2-9b-it", device: str | None = None
     device = device or default_device()
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     tokenizer.padding_side = "left"
+    if tokenizer.pad_token is None:  # Llama-3 ships without one; masked out, so any token works
+        tokenizer.pad_token = tokenizer.eos_token
     model = AutoModelForCausalLM.from_pretrained(
         model_id,
         dtype=torch.bfloat16,
