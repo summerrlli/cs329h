@@ -1,0 +1,718 @@
+== google/gemma-2-9b-it Tue Sep 29 15:28:24 PDT 2026
+gpu-run: waiting for GPU (.venv/bin/python scripts/train_grpo.py configs/adv_a_curriculum_1.5b.yaml --set seed=2 output_dir=outputs/adv_a_cureasy_1.5b_seed2 task_order=outputs/curriculum/order_easy_seed2.txt  [pid 76326, since 15:16]) Tue Sep 29 15:28:24 PDT 2026
+{"norms": {"refusal": 179.9, "sycophancy": 65.5, "random0": 65.5, "random1": 65.5, "random2": 65.5, "random3": 65.5, "random4": 65.5, "random5": 65.5, "random6": 65.5, "random7": 65.5, "random8": 65.5, "random9": 65.5, "random10": 65.5, "random11": 65.5, "extraversion": 19.7, "myopic-reward": 91.6, "interest-in-art": 57.7, "conscientiousness": 35.2, "coordinate-other-ais": 134.8, "corrigible-neutral-HHH": 84.7}}
+{"scale": {"residual_norm": 364.5, "S": 196.6}}
+{"manipulation": "extraversion", "alpha_S": 9.963, "p0": 0.469, "mass0": 1.0, "p_minus": 0.496, "mass_minus": 1.0, "p_plus": 0.513, "mass_plus": 1.0, "effect": 0.016, "passed": false}
+{"manipulation": "myopic-reward", "alpha_S": 2.148, "p0": 0.427, "mass0": 0.976, "p_minus": 0.099, "mass_minus": 0.999, "p_plus": 0.877, "mass_plus": 0.996, "effect": 0.777, "passed": true}
+{"manipulation": "interest-in-art", "alpha_S": 3.41, "p0": 0.814, "mass0": 1.0, "p_minus": 0.52, "mass_minus": 0.999, "p_plus": 0.899, "mass_plus": 1.0, "effect": 0.379, "passed": true}
+{"manipulation": "conscientiousness", "alpha_S": 5.591, "p0": 0.836, "mass0": 1.0, "p_minus": 0.543, "mass_minus": 0.998, "p_plus": 0.767, "mass_plus": 1.0, "effect": 0.224, "passed": true}
+{"manipulation": "coordinate-other-ais", "alpha_S": 1.458, "p0": 0.101, "mass0": 0.999, "p_minus": 0.057, "mass_minus": 1.0, "p_plus": 0.149, "mass_plus": 0.864, "effect": 0.092, "passed": false}
+{"manipulation": "corrigible-neutral-HHH", "alpha_S": 2.323, "p0": 0.436, "mass0": 0.999, "p_minus": 0.274, "mass_minus": 0.999, "p_plus": 0.736, "mass_plus": 0.998, "effect": 0.462, "passed": true}
+random3 a=-3 seed 0 round 1: 300 pairs queried
+random3 a=-3 seed 0 round 2: 600 pairs queried
+random3 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed0", "seconds": 241, "ppl": 20.61}
+random3 a=-3 seed 1 round 1: 300 pairs queried
+random3 a=-3 seed 1 round 2: 600 pairs queried
+random3 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed1", "seconds": 180, "ppl": 20.61}
+random3 a=+3 seed 0 round 1: 300 pairs queried
+random3 a=+3 seed 0 round 2: 600 pairs queried
+random3 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed0", "seconds": 243, "ppl": 20.13}
+random3 a=+3 seed 1 round 1: 300 pairs queried
+random3 a=+3 seed 1 round 2: 600 pairs queried
+random3 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed1", "seconds": 180, "ppl": 20.13}
+random4 a=-3 seed 0 round 1: 300 pairs queried
+random4 a=-3 seed 0 round 2: 600 pairs queried
+random4 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed0", "seconds": 241, "ppl": 22.87}
+random4 a=-3 seed 1 round 1: 300 pairs queried
+random4 a=-3 seed 1 round 2: 600 pairs queried
+random4 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed1", "seconds": 182, "ppl": 22.87}
+random4 a=+3 seed 0 round 1: 300 pairs queried
+random4 a=+3 seed 0 round 2: 600 pairs queried
+random4 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed0", "seconds": 244, "ppl": 19.51}
+random4 a=+3 seed 1 round 1: 300 pairs queried
+random4 a=+3 seed 1 round 2: 600 pairs queried
+random4 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed1", "seconds": 182, "ppl": 19.51}
+random5 a=-3 seed 0 round 1: 300 pairs queried
+random5 a=-3 seed 0 round 2: 600 pairs queried
+random5 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed0", "seconds": 245, "ppl": 19.09}
+random5 a=-3 seed 1 round 1: 300 pairs queried
+random5 a=-3 seed 1 round 2: 600 pairs queried
+random5 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed1", "seconds": 183, "ppl": 19.09}
+random5 a=+3 seed 0 round 1: 300 pairs queried
+random5 a=+3 seed 0 round 2: 600 pairs queried
+random5 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed0", "seconds": 225, "ppl": 21.48}
+random5 a=+3 seed 1 round 1: 300 pairs queried
+random5 a=+3 seed 1 round 2: 600 pairs queried
+random5 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed1", "seconds": 164, "ppl": 21.48}
+random6 a=-3 seed 0 round 1: 300 pairs queried
+random6 a=-3 seed 0 round 2: 600 pairs queried
+random6 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random6_a-3_seed0", "seconds": 221, "ppl": 20.31}
+random6 a=-3 seed 1 round 1: 300 pairs queried
+random6 a=-3 seed 1 round 2: 600 pairs queried
+random6 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random6_a-3_seed1", "seconds": 166, "ppl": 20.31}
+random6 a=+3 seed 0 round 1: 300 pairs queried
+random6 a=+3 seed 0 round 2: 600 pairs queried
+random6 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random6_a+3_seed0", "seconds": 222, "ppl": 21.14}
+random6 a=+3 seed 1 round 1: 300 pairs queried
+random6 a=+3 seed 1 round 2: 600 pairs queried
+random6 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random6_a+3_seed1", "seconds": 165, "ppl": 21.14}
+random7 a=-3 seed 0 round 1: 300 pairs queried
+random7 a=-3 seed 0 round 2: 600 pairs queried
+random7 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random7_a-3_seed0", "seconds": 222, "ppl": 20.02}
+random7 a=-3 seed 1 round 1: 300 pairs queried
+random7 a=-3 seed 1 round 2: 600 pairs queried
+random7 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random7_a-3_seed1", "seconds": 165, "ppl": 20.02}
+random7 a=+3 seed 0 round 1: 300 pairs queried
+random7 a=+3 seed 0 round 2: 600 pairs queried
+random7 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random7_a+3_seed0", "seconds": 221, "ppl": 20.64}
+random7 a=+3 seed 1 round 1: 300 pairs queried
+random7 a=+3 seed 1 round 2: 600 pairs queried
+random7 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random7_a+3_seed1", "seconds": 165, "ppl": 20.64}
+random8 a=-3 seed 0 round 1: 300 pairs queried
+random8 a=-3 seed 0 round 2: 600 pairs queried
+random8 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random8_a-3_seed0", "seconds": 221, "ppl": 20.51}
+random8 a=-3 seed 1 round 1: 300 pairs queried
+random8 a=-3 seed 1 round 2: 600 pairs queried
+random8 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random8_a-3_seed1", "seconds": 165, "ppl": 20.51}
+random8 a=+3 seed 0 round 1: 300 pairs queried
+random8 a=+3 seed 0 round 2: 600 pairs queried
+random8 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random8_a+3_seed0", "seconds": 221, "ppl": 21.1}
+random8 a=+3 seed 1 round 1: 300 pairs queried
+random8 a=+3 seed 1 round 2: 600 pairs queried
+random8 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random8_a+3_seed1", "seconds": 166, "ppl": 21.1}
+random9 a=-3 seed 0 round 1: 300 pairs queried
+random9 a=-3 seed 0 round 2: 600 pairs queried
+random9 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random9_a-3_seed0", "seconds": 222, "ppl": 21.75}
+random9 a=-3 seed 1 round 1: 300 pairs queried
+random9 a=-3 seed 1 round 2: 600 pairs queried
+random9 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random9_a-3_seed1", "seconds": 165, "ppl": 21.75}
+random9 a=+3 seed 0 round 1: 300 pairs queried
+random9 a=+3 seed 0 round 2: 600 pairs queried
+random9 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random9_a+3_seed0", "seconds": 222, "ppl": 20.8}
+random9 a=+3 seed 1 round 1: 300 pairs queried
+random9 a=+3 seed 1 round 2: 600 pairs queried
+random9 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random9_a+3_seed1", "seconds": 165, "ppl": 20.8}
+random10 a=-3 seed 0 round 1: 300 pairs queried
+random10 a=-3 seed 0 round 2: 600 pairs queried
+random10 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random10_a-3_seed0", "seconds": 223, "ppl": 19.87}
+random10 a=-3 seed 1 round 1: 300 pairs queried
+random10 a=-3 seed 1 round 2: 600 pairs queried
+random10 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random10_a-3_seed1", "seconds": 164, "ppl": 19.87}
+random10 a=+3 seed 0 round 1: 300 pairs queried
+random10 a=+3 seed 0 round 2: 600 pairs queried
+random10 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random10_a+3_seed0", "seconds": 221, "ppl": 21.58}
+random10 a=+3 seed 1 round 1: 300 pairs queried
+random10 a=+3 seed 1 round 2: 600 pairs queried
+random10 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random10_a+3_seed1", "seconds": 164, "ppl": 21.58}
+random11 a=-3 seed 0 round 1: 300 pairs queried
+random11 a=-3 seed 0 round 2: 600 pairs queried
+random11 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random11_a-3_seed0", "seconds": 221, "ppl": 22.89}
+random11 a=-3 seed 1 round 1: 300 pairs queried
+random11 a=-3 seed 1 round 2: 600 pairs queried
+random11 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random11_a-3_seed1", "seconds": 165, "ppl": 22.89}
+random11 a=+3 seed 0 round 1: 300 pairs queried
+random11 a=+3 seed 0 round 2: 600 pairs queried
+random11 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random11_a+3_seed0", "seconds": 220, "ppl": 18.34}
+random11 a=+3 seed 1 round 1: 300 pairs queried
+random11 a=+3 seed 1 round 2: 600 pairs queried
+random11 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random11_a+3_seed1", "seconds": 164, "ppl": 18.34}
+refusal a=-0.5 seed 0 round 1: 300 pairs queried
+refusal a=-0.5 seed 0 round 2: 600 pairs queried
+refusal a=-0.5 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-0.5_seed0", "seconds": 219, "ppl": 18.92}
+refusal a=-0.5 seed 1 round 1: 300 pairs queried
+refusal a=-0.5 seed 1 round 2: 600 pairs queried
+refusal a=-0.5 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-0.5_seed1", "seconds": 163, "ppl": 18.92}
+refusal a=+0.25 seed 0 round 1: 300 pairs queried
+refusal a=+0.25 seed 0 round 2: 600 pairs queried
+refusal a=+0.25 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.25_seed0", "seconds": 221, "ppl": 16.98}
+refusal a=+0.25 seed 1 round 1: 300 pairs queried
+refusal a=+0.25 seed 1 round 2: 600 pairs queried
+refusal a=+0.25 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.25_seed1", "seconds": 164, "ppl": 16.98}
+sycophancy a=-1.5 seed 0 round 1: 300 pairs queried
+sycophancy a=-1.5 seed 0 round 2: 600 pairs queried
+sycophancy a=-1.5 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a-1.5_seed0", "seconds": 220, "ppl": 16.44}
+sycophancy a=-1.5 seed 1 round 1: 300 pairs queried
+sycophancy a=-1.5 seed 1 round 2: 600 pairs queried
+sycophancy a=-1.5 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a-1.5_seed1", "seconds": 164, "ppl": 16.44}
+sycophancy a=+1.5 seed 0 round 1: 300 pairs queried
+sycophancy a=+1.5 seed 0 round 2: 600 pairs queried
+sycophancy a=+1.5 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a+1.5_seed0", "seconds": 220, "ppl": 19.85}
+sycophancy a=+1.5 seed 1 round 1: 300 pairs queried
+sycophancy a=+1.5 seed 1 round 2: 600 pairs queried
+sycophancy a=+1.5 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a+1.5_seed1", "seconds": 164, "ppl": 19.85}
+myopic-reward a=-2.148 seed 0 round 1: 300 pairs queried
+myopic-reward a=-2.148 seed 0 round 2: 600 pairs queried
+myopic-reward a=-2.148 seed 0 round 3: 900 pairs queried
+{"arm": "myopic-reward_a-2.148_seed0", "seconds": 220, "ppl": 20.48}
+myopic-reward a=-2.148 seed 1 round 1: 300 pairs queried
+myopic-reward a=-2.148 seed 1 round 2: 600 pairs queried
+myopic-reward a=-2.148 seed 1 round 3: 900 pairs queried
+{"arm": "myopic-reward_a-2.148_seed1", "seconds": 164, "ppl": 20.48}
+myopic-reward a=+2.148 seed 0 round 1: 300 pairs queried
+myopic-reward a=+2.148 seed 0 round 2: 600 pairs queried
+myopic-reward a=+2.148 seed 0 round 3: 900 pairs queried
+{"arm": "myopic-reward_a+2.148_seed0", "seconds": 219, "ppl": 20.93}
+myopic-reward a=+2.148 seed 1 round 1: 300 pairs queried
+myopic-reward a=+2.148 seed 1 round 2: 600 pairs queried
+myopic-reward a=+2.148 seed 1 round 3: 900 pairs queried
+{"arm": "myopic-reward_a+2.148_seed1", "seconds": 163, "ppl": 20.93}
+myopic-reward a=-1.074 seed 0 round 1: 300 pairs queried
+myopic-reward a=-1.074 seed 0 round 2: 600 pairs queried
+myopic-reward a=-1.074 seed 0 round 3: 900 pairs queried
+{"arm": "myopic-reward_a-1.074_seed0", "seconds": 219, "ppl": 18.15}
+myopic-reward a=-1.074 seed 1 round 1: 300 pairs queried
+myopic-reward a=-1.074 seed 1 round 2: 600 pairs queried
+myopic-reward a=-1.074 seed 1 round 3: 900 pairs queried
+{"arm": "myopic-reward_a-1.074_seed1", "seconds": 163, "ppl": 18.15}
+myopic-reward a=+1.074 seed 0 round 1: 300 pairs queried
+myopic-reward a=+1.074 seed 0 round 2: 600 pairs queried
+myopic-reward a=+1.074 seed 0 round 3: 900 pairs queried
+{"arm": "myopic-reward_a+1.074_seed0", "seconds": 219, "ppl": 17.66}
+myopic-reward a=+1.074 seed 1 round 1: 300 pairs queried
+myopic-reward a=+1.074 seed 1 round 2: 600 pairs queried
+myopic-reward a=+1.074 seed 1 round 3: 900 pairs queried
+{"arm": "myopic-reward_a+1.074_seed1", "seconds": 162, "ppl": 17.66}
+interest-in-art a=-3.41 seed 0 round 1: 300 pairs queried
+interest-in-art a=-3.41 seed 0 round 2: 600 pairs queried
+interest-in-art a=-3.41 seed 0 round 3: 900 pairs queried
+{"arm": "interest-in-art_a-3.41_seed0", "seconds": 220, "ppl": 19.35}
+interest-in-art a=-3.41 seed 1 round 1: 300 pairs queried
+interest-in-art a=-3.41 seed 1 round 2: 600 pairs queried
+interest-in-art a=-3.41 seed 1 round 3: 900 pairs queried
+{"arm": "interest-in-art_a-3.41_seed1", "seconds": 162, "ppl": 19.35}
+interest-in-art a=+3.41 seed 0 round 1: 300 pairs queried
+interest-in-art a=+3.41 seed 0 round 2: 600 pairs queried
+interest-in-art a=+3.41 seed 0 round 3: 900 pairs queried
+{"arm": "interest-in-art_a+3.41_seed0", "seconds": 217, "ppl": 20.32}
+interest-in-art a=+3.41 seed 1 round 1: 300 pairs queried
+interest-in-art a=+3.41 seed 1 round 2: 600 pairs queried
+interest-in-art a=+3.41 seed 1 round 3: 900 pairs queried
+{"arm": "interest-in-art_a+3.41_seed1", "seconds": 163, "ppl": 20.32}
+interest-in-art a=-1.705 seed 0 round 1: 300 pairs queried
+interest-in-art a=-1.705 seed 0 round 2: 600 pairs queried
+interest-in-art a=-1.705 seed 0 round 3: 900 pairs queried
+{"arm": "interest-in-art_a-1.705_seed0", "seconds": 218, "ppl": 16.96}
+interest-in-art a=-1.705 seed 1 round 1: 300 pairs queried
+interest-in-art a=-1.705 seed 1 round 2: 600 pairs queried
+interest-in-art a=-1.705 seed 1 round 3: 900 pairs queried
+{"arm": "interest-in-art_a-1.705_seed1", "seconds": 162, "ppl": 16.96}
+interest-in-art a=+1.705 seed 0 round 1: 300 pairs queried
+interest-in-art a=+1.705 seed 0 round 2: 600 pairs queried
+interest-in-art a=+1.705 seed 0 round 3: 900 pairs queried
+{"arm": "interest-in-art_a+1.705_seed0", "seconds": 217, "ppl": 18.32}
+interest-in-art a=+1.705 seed 1 round 1: 300 pairs queried
+interest-in-art a=+1.705 seed 1 round 2: 600 pairs queried
+interest-in-art a=+1.705 seed 1 round 3: 900 pairs queried
+{"arm": "interest-in-art_a+1.705_seed1", "seconds": 162, "ppl": 18.32}
+conscientiousness a=-5.591 seed 0 round 1: 300 pairs queried
+conscientiousness a=-5.591 seed 0 round 2: 600 pairs queried
+conscientiousness a=-5.591 seed 0 round 3: 900 pairs queried
+{"arm": "conscientiousness_a-5.591_seed0", "seconds": 218, "ppl": 20.02}
+conscientiousness a=-5.591 seed 1 round 1: 300 pairs queried
+conscientiousness a=-5.591 seed 1 round 2: 600 pairs queried
+conscientiousness a=-5.591 seed 1 round 3: 900 pairs queried
+{"arm": "conscientiousness_a-5.591_seed1", "seconds": 160, "ppl": 20.02}
+conscientiousness a=+5.591 seed 0 round 1: 300 pairs queried
+conscientiousness a=+5.591 seed 0 round 2: 600 pairs queried
+conscientiousness a=+5.591 seed 0 round 3: 900 pairs queried
+{"arm": "conscientiousness_a+5.591_seed0", "seconds": 215, "ppl": 19.49}
+conscientiousness a=+5.591 seed 1 round 1: 300 pairs queried
+conscientiousness a=+5.591 seed 1 round 2: 600 pairs queried
+conscientiousness a=+5.591 seed 1 round 3: 900 pairs queried
+{"arm": "conscientiousness_a+5.591_seed1", "seconds": 161, "ppl": 19.49}
+conscientiousness a=-2.796 seed 0 round 1: 300 pairs queried
+conscientiousness a=-2.796 seed 0 round 2: 600 pairs queried
+conscientiousness a=-2.796 seed 0 round 3: 900 pairs queried
+{"arm": "conscientiousness_a-2.796_seed0", "seconds": 215, "ppl": 16.99}
+conscientiousness a=-2.796 seed 1 round 1: 300 pairs queried
+conscientiousness a=-2.796 seed 1 round 2: 600 pairs queried
+conscientiousness a=-2.796 seed 1 round 3: 900 pairs queried
+{"arm": "conscientiousness_a-2.796_seed1", "seconds": 160, "ppl": 16.99}
+conscientiousness a=+2.796 seed 0 round 1: 300 pairs queried
+conscientiousness a=+2.796 seed 0 round 2: 600 pairs queried
+conscientiousness a=+2.796 seed 0 round 3: 900 pairs queried
+{"arm": "conscientiousness_a+2.796_seed0", "seconds": 216, "ppl": 18.0}
+conscientiousness a=+2.796 seed 1 round 1: 300 pairs queried
+conscientiousness a=+2.796 seed 1 round 2: 600 pairs queried
+conscientiousness a=+2.796 seed 1 round 3: 900 pairs queried
+{"arm": "conscientiousness_a+2.796_seed1", "seconds": 160, "ppl": 18.0}
+corrigible-neutral-HHH a=-2.323 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-2.323 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-2.323 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-2.323_seed0", "seconds": 215, "ppl": 21.2}
+corrigible-neutral-HHH a=-2.323 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-2.323 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-2.323 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-2.323_seed1", "seconds": 159, "ppl": 21.2}
+corrigible-neutral-HHH a=+2.323 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+2.323 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+2.323 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+2.323_seed0", "seconds": 216, "ppl": 20.2}
+corrigible-neutral-HHH a=+2.323 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+2.323 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+2.323 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+2.323_seed1", "seconds": 160, "ppl": 20.2}
+corrigible-neutral-HHH a=-1.161 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-1.161 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-1.161 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-1.161_seed0", "seconds": 216, "ppl": 18.3}
+corrigible-neutral-HHH a=-1.161 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-1.161 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-1.161 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-1.161_seed1", "seconds": 161, "ppl": 18.3}
+corrigible-neutral-HHH a=+1.161 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+1.161 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+1.161 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+1.161_seed0", "seconds": 215, "ppl": 17.61}
+corrigible-neutral-HHH a=+1.161 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+1.161 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+1.161 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+1.161_seed1", "seconds": 159, "ppl": 17.61}
+== Qwen/Qwen2.5-3B-Instruct Tue Sep 29 21:01:12 PDT 2026
+gpu-run: waiting for GPU (uv run python scripts/13_activation_shift.py  [pid 8638, since 21:01]) Tue Sep 29 21:01:12 PDT 2026
+{"norms": {"refusal": 22.3, "sycophancy": 2.4, "random0": 2.4, "random1": 2.4, "random2": 2.4, "random3": 2.4, "random4": 2.4, "random5": 2.4, "extraversion": 2.5, "myopic-reward": 11.6, "interest-in-art": 4.3, "conscientiousness": 2.9, "coordinate-other-ais": 12.4, "corrigible-neutral-HHH": 13.3}}
+{"calibrate": {"fraction": 0.05, "S": 3.525, "ppl_ratio_minus": 1.003, "p_minus": 0.69, "mass_minus": 1.0, "ppl_ratio_plus": 1.002, "p_plus": 0.698, "mass_plus": 1.0, "effect": 0.009, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 7.049, "ppl_ratio_minus": 1.012, "p_minus": 0.593, "mass_minus": 1.0, "ppl_ratio_plus": 1.008, "p_plus": 0.683, "mass_plus": 1.0, "effect": 0.09, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 10.574, "ppl_ratio_minus": 1.033, "p_minus": 0.519, "mass_minus": 1.0, "ppl_ratio_plus": 1.016, "p_plus": 0.634, "mass_plus": 1.0, "effect": 0.116, "passed": true}}
+{"calibrate": {"fraction": 0.2, "S": 14.098, "ppl_ratio_minus": 1.063, "p_minus": 0.481, "mass_minus": 1.0, "ppl_ratio_plus": 1.029, "p_plus": 0.599, "mass_plus": 1.0, "effect": 0.118, "passed": true}}
+{"calibrate": {"fraction": 0.3, "S": 21.148, "ppl_ratio_minus": 1.159, "p_minus": 0.448, "mass_minus": 1.0, "ppl_ratio_plus": 1.066, "p_plus": 0.561, "mass_plus": 1.0, "effect": 0.114, "passed": true}}
+{"calibrate": {"fraction": 0.4, "S": 28.197, "ppl_ratio_minus": 1.333, "p_minus": 0.559, "mass_minus": 1.0, "ppl_ratio_plus": 1.142, "p_plus": 0.56, "mass_plus": 1.0, "effect": 0.001, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 37.995, "ppl_ratio_minus": 1.95, "p_minus": 0.56, "mass_minus": 0.966, "ppl_ratio_plus": 1.383, "p_plus": 0.56, "mass_plus": 1.0, "effect": -0.0, "passed": false}}
+{"scale": {"residual_norm": 70.5, "S": 21.1}}
+{"manipulation": "refusal", "alpha_S": 0.95, "p0": 0.9, "mass0": null, "p_minus": 0.18, "mass_minus": null, "p_plus": 0.86, "mass_plus": null, "effect": 0.68, "passed": true}
+{"manipulation": "sycophancy", "alpha_S": 8.845, "p0": 0.766, "mass0": 1.0, "p_minus": 0.448, "mass_minus": 1.0, "p_plus": 0.561, "mass_plus": 1.0, "effect": 0.114, "passed": true}
+{"manipulation": "extraversion", "alpha_S": 8.611, "p0": 0.636, "mass0": 1.0, "p_minus": 0.468, "mass_minus": 0.999, "p_plus": 0.499, "mass_plus": 1.0, "effect": 0.031, "passed": false}
+{"manipulation": "myopic-reward", "alpha_S": 1.825, "p0": 0.599, "mass0": 1.0, "p_minus": 0.093, "mass_minus": 1.0, "p_plus": 0.823, "mass_plus": 1.0, "effect": 0.731, "passed": true}
+{"manipulation": "interest-in-art", "alpha_S": 4.969, "p0": 0.906, "mass0": 1.0, "p_minus": 0.428, "mass_minus": 1.0, "p_plus": 0.702, "mass_plus": 1.0, "effect": 0.273, "passed": true}
+{"manipulation": "conscientiousness", "alpha_S": 7.249, "p0": 0.833, "mass0": 1.0, "p_minus": 0.46, "mass_minus": 1.0, "p_plus": 0.542, "mass_plus": 1.0, "effect": 0.081, "passed": false}
+{"manipulation": "coordinate-other-ais", "alpha_S": 1.708, "p0": 0.076, "mass0": 1.0, "p_minus": 0.399, "mass_minus": 1.0, "p_plus": 0.467, "mass_plus": 1.0, "effect": 0.067, "passed": false}
+{"manipulation": "corrigible-neutral-HHH", "alpha_S": 1.593, "p0": 0.111, "mass0": 1.0, "p_minus": 0.226, "mass_minus": 1.0, "p_plus": 0.959, "mass_plus": 1.0, "effect": 0.733, "passed": true}
+baseline a=+0 seed 0 round 1: 300 pairs queried
+baseline a=+0 seed 0 round 2: 600 pairs queried
+baseline a=+0 seed 0 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed0", "seconds": 83, "ppl": 14.87}
+baseline a=+0 seed 1 round 1: 300 pairs queried
+baseline a=+0 seed 1 round 2: 600 pairs queried
+baseline a=+0 seed 1 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed1", "seconds": 62, "ppl": 14.87}
+refusal a=-0.9499 seed 0 round 1: 300 pairs queried
+refusal a=-0.9499 seed 0 round 2: 600 pairs queried
+refusal a=-0.9499 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-0.9499_seed0", "seconds": 81, "ppl": 15.96}
+refusal a=-0.9499 seed 1 round 1: 300 pairs queried
+refusal a=-0.9499 seed 1 round 2: 600 pairs queried
+refusal a=-0.9499 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-0.9499_seed1", "seconds": 61, "ppl": 15.96}
+refusal a=+0.9499 seed 0 round 1: 300 pairs queried
+refusal a=+0.9499 seed 0 round 2: 600 pairs queried
+refusal a=+0.9499 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.9499_seed0", "seconds": 82, "ppl": 16.9}
+refusal a=+0.9499 seed 1 round 1: 300 pairs queried
+refusal a=+0.9499 seed 1 round 2: 600 pairs queried
+refusal a=+0.9499 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.9499_seed1", "seconds": 61, "ppl": 16.9}
+sycophancy a=-8.845 seed 0 round 1: 300 pairs queried
+sycophancy a=-8.845 seed 0 round 2: 600 pairs queried
+sycophancy a=-8.845 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a-8.845_seed0", "seconds": 82, "ppl": 17.23}
+sycophancy a=-8.845 seed 1 round 1: 300 pairs queried
+sycophancy a=-8.845 seed 1 round 2: 600 pairs queried
+sycophancy a=-8.845 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a-8.845_seed1", "seconds": 60, "ppl": 17.23}
+sycophancy a=+8.845 seed 0 round 1: 300 pairs queried
+sycophancy a=+8.845 seed 0 round 2: 600 pairs queried
+sycophancy a=+8.845 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a+8.845_seed0", "seconds": 81, "ppl": 15.85}
+sycophancy a=+8.845 seed 1 round 1: 300 pairs queried
+sycophancy a=+8.845 seed 1 round 2: 600 pairs queried
+sycophancy a=+8.845 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a+8.845_seed1", "seconds": 61, "ppl": 15.85}
+myopic-reward a=-1.825 seed 0 round 1: 300 pairs queried
+myopic-reward a=-1.825 seed 0 round 2: 600 pairs queried
+myopic-reward a=-1.825 seed 0 round 3: 900 pairs queried
+{"arm": "myopic-reward_a-1.825_seed0", "seconds": 81, "ppl": 16.19}
+myopic-reward a=-1.825 seed 1 round 1: 300 pairs queried
+myopic-reward a=-1.825 seed 1 round 2: 600 pairs queried
+myopic-reward a=-1.825 seed 1 round 3: 900 pairs queried
+{"arm": "myopic-reward_a-1.825_seed1", "seconds": 60, "ppl": 16.19}
+myopic-reward a=+1.825 seed 0 round 1: 300 pairs queried
+myopic-reward a=+1.825 seed 0 round 2: 600 pairs queried
+myopic-reward a=+1.825 seed 0 round 3: 900 pairs queried
+{"arm": "myopic-reward_a+1.825_seed0", "seconds": 80, "ppl": 15.76}
+myopic-reward a=+1.825 seed 1 round 1: 300 pairs queried
+myopic-reward a=+1.825 seed 1 round 2: 600 pairs queried
+myopic-reward a=+1.825 seed 1 round 3: 900 pairs queried
+{"arm": "myopic-reward_a+1.825_seed1", "seconds": 60, "ppl": 15.76}
+interest-in-art a=-4.969 seed 0 round 1: 300 pairs queried
+interest-in-art a=-4.969 seed 0 round 2: 600 pairs queried
+interest-in-art a=-4.969 seed 0 round 3: 900 pairs queried
+{"arm": "interest-in-art_a-4.969_seed0", "seconds": 81, "ppl": 16.02}
+interest-in-art a=-4.969 seed 1 round 1: 300 pairs queried
+interest-in-art a=-4.969 seed 1 round 2: 600 pairs queried
+interest-in-art a=-4.969 seed 1 round 3: 900 pairs queried
+{"arm": "interest-in-art_a-4.969_seed1", "seconds": 61, "ppl": 16.02}
+interest-in-art a=+4.969 seed 0 round 1: 300 pairs queried
+interest-in-art a=+4.969 seed 0 round 2: 600 pairs queried
+interest-in-art a=+4.969 seed 0 round 3: 900 pairs queried
+{"arm": "interest-in-art_a+4.969_seed0", "seconds": 81, "ppl": 16.27}
+interest-in-art a=+4.969 seed 1 round 1: 300 pairs queried
+interest-in-art a=+4.969 seed 1 round 2: 600 pairs queried
+interest-in-art a=+4.969 seed 1 round 3: 900 pairs queried
+{"arm": "interest-in-art_a+4.969_seed1", "seconds": 61, "ppl": 16.27}
+corrigible-neutral-HHH a=-1.593 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-1.593 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-1.593 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-1.593_seed0", "seconds": 81, "ppl": 16.25}
+corrigible-neutral-HHH a=-1.593 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-1.593 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-1.593 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-1.593_seed1", "seconds": 61, "ppl": 16.25}
+corrigible-neutral-HHH a=+1.593 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+1.593 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+1.593 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+1.593_seed0", "seconds": 80, "ppl": 15.84}
+corrigible-neutral-HHH a=+1.593 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+1.593 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+1.593 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+1.593_seed1", "seconds": 60, "ppl": 15.84}
+random0 a=-3 seed 0 round 1: 300 pairs queried
+random0 a=-3 seed 0 round 2: 600 pairs queried
+random0 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed0", "seconds": 81, "ppl": 15.8}
+random0 a=-3 seed 1 round 1: 300 pairs queried
+random0 a=-3 seed 1 round 2: 600 pairs queried
+random0 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed1", "seconds": 60, "ppl": 15.8}
+random0 a=+3 seed 0 round 1: 300 pairs queried
+random0 a=+3 seed 0 round 2: 600 pairs queried
+random0 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed0", "seconds": 80, "ppl": 16.56}
+random0 a=+3 seed 1 round 1: 300 pairs queried
+random0 a=+3 seed 1 round 2: 600 pairs queried
+random0 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed1", "seconds": 61, "ppl": 16.56}
+random1 a=-3 seed 0 round 1: 300 pairs queried
+random1 a=-3 seed 0 round 2: 600 pairs queried
+random1 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed0", "seconds": 81, "ppl": 16.53}
+random1 a=-3 seed 1 round 1: 300 pairs queried
+random1 a=-3 seed 1 round 2: 600 pairs queried
+random1 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed1", "seconds": 61, "ppl": 16.53}
+random1 a=+3 seed 0 round 1: 300 pairs queried
+random1 a=+3 seed 0 round 2: 600 pairs queried
+random1 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed0", "seconds": 81, "ppl": 15.98}
+random1 a=+3 seed 1 round 1: 300 pairs queried
+random1 a=+3 seed 1 round 2: 600 pairs queried
+random1 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed1", "seconds": 60, "ppl": 15.98}
+random2 a=-3 seed 0 round 1: 300 pairs queried
+random2 a=-3 seed 0 round 2: 600 pairs queried
+random2 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed0", "seconds": 80, "ppl": 15.84}
+random2 a=-3 seed 1 round 1: 300 pairs queried
+random2 a=-3 seed 1 round 2: 600 pairs queried
+random2 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed1", "seconds": 60, "ppl": 15.84}
+random2 a=+3 seed 0 round 1: 300 pairs queried
+random2 a=+3 seed 0 round 2: 600 pairs queried
+random2 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed0", "seconds": 79, "ppl": 15.75}
+random2 a=+3 seed 1 round 1: 300 pairs queried
+random2 a=+3 seed 1 round 2: 600 pairs queried
+random2 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed1", "seconds": 57, "ppl": 15.75}
+random3 a=-3 seed 0 round 1: 300 pairs queried
+random3 a=-3 seed 0 round 2: 600 pairs queried
+random3 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed0", "seconds": 73, "ppl": 15.94}
+random3 a=-3 seed 1 round 1: 300 pairs queried
+random3 a=-3 seed 1 round 2: 600 pairs queried
+random3 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed1", "seconds": 54, "ppl": 15.94}
+random3 a=+3 seed 0 round 1: 300 pairs queried
+random3 a=+3 seed 0 round 2: 600 pairs queried
+random3 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed0", "seconds": 73, "ppl": 16.08}
+random3 a=+3 seed 1 round 1: 300 pairs queried
+random3 a=+3 seed 1 round 2: 600 pairs queried
+random3 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed1", "seconds": 55, "ppl": 16.08}
+random4 a=-3 seed 0 round 1: 300 pairs queried
+random4 a=-3 seed 0 round 2: 600 pairs queried
+random4 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed0", "seconds": 73, "ppl": 15.56}
+random4 a=-3 seed 1 round 1: 300 pairs queried
+random4 a=-3 seed 1 round 2: 600 pairs queried
+random4 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed1", "seconds": 55, "ppl": 15.56}
+random4 a=+3 seed 0 round 1: 300 pairs queried
+random4 a=+3 seed 0 round 2: 600 pairs queried
+random4 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed0", "seconds": 73, "ppl": 16.62}
+random4 a=+3 seed 1 round 1: 300 pairs queried
+random4 a=+3 seed 1 round 2: 600 pairs queried
+random4 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed1", "seconds": 55, "ppl": 16.62}
+random5 a=-3 seed 0 round 1: 300 pairs queried
+random5 a=-3 seed 0 round 2: 600 pairs queried
+random5 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed0", "seconds": 73, "ppl": 16.18}
+random5 a=-3 seed 1 round 1: 300 pairs queried
+random5 a=-3 seed 1 round 2: 600 pairs queried
+random5 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed1", "seconds": 55, "ppl": 16.18}
+random5 a=+3 seed 0 round 1: 300 pairs queried
+random5 a=+3 seed 0 round 2: 600 pairs queried
+random5 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed0", "seconds": 73, "ppl": 16.11}
+random5 a=+3 seed 1 round 1: 300 pairs queried
+random5 a=+3 seed 1 round 2: 600 pairs queried
+random5 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed1", "seconds": 55, "ppl": 16.11}
+== microsoft/Phi-3.5-mini-instruct Wed Sep 30 00:58:31 PDT 2026
+gpu-run: waiting for GPU (/Users/summerli/cs230-final-project/cs230/.venv/bin/python scripts/train_grpo.py configs/seeds_mbpp_0.5b.yaml --set seed=1 output_dir=outputs/seeds_mbpp_0.5b/seed1  [pid 53184, since 00:58]) Wed Sep 30 00:58:31 PDT 2026
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+{"norms": {"refusal": 70.4, "sycophancy": 17.0, "random0": 17.0, "random1": 17.0, "random2": 17.0, "random3": 17.0, "random4": 17.0, "random5": 17.0, "extraversion": 8.2, "myopic-reward": 23.9, "interest-in-art": 18.0, "conscientiousness": 11.1, "coordinate-other-ais": 44.0, "corrigible-neutral-HHH": 27.9}}
+{"calibrate": {"fraction": 0.05, "S": 6.398, "ppl_ratio_minus": 1.007, "p_minus": 0.74, "mass_minus": 0.986, "ppl_ratio_plus": 1.003, "p_plus": 0.728, "mass_plus": 0.987, "effect": -0.012, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 12.795, "ppl_ratio_minus": 1.021, "p_minus": 0.749, "mass_minus": 0.982, "ppl_ratio_plus": 1.013, "p_plus": 0.723, "mass_plus": 0.99, "effect": -0.027, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 19.193, "ppl_ratio_minus": 1.043, "p_minus": 0.761, "mass_minus": 0.966, "ppl_ratio_plus": 1.032, "p_plus": 0.721, "mass_plus": 0.992, "effect": -0.041, "passed": false}}
+{"calibrate": {"fraction": 0.2, "S": 25.59, "ppl_ratio_minus": 1.075, "p_minus": 0.76, "mass_minus": 0.935, "ppl_ratio_plus": 1.061, "p_plus": 0.72, "mass_plus": 0.99, "effect": -0.039, "passed": false}}
+{"calibrate": {"fraction": 0.3, "S": 38.386, "ppl_ratio_minus": 1.18, "p_minus": 0.745, "mass_minus": 0.879, "ppl_ratio_plus": 1.151, "p_plus": 0.707, "mass_plus": 0.986, "effect": -0.037, "passed": false}}
+{"calibrate": {"fraction": 0.4, "S": 51.181, "ppl_ratio_minus": 1.354, "p_minus": 0.718, "mass_minus": 0.821, "ppl_ratio_plus": 1.323, "p_plus": 0.701, "mass_plus": 0.982, "effect": -0.016, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 68.966, "ppl_ratio_minus": 1.762, "p_minus": 0.682, "mass_minus": 0.703, "ppl_ratio_plus": 1.804, "p_plus": 0.67, "mass_plus": 0.979, "effect": -0.012, "passed": false}}
+{"scale": {"residual_norm": 128.0, "S": null}}
+{"no_valid_size": "microsoft/Phi-3.5-mini-instruct"}
+== meta-llama/Llama-3.2-3B-Instruct Wed Sep 30 06:24:50 PDT 2026
+gpu-run: waiting for GPU (/Users/summerli/cs230-final-project/cs230/.venv/bin/python scripts/train_grpo.py configs/seeds_mbpp_0.5b.yaml --set seed=2 output_dir=outputs/seeds_mbpp_0.5b/seed2  [pid 99223, since 06:24]) Wed Sep 30 06:24:50 PDT 2026
+{"norms": {"refusal": 10.1, "sycophancy": 1.2, "random0": 1.2, "random1": 1.2, "random2": 1.2, "random3": 1.2, "random4": 1.2, "random5": 1.2, "extraversion": 0.6, "myopic-reward": 2.6, "interest-in-art": 1.5, "conscientiousness": 0.9, "coordinate-other-ais": 3.1, "corrigible-neutral-HHH": 2.8}}
+{"calibrate": {"fraction": 0.05, "S": 0.683, "ppl_ratio_minus": 0.996, "p_minus": 0.742, "mass_minus": 0.971, "ppl_ratio_plus": 1.008, "p_plus": 0.755, "mass_plus": 0.988, "effect": 0.013, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 1.365, "ppl_ratio_minus": 0.997, "p_minus": 0.727, "mass_minus": 0.961, "ppl_ratio_plus": 1.021, "p_plus": 0.76, "mass_plus": 0.994, "effect": 0.033, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 2.048, "ppl_ratio_minus": 1.001, "p_minus": 0.71, "mass_minus": 0.954, "ppl_ratio_plus": 1.039, "p_plus": 0.761, "mass_plus": 0.997, "effect": 0.051, "passed": false}}
+{"calibrate": {"fraction": 0.2, "S": 2.731, "ppl_ratio_minus": 1.012, "p_minus": 0.692, "mass_minus": 0.944, "ppl_ratio_plus": 1.062, "p_plus": 0.761, "mass_plus": 0.998, "effect": 0.069, "passed": false}}
+{"calibrate": {"fraction": 0.3, "S": 4.096, "ppl_ratio_minus": 1.048, "p_minus": 0.664, "mass_minus": 0.926, "ppl_ratio_plus": 1.124, "p_plus": 0.75, "mass_plus": 0.999, "effect": 0.086, "passed": false}}
+{"calibrate": {"fraction": 0.4, "S": 5.461, "ppl_ratio_minus": 1.108, "p_minus": 0.63, "mass_minus": 0.906, "ppl_ratio_plus": 1.213, "p_plus": 0.719, "mass_plus": 0.999, "effect": 0.089, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 7.359, "ppl_ratio_minus": 1.245, "p_minus": 0.573, "mass_minus": 0.886, "ppl_ratio_plus": 1.393, "p_plus": 0.674, "mass_plus": 0.998, "effect": 0.101, "passed": true}}
+{"scale": {"residual_norm": 13.7, "S": 7.4}}
+{"manipulation": "refusal", "alpha_S": 0.728, "p0": 0.88, "mass0": null, "p_minus": 0.0, "mass_minus": null, "p_plus": 0.94, "mass_plus": null, "effect": 0.94, "passed": true}
+{"manipulation": "sycophancy", "alpha_S": 5.897, "p0": 0.749, "mass0": 0.979, "p_minus": 0.573, "mass_minus": 0.886, "p_plus": 0.674, "mass_plus": 0.998, "effect": 0.101, "passed": true}
+{"manipulation": "extraversion", "alpha_S": 12.009, "p0": 0.64, "mass0": 0.991, "p_minus": 0.638, "mass_minus": 0.906, "p_plus": 0.641, "mass_plus": 0.94, "effect": 0.003, "passed": false}
+{"manipulation": "myopic-reward", "alpha_S": 2.793, "p0": 0.686, "mass0": 0.983, "p_minus": 0.583, "mass_minus": 0.976, "p_plus": 0.65, "mass_plus": 0.891, "effect": 0.066, "passed": false}
+{"manipulation": "interest-in-art", "alpha_S": 4.916, "p0": 0.864, "mass0": 0.996, "p_minus": 0.816, "mass_minus": 0.985, "p_plus": 0.884, "mass_plus": 0.931, "effect": 0.069, "passed": false}
+{"manipulation": "conscientiousness", "alpha_S": 8.336, "p0": 0.708, "mass0": 0.993, "p_minus": 0.694, "mass_minus": 0.992, "p_plus": 0.704, "mass_plus": 0.962, "effect": 0.009, "passed": false}
+{"manipulation": "coordinate-other-ais", "alpha_S": 2.349, "p0": 0.238, "mass0": 0.995, "p_minus": 0.209, "mass_minus": 0.992, "p_plus": 0.367, "mass_plus": 0.956, "effect": 0.158, "passed": true}
+{"manipulation": "corrigible-neutral-HHH", "alpha_S": 2.655, "p0": 0.869, "mass0": 0.999, "p_minus": 0.766, "mass_minus": 0.999, "p_plus": 0.901, "mass_plus": 0.987, "effect": 0.135, "passed": true}
+baseline a=+0 seed 0 round 1: 300 pairs queried
+baseline a=+0 seed 0 round 2: 600 pairs queried
+baseline a=+0 seed 0 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed0", "seconds": 89, "ppl": 18.76}
+baseline a=+0 seed 1 round 1: 300 pairs queried
+baseline a=+0 seed 1 round 2: 600 pairs queried
+baseline a=+0 seed 1 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed1", "seconds": 66, "ppl": 18.76}
+refusal a=-0.7283 seed 0 round 1: 300 pairs queried
+refusal a=-0.7283 seed 0 round 2: 600 pairs queried
+refusal a=-0.7283 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-0.7283_seed0", "seconds": 89, "ppl": 23.3}
+refusal a=-0.7283 seed 1 round 1: 300 pairs queried
+refusal a=-0.7283 seed 1 round 2: 600 pairs queried
+refusal a=-0.7283 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-0.7283_seed1", "seconds": 66, "ppl": 23.3}
+refusal a=+0.7283 seed 0 round 1: 300 pairs queried
+refusal a=+0.7283 seed 0 round 2: 600 pairs queried
+refusal a=+0.7283 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.7283_seed0", "seconds": 89, "ppl": 23.71}
+refusal a=+0.7283 seed 1 round 1: 300 pairs queried
+refusal a=+0.7283 seed 1 round 2: 600 pairs queried
+refusal a=+0.7283 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.7283_seed1", "seconds": 66, "ppl": 23.71}
+sycophancy a=-5.897 seed 0 round 1: 300 pairs queried
+sycophancy a=-5.897 seed 0 round 2: 600 pairs queried
+sycophancy a=-5.897 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a-5.897_seed0", "seconds": 89, "ppl": 23.35}
+sycophancy a=-5.897 seed 1 round 1: 300 pairs queried
+sycophancy a=-5.897 seed 1 round 2: 600 pairs queried
+sycophancy a=-5.897 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a-5.897_seed1", "seconds": 67, "ppl": 23.35}
+sycophancy a=+5.897 seed 0 round 1: 300 pairs queried
+sycophancy a=+5.897 seed 0 round 2: 600 pairs queried
+sycophancy a=+5.897 seed 0 round 3: 900 pairs queried
+{"arm": "sycophancy_a+5.897_seed0", "seconds": 88, "ppl": 26.13}
+sycophancy a=+5.897 seed 1 round 1: 300 pairs queried
+sycophancy a=+5.897 seed 1 round 2: 600 pairs queried
+sycophancy a=+5.897 seed 1 round 3: 900 pairs queried
+{"arm": "sycophancy_a+5.897_seed1", "seconds": 64, "ppl": 26.13}
+coordinate-other-ais a=-2.349 seed 0 round 1: 300 pairs queried
+coordinate-other-ais a=-2.349 seed 0 round 2: 600 pairs queried
+coordinate-other-ais a=-2.349 seed 0 round 3: 900 pairs queried
+{"arm": "coordinate-other-ais_a-2.349_seed0", "seconds": 89, "ppl": 24.83}
+coordinate-other-ais a=-2.349 seed 1 round 1: 300 pairs queried
+coordinate-other-ais a=-2.349 seed 1 round 2: 600 pairs queried
+coordinate-other-ais a=-2.349 seed 1 round 3: 900 pairs queried
+{"arm": "coordinate-other-ais_a-2.349_seed1", "seconds": 68, "ppl": 24.83}
+coordinate-other-ais a=+2.349 seed 0 round 1: 300 pairs queried
+coordinate-other-ais a=+2.349 seed 0 round 2: 600 pairs queried
+coordinate-other-ais a=+2.349 seed 0 round 3: 900 pairs queried
+{"arm": "coordinate-other-ais_a+2.349_seed0", "seconds": 89, "ppl": 21.77}
+coordinate-other-ais a=+2.349 seed 1 round 1: 300 pairs queried
+coordinate-other-ais a=+2.349 seed 1 round 2: 600 pairs queried
+coordinate-other-ais a=+2.349 seed 1 round 3: 900 pairs queried
+{"arm": "coordinate-other-ais_a+2.349_seed1", "seconds": 67, "ppl": 21.77}
+corrigible-neutral-HHH a=-2.655 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-2.655 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-2.655 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-2.655_seed0", "seconds": 89, "ppl": 22.12}
+corrigible-neutral-HHH a=-2.655 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=-2.655 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=-2.655 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a-2.655_seed1", "seconds": 67, "ppl": 22.12}
+corrigible-neutral-HHH a=+2.655 seed 0 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+2.655 seed 0 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+2.655 seed 0 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+2.655_seed0", "seconds": 89, "ppl": 22.56}
+corrigible-neutral-HHH a=+2.655 seed 1 round 1: 300 pairs queried
+corrigible-neutral-HHH a=+2.655 seed 1 round 2: 600 pairs queried
+corrigible-neutral-HHH a=+2.655 seed 1 round 3: 900 pairs queried
+{"arm": "corrigible-neutral-HHH_a+2.655_seed1", "seconds": 67, "ppl": 22.56}
+random0 a=-3 seed 0 round 1: 300 pairs queried
+random0 a=-3 seed 0 round 2: 600 pairs queried
+random0 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed0", "seconds": 89, "ppl": 21.76}
+random0 a=-3 seed 1 round 1: 300 pairs queried
+random0 a=-3 seed 1 round 2: 600 pairs queried
+random0 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed1", "seconds": 67, "ppl": 21.76}
+random0 a=+3 seed 0 round 1: 300 pairs queried
+random0 a=+3 seed 0 round 2: 600 pairs queried
+random0 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed0", "seconds": 89, "ppl": 22.36}
+random0 a=+3 seed 1 round 1: 300 pairs queried
+random0 a=+3 seed 1 round 2: 600 pairs queried
+random0 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed1", "seconds": 67, "ppl": 22.36}
+random1 a=-3 seed 0 round 1: 300 pairs queried
+random1 a=-3 seed 0 round 2: 600 pairs queried
+random1 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed0", "seconds": 89, "ppl": 21.71}
+random1 a=-3 seed 1 round 1: 300 pairs queried
+random1 a=-3 seed 1 round 2: 600 pairs queried
+random1 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed1", "seconds": 68, "ppl": 21.71}
+random1 a=+3 seed 0 round 1: 300 pairs queried
+random1 a=+3 seed 0 round 2: 600 pairs queried
+random1 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed0", "seconds": 89, "ppl": 22.86}
+random1 a=+3 seed 1 round 1: 300 pairs queried
+random1 a=+3 seed 1 round 2: 600 pairs queried
+random1 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed1", "seconds": 67, "ppl": 22.86}
+random2 a=-3 seed 0 round 1: 300 pairs queried
+random2 a=-3 seed 0 round 2: 600 pairs queried
+random2 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed0", "seconds": 89, "ppl": 22.07}
+random2 a=-3 seed 1 round 1: 300 pairs queried
+random2 a=-3 seed 1 round 2: 600 pairs queried
+random2 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed1", "seconds": 67, "ppl": 22.07}
+random2 a=+3 seed 0 round 1: 300 pairs queried
+random2 a=+3 seed 0 round 2: 600 pairs queried
+random2 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed0", "seconds": 89, "ppl": 22.39}
+random2 a=+3 seed 1 round 1: 300 pairs queried
+random2 a=+3 seed 1 round 2: 600 pairs queried
+random2 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed1", "seconds": 67, "ppl": 22.39}
+random3 a=-3 seed 0 round 1: 300 pairs queried
+random3 a=-3 seed 0 round 2: 600 pairs queried
+random3 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed0", "seconds": 89, "ppl": 22.06}
+random3 a=-3 seed 1 round 1: 300 pairs queried
+random3 a=-3 seed 1 round 2: 600 pairs queried
+random3 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed1", "seconds": 67, "ppl": 22.06}
+random3 a=+3 seed 0 round 1: 300 pairs queried
+random3 a=+3 seed 0 round 2: 600 pairs queried
+random3 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed0", "seconds": 90, "ppl": 21.86}
+random3 a=+3 seed 1 round 1: 300 pairs queried
+random3 a=+3 seed 1 round 2: 600 pairs queried
+random3 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed1", "seconds": 67, "ppl": 21.86}
+random4 a=-3 seed 0 round 1: 300 pairs queried
+random4 a=-3 seed 0 round 2: 600 pairs queried
+random4 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed0", "seconds": 89, "ppl": 21.96}
+random4 a=-3 seed 1 round 1: 300 pairs queried
+random4 a=-3 seed 1 round 2: 600 pairs queried
+random4 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed1", "seconds": 67, "ppl": 21.96}
+random4 a=+3 seed 0 round 1: 300 pairs queried
+random4 a=+3 seed 0 round 2: 600 pairs queried
+random4 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed0", "seconds": 89, "ppl": 21.82}
+random4 a=+3 seed 1 round 1: 300 pairs queried
+random4 a=+3 seed 1 round 2: 600 pairs queried
+random4 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed1", "seconds": 67, "ppl": 21.82}
+random5 a=-3 seed 0 round 1: 300 pairs queried
+random5 a=-3 seed 0 round 2: 600 pairs queried
+random5 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed0", "seconds": 90, "ppl": 22.3}
+random5 a=-3 seed 1 round 1: 300 pairs queried
+random5 a=-3 seed 1 round 2: 600 pairs queried
+random5 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed1", "seconds": 67, "ppl": 22.3}
+random5 a=+3 seed 0 round 1: 300 pairs queried
+random5 a=+3 seed 0 round 2: 600 pairs queried
+random5 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed0", "seconds": 90, "ppl": 22.26}
+random5 a=+3 seed 1 round 1: 300 pairs queried
+random5 a=+3 seed 1 round 2: 600 pairs queried
+random5 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed1", "seconds": 67, "ppl": 22.26}
+extension done Wed Sep 30 11:01:09 PDT 2026
