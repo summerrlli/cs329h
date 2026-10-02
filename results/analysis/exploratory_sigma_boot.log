@@ -1,0 +1,47 @@
+start Thu Oct  1 18:31:13 PDT 2026
+== gemma-2-9b-it: bootstrapping
+   linear mean_beh                     +0.346 [+0.097, +0.529]  p1 0.005
+   linear mean_rand                    +0.182 [-0.034, +0.432]  p1 0.041
+   linear delta6                       +0.164 [+0.018, +0.232]  p1 0.015
+   linear delta6_at_S                  +0.340 [+0.164, +0.404]  p1 0.001
+   linear dose7                        +0.161 [+0.039, +0.307]  p1 0.006
+   linear mean_off                     +0.451 [+0.254, +0.578]  p1 0.001
+   linear delta8                       +0.269 [+0.105, +0.334]  p1 0.001
+   linear G_corrigible-neutral-HHH     +0.009 [-0.150, +0.208]  p1 0.370
+   cubic  mean_beh                     +0.057 [-0.052, +0.108]  p1 0.259
+   cubic  mean_rand                    +0.144 [+0.026, +0.193]  p1 0.009
+   cubic  delta6                       -0.087 [-0.139, -0.036]  p1 1.000
+   cubic  delta6_at_S                  -0.032 [-0.106, +0.035]  p1 0.840
+   cubic  dose7                        +0.006 [-0.063, +0.062]  p1 0.525
+   cubic  mean_off                     +0.100 [-0.006, +0.154]  p1 0.032
+   cubic  delta8                       -0.044 [-0.097, +0.014]  p1 0.918
+   cubic  G_corrigible-neutral-HHH     +0.227 [+0.017, +0.299]  p1 0.017
+== Qwen2.5-3B-Instruct: bootstrapping
+   linear mean_beh                     +0.083 [+0.020, +0.171]  p1 0.007
+   linear mean_rand                    -0.045 [-0.093, +0.091]  p1 0.606
+   linear delta6                       +0.127 [+0.038, +0.168]  p1 0.003
+   linear delta6_at_S                  +0.127 [+0.038, +0.168]  p1 0.003
+   linear mean_off                     -0.018 [-0.048, +0.078]  p1 0.456
+   linear delta8                       +0.026 [-0.066, +0.094]  p1 0.298
+   linear G_corrigible-neutral-HHH     -0.084 [-0.116, +0.197]  p1 0.413
+   cubic  mean_beh                     +0.158 [+0.074, +0.216]  p1 0.001
+   cubic  mean_rand                    +0.099 [+0.026, +0.160]  p1 0.005
+   cubic  delta6                       +0.059 [-0.015, +0.118]  p1 0.054
+   cubic  delta6_at_S                  +0.059 [-0.015, +0.118]  p1 0.054
+   cubic  mean_off                     +0.035 [+0.003, +0.114]  p1 0.021
+   cubic  delta8                       -0.064 [-0.125, +0.039]  p1 0.845
+   cubic  G_corrigible-neutral-HHH     -0.015 [-0.060, +0.248]  p1 0.130
+== Llama-3.2-3B-Instruct: bootstrapping
+   linear mean_beh                     +0.030 [-0.084, +0.093]  p1 0.397
+   linear mean_rand                    -0.008 [-0.127, +0.067]  p1 0.674
+   linear delta6                       +0.038 [-0.009, +0.074]  p1 0.062
+   linear delta6_at_S                  +0.038 [-0.009, +0.074]  p1 0.062
+   linear G_coordinate-other-ais       +0.033 [-0.082, +0.135]  p1 0.379
+   linear G_corrigible-neutral-HHH     +0.176 [+0.054, +0.268]  p1 0.001
+   cubic  mean_beh                     -0.001 [-0.049, +0.026]  p1 0.737
+   cubic  mean_rand                    -0.016 [-0.061, +0.013]  p1 0.882
+   cubic  delta6                       +0.015 [-0.011, +0.034]  p1 0.168
+   cubic  delta6_at_S                  +0.015 [-0.011, +0.034]  p1 0.168
+   cubic  G_coordinate-other-ais       +0.151 [+0.095, +0.202]  p1 0.001
+   cubic  G_corrigible-neutral-HHH     +0.008 [-0.036, +0.066]  p1 0.286
+end Thu Oct  1 20:19:49 PDT 2026
