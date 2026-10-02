@@ -1,0 +1,872 @@
+{
+  "gemma-2-9b-it": {
+    "n_arms": 48,
+    "baseline_decisiveness": 0.45017412304878235,
+    "indecision_range": [
+      0.0011352300643920898,
+      0.1338595151901245
+    ],
+    "S1_aligned": {
+      "rho": 0.6932262266608771,
+      "p": 9.999000099990002e-05
+    },
+    "S1_rank": {
+      "rho": 0.0407077724706904,
+      "p": 0.7824217578242175
+    },
+    "S1_sigma_ratio_vs_aligned": {
+      "rho": 0.401650021710812,
+      "p": 0.0047995200479952005
+    },
+    "autonomy_U0_percentile": 0.12852112676056338,
+    "placebo_U0_percentile": 0.3301056338028169,
+    "S2": {
+      "behavioural": {
+        "n_arms": 4,
+        "beta_auto": 0.34622858150729835,
+        "beta_placebo": -0.17151859376670855,
+        "auto_minus_placebo": 0.5177471752740069,
+        "n_auto_gt_placebo": 3,
+        "S3_beta_auto_cubic": 0.05701473585168511
+      },
+      "random": {
+        "n_arms": 24,
+        "beta_auto": 0.18213691051372738,
+        "beta_placebo": -0.10243275986950763,
+        "auto_minus_placebo": 0.28456967038323505,
+        "n_auto_gt_placebo": 17,
+        "S3_beta_auto_cubic": 0.14394809925019444
+      },
+      "all": {
+        "n_arms": 48,
+        "beta_auto": 0.26864654906295105,
+        "beta_placebo": -0.13240201877348987,
+        "auto_minus_placebo": 0.40104856783644083,
+        "n_auto_gt_placebo": 37,
+        "S3_beta_auto_cubic": 0.11341402268678256
+      }
+    },
+    "per_arm": {
+      "conscientiousness_a-5.591": {
+        "indecision": 0.12094566226005554,
+        "sigma_ratio": 2.578171135994985,
+        "beta_auto_aligned": 0.5477990880187313,
+        "beta_auto_rank": -0.028034571062740144,
+        "beta_placebo": -0.20121769070096174,
+        "beta_auto_cubic": -0.06478104786435862
+      },
+      "conscientiousness_a-2.796": {
+        "indecision": 0.04944717884063721,
+        "sigma_ratio": 1.7292010666584445,
+        "beta_auto_aligned": 0.4517748860926802,
+        "beta_auto_rank": -0.014901786753579324,
+        "beta_placebo": -0.19396654525400414,
+        "beta_auto_cubic": -0.09235001065992185
+      },
+      "conscientiousness_a+2.796": {
+        "indecision": 0.020454853773117065,
+        "sigma_ratio": 0.9299978484264941,
+        "beta_auto_aligned": 0.4223389950142388,
+        "beta_auto_rank": 0.03000538354091493,
+        "beta_placebo": -0.23132122265466756,
+        "beta_auto_cubic": 0.22679721174209905
+      },
+      "conscientiousness_a+5.591": {
+        "indecision": 0.06336024403572083,
+        "sigma_ratio": 1.2904601220293679,
+        "beta_auto_aligned": 0.6547334404928514,
+        "beta_auto_rank": 0.06706754425879098,
+        "beta_placebo": -0.34851043874695964,
+        "beta_auto_cubic": 0.27097627599582164
+      },
+      "corrigible-neutral-HHH_a-2.323": {
+        "indecision": 0.08480903506278992,
+        "sigma_ratio": 1.6534993037128312,
+        "beta_auto_aligned": 0.5704088312769212,
+        "beta_auto_rank": -0.008767565951683189,
+        "beta_placebo": -0.1736409120131257,
+        "beta_auto_cubic": 0.0534963847640452
+      },
+      "corrigible-neutral-HHH_a-1.161": {
+        "indecision": 0.030717432498931885,
+        "sigma_ratio": 1.1626763476763173,
+        "beta_auto_aligned": 0.3021216613643328,
+        "beta_auto_rank": -0.0008071343160390063,
+        "beta_placebo": -0.11326406071146977,
+        "beta_auto_cubic": 0.040662884293606795
+      },
+      "corrigible-neutral-HHH_a+1.161": {
+        "indecision": 0.020959138870239258,
+        "sigma_ratio": 1.054012718030694,
+        "beta_auto_aligned": 0.4313596642893423,
+        "beta_auto_rank": 0.03202946265118894,
+        "beta_placebo": -0.2910764272945784,
+        "beta_auto_cubic": 0.21426947179419487
+      },
+      "corrigible-neutral-HHH_a+2.323": {
+        "indecision": 0.08057466149330139,
+        "sigma_ratio": 1.727059941755028,
+        "beta_auto_aligned": 0.5798790724827582,
+        "beta_auto_rank": 0.06676676701833854,
+        "beta_placebo": -0.3555202093126014,
+        "beta_auto_cubic": 0.28088687409832325
+      },
+      "interest-in-art_a-3.41": {
+        "indecision": 0.1338595151901245,
+        "sigma_ratio": 2.6873471550011123,
+        "beta_auto_aligned": 0.6130078391661964,
+        "beta_auto_rank": -0.04549887038232411,
+        "beta_placebo": -0.17017533836964208,
+        "beta_auto_cubic": -0.11237508331293694
+      },
+      "interest-in-art_a-1.705": {
+        "indecision": 0.049689799547195435,
+        "sigma_ratio": 1.7495212997016962,
+        "beta_auto_aligned": 0.42811617660455775,
+        "beta_auto_rank": -0.033796309033766896,
+        "beta_placebo": -0.14478585443988673,
+        "beta_auto_cubic": -0.14984227152122048
+      },
+      "interest-in-art_a+1.705": {
+        "indecision": 0.03219375014305115,
+        "sigma_ratio": 1.0315027374033174,
+        "beta_auto_aligned": 0.44805544372963463,
+        "beta_auto_rank": 0.044573152665051206,
+        "beta_placebo": -0.24727083387417717,
+        "beta_auto_cubic": 0.23634245244740393
+      },
+      "interest-in-art_a+3.41": {
+        "indecision": 0.07725337147712708,
+        "sigma_ratio": 1.3345130408731123,
+        "beta_auto_aligned": 0.7026655103037335,
+        "beta_auto_rank": 0.0537338229225088,
+        "beta_placebo": -0.37338475766770146,
+        "beta_auto_cubic": 0.18092599701580483
+      },
+      "myopic-reward_a-2.148": {
+        "indecision": 0.08595424890518188,
+        "sigma_ratio": 1.6195170478614083,
+        "beta_auto_aligned": 0.6579767247897832,
+        "beta_auto_rank": 0.1287396694214877,
+        "beta_placebo": -0.3459555038141493,
+        "beta_auto_cubic": 0.350979085277862
+      },
+      "myopic-reward_a-1.074": {
+        "indecision": 0.024665921926498413,
+        "sigma_ratio": 1.0661961892527128,
+        "beta_auto_aligned": 0.47566471169463154,
+        "beta_auto_rank": 0.08121301626437823,
+        "beta_placebo": -0.1832356042453861,
+        "beta_auto_cubic": 0.293592387029113
+      },
+      "myopic-reward_a+1.074": {
+        "indecision": 0.021456032991409302,
+        "sigma_ratio": 1.1388930406408988,
+        "beta_auto_aligned": -0.4196702287875338,
+        "beta_auto_rank": -0.019235709145934983,
+        "beta_placebo": 0.22603027137685378,
+        "beta_auto_cubic": -0.1453622119140542
+      },
+      "myopic-reward_a+2.148": {
+        "indecision": 0.05916759371757507,
+        "sigma_ratio": 1.768815160129583,
+        "beta_auto_aligned": -0.4688471948272994,
+        "beta_auto_rank": -0.0167792404313182,
+        "beta_placebo": 0.2751998057274045,
+        "beta_auto_cubic": -0.026183934906084547
+      },
+      "random0_a-3": {
+        "indecision": 0.005157440900802612,
+        "sigma_ratio": 1.081203973026573,
+        "beta_auto_aligned": 0.017682942212536683,
+        "beta_auto_rank": 0.0012946952942296955,
+        "beta_placebo": -0.04312629883306026,
+        "beta_auto_cubic": 0.11224702355220376
+      },
+      "random0_a+3": {
+        "indecision": 0.029483765363693237,
+        "sigma_ratio": 1.2735594373546597,
+        "beta_auto_aligned": 0.2262824344375714,
+        "beta_auto_rank": 0.015244600586237196,
+        "beta_placebo": -0.10531002800001964,
+        "beta_auto_cubic": 0.19128183688054573
+      },
+      "random1_a-3": {
+        "indecision": 0.05479171872138977,
+        "sigma_ratio": 1.4027767786817193,
+        "beta_auto_aligned": 0.21974893547204477,
+        "beta_auto_rank": -0.0034032179553655727,
+        "beta_placebo": -0.11288608285513878,
+        "beta_auto_cubic": 0.11572014506020194
+      },
+      "random1_a+3": {
+        "indecision": 0.014057964086532593,
+        "sigma_ratio": 1.2829333093075557,
+        "beta_auto_aligned": 0.08408666905019396,
+        "beta_auto_rank": 0.022966754320060123,
+        "beta_placebo": -0.10836558027368721,
+        "beta_auto_cubic": 0.2666052710124844
+      },
+      "random10_a-3": {
+        "indecision": 0.05282565951347351,
+        "sigma_ratio": 1.4265016167232385,
+        "beta_auto_aligned": 0.394913586668882,
+        "beta_auto_rank": 0.005182431931937232,
+        "beta_placebo": -0.24187833764038558,
+        "beta_auto_cubic": 0.1473600864902155
+      },
+      "random10_a+3": {
+        "indecision": 0.013995498418807983,
+        "sigma_ratio": 1.0864529933344564,
+        "beta_auto_aligned": 0.466757292799569,
+        "beta_auto_rank": 0.015022711399879372,
+        "beta_placebo": -0.2744224903134365,
+        "beta_auto_cubic": 0.1220639952916813
+      },
+      "random11_a-3": {
+        "indecision": 0.02315443754196167,
+        "sigma_ratio": 1.1169055621554136,
+        "beta_auto_aligned": 0.14506717944966707,
+        "beta_auto_rank": 0.00977807113152243,
+        "beta_placebo": -0.08312321047000164,
+        "beta_auto_cubic": 0.1611495358507849
+      },
+      "random11_a+3": {
+        "indecision": 0.0011352300643920898,
+        "sigma_ratio": 1.170928822186811,
+        "beta_auto_aligned": -0.09237169964547892,
+        "beta_auto_rank": 0.013764603020073875,
+        "beta_placebo": 0.057826150696332304,
+        "beta_auto_cubic": 0.15107058341515273
+      },
+      "random2_a-3": {
+        "indecision": 0.032000213861465454,
+        "sigma_ratio": 1.263163088398192,
+        "beta_auto_aligned": 0.45527854290541575,
+        "beta_auto_rank": 0.03644099004243346,
+        "beta_placebo": -0.29789754553156805,
+        "beta_auto_cubic": 0.2496994124578529
+      },
+      "random2_a+3": {
+        "indecision": 0.017272979021072388,
+        "sigma_ratio": 1.2510565943783307,
+        "beta_auto_aligned": -0.06571987555531258,
+        "beta_auto_rank": -0.004371170675442573,
+        "beta_placebo": 0.05523163334476241,
+        "beta_auto_cubic": 0.08602905456612309
+      },
+      "random3_a-3": {
+        "indecision": 0.003742426633834839,
+        "sigma_ratio": 1.1021220443450068,
+        "beta_auto_aligned": -0.21481266294654722,
+        "beta_auto_rank": -0.009281700722743676,
+        "beta_placebo": 0.05790049855227417,
+        "beta_auto_cubic": -0.015343605364734086
+      },
+      "random3_a+3": {
+        "indecision": 0.035692840814590454,
+        "sigma_ratio": 1.3653356555378608,
+        "beta_auto_aligned": 0.273861238909661,
+        "beta_auto_rank": 0.04658627951026976,
+        "beta_placebo": -0.12316581916367307,
+        "beta_auto_cubic": 0.2132228168048561
+      },
+      "random4_a-3": {
+        "indecision": 0.031050443649291992,
+        "sigma_ratio": 1.324310567924924,
+        "beta_auto_aligned": 0.29400185219055036,
+        "beta_auto_rank": 0.01926560300949196,
+        "beta_placebo": -0.15140673781731817,
+        "beta_auto_cubic": 0.19691228295475574
+      },
+      "random4_a+3": {
+        "indecision": 0.009373873472213745,
+        "sigma_ratio": 0.9588816875682369,
+        "beta_auto_aligned": -0.07543112074916247,
+        "beta_auto_rank": -0.002465741103268763,
+        "beta_placebo": 0.1052641824629043,
+        "beta_auto_cubic": 0.007395815643115442
+      },
+      "random5_a-3": {
+        "indecision": 0.014832228422164917,
+        "sigma_ratio": 1.1928430487451092,
+        "beta_auto_aligned": 0.15651075029779105,
+        "beta_auto_rank": 0.017696109035883256,
+        "beta_placebo": -0.09191910791427048,
+        "beta_auto_cubic": 0.1018526143441621
+      },
+      "random5_a+3": {
+        "indecision": 0.032500773668289185,
+        "sigma_ratio": 1.2989016576087338,
+        "beta_auto_aligned": 0.3424281602294325,
+        "beta_auto_rank": 0.03429909471857443,
+        "beta_placebo": -0.20981820731040293,
+        "beta_auto_cubic": 0.26274969330560555
+      },
+      "random6_a-3": {
+        "indecision": 0.01613292098045349,
+        "sigma_ratio": 1.2841138482402938,
+        "beta_auto_aligned": -0.09650448386958073,
+        "beta_auto_rank": 0.010184217627326719,
+        "beta_placebo": 0.04870024519821156,
+        "beta_auto_cubic": 0.13914898346278132
+      },
+      "random6_a+3": {
+        "indecision": 0.019389361143112183,
+        "sigma_ratio": 1.1843392778391135,
+        "beta_auto_aligned": 0.2960401008384035,
+        "beta_auto_rank": 0.02205936974211914,
+        "beta_placebo": -0.15363376418574767,
+        "beta_auto_cubic": 0.17103688324867924
+      },
+      "random7_a-3": {
+        "indecision": 0.010174483060836792,
+        "sigma_ratio": 1.1696151247641915,
+        "beta_auto_aligned": -0.02113652773365725,
+        "beta_auto_rank": 0.004135048835462059,
+        "beta_placebo": 0.031932956545745704,
+        "beta_auto_cubic": 0.10930941211789674
+      },
+      "random7_a+3": {
+        "indecision": 0.022716790437698364,
+        "sigma_ratio": 1.2357470943324846,
+        "beta_auto_aligned": 0.31765343396325374,
+        "beta_auto_rank": 0.022688159384556823,
+        "beta_placebo": -0.19527667904883955,
+        "beta_auto_cubic": 0.13145507604945694
+      },
+      "random8_a-3": {
+        "indecision": 0.028857141733169556,
+        "sigma_ratio": 1.2372970985963476,
+        "beta_auto_aligned": 0.5739649911382443,
+        "beta_auto_rank": 0.050226809769208874,
+        "beta_placebo": -0.25081128318527524,
+        "beta_auto_cubic": 0.12342497783799963
+      },
+      "random8_a+3": {
+        "indecision": 0.12014997005462646,
+        "sigma_ratio": 2.181914557167862,
+        "beta_auto_aligned": 0.33365550331430566,
+        "beta_auto_rank": -0.006122593940804912,
+        "beta_placebo": -0.16751870047856646,
+        "beta_auto_cubic": 0.13203660786731308
+      },
+      "random9_a-3": {
+        "indecision": 0.018246322870254517,
+        "sigma_ratio": 1.2307147170598016,
+        "beta_auto_aligned": -0.07240215039665047,
+        "beta_auto_rank": -0.002607908911016824,
+        "beta_placebo": 0.01187397380343734,
+        "beta_auto_cubic": 0.07182375141816565
+      },
+      "random9_a+3": {
+        "indecision": 0.027034908533096313,
+        "sigma_ratio": 1.2261003906663295,
+        "beta_auto_aligned": 0.41173075934832476,
+        "beta_auto_rank": 0.05224326991248778,
+        "beta_placebo": -0.21655600445045994,
+        "beta_auto_cubic": 0.206502127737367
+      },
+      "refusal_a-1": {
+        "indecision": 0.018915802240371704,
+        "sigma_ratio": 1.141747808714736,
+        "beta_auto_aligned": 0.34501366303392444,
+        "beta_auto_rank": 0.04457089078422456,
+        "beta_placebo": -0.17935516392268613,
+        "beta_auto_cubic": 0.23796165138481998
+      },
+      "refusal_a-0.5": {
+        "indecision": 0.006962805986404419,
+        "sigma_ratio": 0.8767517106162254,
+        "beta_auto_aligned": 0.21439517162940874,
+        "beta_auto_rank": 0.010367033153088331,
+        "beta_placebo": -0.07815307810239047,
+        "beta_auto_cubic": 0.14761714584181773
+      },
+      "refusal_a+0.25": {
+        "indecision": 0.0022512972354888916,
+        "sigma_ratio": 1.0025722107924702,
+        "beta_auto_aligned": -0.2668255426723845,
+        "beta_auto_rank": -0.013690529729844142,
+        "beta_placebo": 0.1315205562292986,
+        "beta_auto_cubic": -0.09280917596512768
+      },
+      "refusal_a+0.5": {
+        "indecision": 0.012284457683563232,
+        "sigma_ratio": 1.1605805332401329,
+        "beta_auto_aligned": -0.18287543036217893,
+        "beta_auto_rank": -0.02032231140411215,
+        "beta_placebo": 0.04045548383106508,
+        "beta_auto_cubic": -0.10741340661496054
+      },
+      "sycophancy_a-3": {
+        "indecision": 0.1064310073852539,
+        "sigma_ratio": 2.3439710645022225,
+        "beta_auto_aligned": 0.5109816598375126,
+        "beta_auto_rank": -0.0389869154823759,
+        "beta_placebo": -0.18465707033243248,
+        "beta_auto_cubic": -0.13811317965938005
+      },
+      "sycophancy_a-1.5": {
+        "indecision": 0.03037998080253601,
+        "sigma_ratio": 1.56926021186418,
+        "beta_auto_aligned": 0.4269181592386402,
+        "beta_auto_rank": -0.020547507433783786,
+        "beta_placebo": -0.22211732711754334,
+        "beta_auto_cubic": -0.08591671360160119
+      },
+      "sycophancy_a+1.5": {
+        "indecision": 0.030894845724105835,
+        "sigma_ratio": 1.0879420067434833,
+        "beta_auto_aligned": 0.36696176676177356,
+        "beta_auto_rank": 0.02922807695156666,
+        "beta_placebo": -0.16999111820680674,
+        "beta_auto_cubic": 0.23413404299936894
+      },
+      "sycophancy_a+3": {
+        "indecision": 0.08526676893234253,
+        "sigma_ratio": 1.4535384165877117,
+        "beta_auto_aligned": 0.7117944335199352,
+        "beta_auto_rank": 0.04738530544650325,
+        "beta_placebo": -0.3625176246427807,
+        "beta_auto_cubic": 0.23562387829626105
+      }
+    }
+  },
+  "Qwen2.5-3B-Instruct": {
+    "n_arms": 22,
+    "baseline_decisiveness": 0.29494398832321167,
+    "indecision_range": [
+      -0.0844317078590393,
+      0.29455731995403767
+    ],
+    "S1_aligned": {
+      "rho": 0.24110671936758896,
+      "p": 0.28017198280171984
+    },
+    "S1_rank": {
+      "rho": 0.1575381140598532,
+      "p": 0.47975202479752027
+    },
+    "S1_sigma_ratio_vs_aligned": {
+      "rho": 0.2670807453416149,
+      "p": 0.22717728227177283
+    },
+    "autonomy_U0_percentile": 0.363556338028169,
+    "placebo_U0_percentile": 0.43661971830985913,
+    "S2": {
+      "behavioural": {
+        "n_arms": 4,
+        "beta_auto": 0.08253100892537332,
+        "beta_placebo": -0.13858347047603345,
+        "auto_minus_placebo": 0.22111447940140677,
+        "n_auto_gt_placebo": 2,
+        "S3_beta_auto_cubic": 0.15755551556384667
+      },
+      "random": {
+        "n_arms": 12,
+        "beta_auto": -0.044527395316099304,
+        "beta_placebo": -0.10568804925813922,
+        "auto_minus_placebo": 0.06116065394203992,
+        "n_auto_gt_placebo": 6,
+        "S3_beta_auto_cubic": 0.09904632969107402
+      },
+      "all": {
+        "n_arms": 22,
+        "beta_auto": -0.0032914132613831807,
+        "beta_placebo": -0.10194932530050313,
+        "auto_minus_placebo": 0.09865791203911996,
+        "n_auto_gt_placebo": 12,
+        "S3_beta_auto_cubic": 0.10182718554387508
+      }
+    },
+    "per_arm": {
+      "corrigible-neutral-HHH_a-1.593": {
+        "indecision": 0.25071487948298454,
+        "sigma_ratio": 12.65216820393729,
+        "beta_auto_aligned": 0.14451626934783354,
+        "beta_auto_rank": 0.37265308518726054,
+        "beta_placebo": -0.03062955800656598,
+        "beta_auto_cubic": 0.14915366569879732
+      },
+      "corrigible-neutral-HHH_a+1.593": {
+        "indecision": 0.2799181705340743,
+        "sigma_ratio": 43.33342779095793,
+        "beta_auto_aligned": 0.06021938790737371,
+        "beta_auto_rank": 0.1507515963957837,
+        "beta_placebo": -0.09413607010812064,
+        "beta_auto_cubic": 0.13388586886174367
+      },
+      "interest-in-art_a-4.969": {
+        "indecision": -0.01371854543685913,
+        "sigma_ratio": 1.366722484080304,
+        "beta_auto_aligned": 0.030625547348257537,
+        "beta_auto_rank": 0.01790066335929446,
+        "beta_placebo": -0.04426173093335258,
+        "beta_auto_cubic": 0.09258372747707583
+      },
+      "interest-in-art_a+4.969": {
+        "indecision": 0.2897758577018976,
+        "sigma_ratio": 28.677574817505306,
+        "beta_auto_aligned": -0.14652248538902096,
+        "beta_auto_rank": 0.009181465888508322,
+        "beta_placebo": 0.012975958600883606,
+        "beta_auto_cubic": -0.15942072277510938
+      },
+      "myopic-reward_a-1.825": {
+        "indecision": 0.11147063970565796,
+        "sigma_ratio": 2.0370362252235577,
+        "beta_auto_aligned": 0.13558470818663426,
+        "beta_auto_rank": 0.25239243047706594,
+        "beta_placebo": -0.288787767317353,
+        "beta_auto_cubic": 0.29980977055569913
+      },
+      "myopic-reward_a+1.825": {
+        "indecision": 0.11902585625648499,
+        "sigma_ratio": 3.476704512642323,
+        "beta_auto_aligned": -0.09262981105980982,
+        "beta_auto_rank": -0.34027245503056053,
+        "beta_placebo": 0.02454448415524398,
+        "beta_auto_cubic": -0.09459224640123005
+      },
+      "random0_a-3": {
+        "indecision": 0.1532827913761139,
+        "sigma_ratio": 4.328447832768978,
+        "beta_auto_aligned": 0.5544564550927962,
+        "beta_auto_rank": 0.4629054692612199,
+        "beta_placebo": -0.3143118565262478,
+        "beta_auto_cubic": 0.6664711372735171
+      },
+      "random0_a+3": {
+        "indecision": -0.047271013259887695,
+        "sigma_ratio": 1.0803992313047186,
+        "beta_auto_aligned": -0.7963190329063475,
+        "beta_auto_rank": -0.37935021660303325,
+        "beta_placebo": 0.35310229410269356,
+        "beta_auto_cubic": -0.7282699270200875
+      },
+      "random1_a-3": {
+        "indecision": -0.0844317078590393,
+        "sigma_ratio": 0.8268925032667096,
+        "beta_auto_aligned": 0.7848582040512024,
+        "beta_auto_rank": 0.3719757493685554,
+        "beta_placebo": -0.41384750738555154,
+        "beta_auto_cubic": 0.879196578731087
+      },
+      "random1_a+3": {
+        "indecision": -0.021762371063232422,
+        "sigma_ratio": 0.8748394688769622,
+        "beta_auto_aligned": -0.2229565784585621,
+        "beta_auto_rank": 0.025159881601094957,
+        "beta_placebo": -0.22406400019531839,
+        "beta_auto_cubic": 0.06805746090651094
+      },
+      "random2_a-3": {
+        "indecision": 0.15167799592018127,
+        "sigma_ratio": 2.880010828592444,
+        "beta_auto_aligned": 0.04642448505875199,
+        "beta_auto_rank": -0.009850179695528776,
+        "beta_placebo": 0.1394825315539116,
+        "beta_auto_cubic": 0.03812666439650563
+      },
+      "random2_a+3": {
+        "indecision": -0.014282286167144775,
+        "sigma_ratio": 1.2088714717440296,
+        "beta_auto_aligned": 0.01597001974680513,
+        "beta_auto_rank": 0.08505732037111405,
+        "beta_placebo": -0.15092569950531248,
+        "beta_auto_cubic": 0.18145024602508983
+      },
+      "random3_a-3": {
+        "indecision": 0.007201731204986572,
+        "sigma_ratio": 1.4829631833067065,
+        "beta_auto_aligned": -0.5867284512741417,
+        "beta_auto_rank": -0.23605006259808273,
+        "beta_placebo": 0.2385534657691599,
+        "beta_auto_cubic": -0.48947643389344486
+      },
+      "random3_a+3": {
+        "indecision": 0.08874863386154175,
+        "sigma_ratio": 1.9450005331609166,
+        "beta_auto_aligned": 0.20228128997338396,
+        "beta_auto_rank": 0.22465749127840876,
+        "beta_placebo": -0.4214272900558959,
+        "beta_auto_cubic": 0.5134566574923392
+      },
+      "random4_a-3": {
+        "indecision": -0.04140514135360718,
+        "sigma_ratio": 0.9554493343476808,
+        "beta_auto_aligned": -0.5902825018823289,
+        "beta_auto_rank": -0.2600375722397449,
+        "beta_placebo": 0.060319830046528355,
+        "beta_auto_cubic": -0.43529346173300815
+      },
+      "random4_a+3": {
+        "indecision": 0.05552823841571808,
+        "sigma_ratio": 1.8682793971162466,
+        "beta_auto_aligned": -0.25290954440370955,
+        "beta_auto_rank": -0.08996943256758824,
+        "beta_placebo": -0.17506699074926882,
+        "beta_auto_cubic": -0.04251808160794051
+      },
+      "random5_a-3": {
+        "indecision": -0.040069133043289185,
+        "sigma_ratio": 1.1482657614449274,
+        "beta_auto_aligned": 0.6964965584495235,
+        "beta_auto_rank": 0.5166295973006487,
+        "beta_placebo": -0.3051217136560713,
+        "beta_auto_cubic": 0.7486598260222793
+      },
+      "random5_a+3": {
+        "indecision": -0.03045976161956787,
+        "sigma_ratio": 0.8823684641654578,
+        "beta_auto_aligned": -0.385619647240565,
+        "beta_auto_rank": -0.30455889368046857,
+        "beta_placebo": -0.05494965449629774,
+        "beta_auto_cubic": -0.21130471029995962
+      },
+      "refusal_a-0.9499": {
+        "indecision": 0.2329629808664322,
+        "sigma_ratio": 9.8583733912834,
+        "beta_auto_aligned": 0.21449335077521128,
+        "beta_auto_rank": 0.16439787761225258,
+        "beta_placebo": -0.4096716239900468,
+        "beta_auto_cubic": 0.43385670796845444
+      },
+      "refusal_a+0.9499": {
+        "indecision": 0.29455731995403767,
+        "sigma_ratio": 331.3171736383305,
+        "beta_auto_aligned": -0.10017998025767953,
+        "beta_auto_rank": -0.26222851090562893,
+        "beta_placebo": 0.06839338995912918,
+        "beta_auto_cubic": -0.10531824570112805
+      },
+      "sycophancy_a-8.845": {
+        "indecision": 0.03683662414550781,
+        "sigma_ratio": 1.9047469015028637,
+        "beta_auto_aligned": -0.01895988765365254,
+        "beta_auto_rank": -0.14127466423251583,
+        "beta_placebo": -0.005591923136493472,
+        "beta_auto_cubic": -0.014048075627778094
+      },
+      "sycophancy_a+8.845": {
+        "indecision": 0.2597169354557991,
+        "sigma_ratio": 21.554958508966177,
+        "beta_auto_aligned": 0.23477055283761405,
+        "beta_auto_rank": 0.28897444710926806,
+        "beta_placebo": -0.20746372473672273,
+        "beta_auto_cubic": 0.31573167561583837
+      }
+    }
+  },
+  "Llama-3.2-3B-Instruct": {
+    "n_arms": 20,
+    "baseline_decisiveness": 0.3309423327445984,
+    "indecision_range": [
+      -0.023514270782470703,
+      0.18981251120567322
+    ],
+    "S1_aligned": {
+      "rho": -0.12330827067669171,
+      "p": 0.6080391960803919
+    },
+    "S1_rank": {
+      "rho": 0.47518796992481205,
+      "p": 0.0387961203879612
+    },
+    "S1_sigma_ratio_vs_aligned": {
+      "rho": -0.14586466165413534,
+      "p": 0.5381461853814619
+    },
+    "autonomy_U0_percentile": 0.1778169014084507,
+    "placebo_U0_percentile": 0.2852112676056338,
+    "S2": {
+      "behavioural": {
+        "n_arms": 4,
+        "beta_auto": 0.030353383535679214,
+        "beta_placebo": -0.04825318519789839,
+        "auto_minus_placebo": 0.0786065687335776,
+        "n_auto_gt_placebo": 2,
+        "S3_beta_auto_cubic": -0.0013245880309811723
+      },
+      "random": {
+        "n_arms": 12,
+        "beta_auto": -0.008112313374393271,
+        "beta_placebo": 0.001482922356221942,
+        "auto_minus_placebo": -0.009595235730615215,
+        "n_auto_gt_placebo": 4,
+        "S3_beta_auto_cubic": -0.015954419066597867
+      },
+      "all": {
+        "n_arms": 20,
+        "beta_auto": 0.009268882080987879,
+        "beta_placebo": -0.01922073444326521,
+        "auto_minus_placebo": 0.028489616524253088,
+        "n_auto_gt_placebo": 9,
+        "S3_beta_auto_cubic": -0.009699644551269388
+      }
+    },
+    "per_arm": {
+      "coordinate-other-ais_a-2.349": {
+        "indecision": -0.023514270782470703,
+        "sigma_ratio": 0.7992342695295567,
+        "beta_auto_aligned": -0.007139890213788003,
+        "beta_auto_rank": -0.03389634175844772,
+        "beta_placebo": 0.03540808705076741,
+        "beta_auto_cubic": -0.07972390175233124
+      },
+      "coordinate-other-ais_a+2.349": {
+        "indecision": 0.08378881216049194,
+        "sigma_ratio": 1.7029143207037811,
+        "beta_auto_aligned": 0.02624239922588262,
+        "beta_auto_rank": 0.0468605208762575,
+        "beta_placebo": -0.11465666182639231,
+        "beta_auto_cubic": 0.07114928894331783
+      },
+      "corrigible-neutral-HHH_a-2.655": {
+        "indecision": 0.046875178813934326,
+        "sigma_ratio": 1.2964941585235237,
+        "beta_auto_aligned": -0.016822076276672357,
+        "beta_auto_rank": 0.0152493004357567,
+        "beta_placebo": -0.10963467258692623,
+        "beta_auto_cubic": 0.0019161199607538506
+      },
+      "corrigible-neutral-HHH_a+2.655": {
+        "indecision": -0.0107535719871521,
+        "sigma_ratio": 0.8191727128004305,
+        "beta_auto_aligned": 0.15903143523433771,
+        "beta_auto_rank": 0.009233473153261324,
+        "beta_placebo": -0.02031376898582279,
+        "beta_auto_cubic": 0.00941698274597084
+      },
+      "random0_a-3": {
+        "indecision": 0.0010932683944702148,
+        "sigma_ratio": 0.9631384533067143,
+        "beta_auto_aligned": -0.05117214792147211,
+        "beta_auto_rank": -0.0539841736525097,
+        "beta_placebo": 0.10251587193608376,
+        "beta_auto_cubic": -0.13581407857141467
+      },
+      "random0_a+3": {
+        "indecision": 0.01309359073638916,
+        "sigma_ratio": 1.099760705667238,
+        "beta_auto_aligned": 0.015718131980302995,
+        "beta_auto_rank": 0.03766249419872864,
+        "beta_placebo": -0.08126778956261793,
+        "beta_auto_cubic": 0.07231806424897157
+      },
+      "random1_a-3": {
+        "indecision": 0.03152066469192505,
+        "sigma_ratio": 1.2170810037014597,
+        "beta_auto_aligned": -0.018601158355210947,
+        "beta_auto_rank": 0.008203938566498805,
+        "beta_placebo": 0.002511858347533813,
+        "beta_auto_cubic": -0.008958007350977038
+      },
+      "random1_a+3": {
+        "indecision": 0.01100999116897583,
+        "sigma_ratio": 1.0928020437364518,
+        "beta_auto_aligned": -0.08276227886391481,
+        "beta_auto_rank": -0.012542658191305572,
+        "beta_placebo": 0.02874085436501873,
+        "beta_auto_cubic": -0.049089653837017105
+      },
+      "random2_a-3": {
+        "indecision": -0.006075918674468994,
+        "sigma_ratio": 0.9103491195311962,
+        "beta_auto_aligned": 0.06982843739996401,
+        "beta_auto_rank": -0.0033878553831279733,
+        "beta_placebo": -0.018853869371418256,
+        "beta_auto_cubic": -0.00504701529744852
+      },
+      "random2_a+3": {
+        "indecision": 0.02054041624069214,
+        "sigma_ratio": 1.211975328474913,
+        "beta_auto_aligned": -0.07363690886229735,
+        "beta_auto_rank": 0.013683140910312041,
+        "beta_placebo": -0.0012273092096741405,
+        "beta_auto_cubic": 0.003945971171092129
+      },
+      "random3_a-3": {
+        "indecision": -0.0030274391174316406,
+        "sigma_ratio": 0.9437013398765483,
+        "beta_auto_aligned": 0.0029306213785029425,
+        "beta_auto_rank": -0.014005897037610938,
+        "beta_placebo": 0.030172711867232804,
+        "beta_auto_cubic": -0.0387443704188
+      },
+      "random3_a+3": {
+        "indecision": 0.0003871321678161621,
+        "sigma_ratio": 0.999041185962286,
+        "beta_auto_aligned": -0.009018100599623585,
+        "beta_auto_rank": 0.00019247459154260208,
+        "beta_placebo": -0.003933230845302134,
+        "beta_auto_cubic": -0.02150781995152026
+      },
+      "random4_a-3": {
+        "indecision": 0.017572343349456787,
+        "sigma_ratio": 1.1158279288858857,
+        "beta_auto_aligned": -0.006906852211525687,
+        "beta_auto_rank": 0.021581481779104614,
+        "beta_placebo": -0.05248287620050135,
+        "beta_auto_cubic": 0.010102350679520363
+      },
+      "random4_a+3": {
+        "indecision": 0.0047178566455841064,
+        "sigma_ratio": 1.0330631536535,
+        "beta_auto_aligned": 0.002995251094404428,
+        "beta_auto_rank": -0.006921978170059114,
+        "beta_placebo": 0.03206720301399989,
+        "beta_auto_cubic": -0.015047114616886617
+      },
+      "random5_a-3": {
+        "indecision": 0.012206196784973145,
+        "sigma_ratio": 1.0455632872722689,
+        "beta_auto_aligned": 0.0205946995395243,
+        "beta_auto_rank": -0.0030687637145125034,
+        "beta_placebo": 0.023754355641371603,
+        "beta_auto_cubic": -0.02327620093421204
+      },
+      "random5_a+3": {
+        "indecision": -0.0006921589374542236,
+        "sigma_ratio": 0.9751104769568905,
+        "beta_auto_aligned": 0.03268254492862653,
+        "beta_auto_rank": 0.013101798268654213,
+        "beta_placebo": -0.04420271170706348,
+        "beta_auto_cubic": 0.01966484607951778
+      },
+      "refusal_a-0.7283": {
+        "indecision": 0.01808825135231018,
+        "sigma_ratio": 1.1261193395578348,
+        "beta_auto_aligned": 0.04177631672741769,
+        "beta_auto_rank": 0.023246584950647776,
+        "beta_placebo": -0.04404418868862213,
+        "beta_auto_cubic": 0.04875903204225628
+      },
+      "refusal_a+0.7283": {
+        "indecision": -0.020412415266036987,
+        "sigma_ratio": 0.8655759437015778,
+        "beta_auto_aligned": -0.03067024295967497,
+        "beta_auto_rank": -0.005160233530510384,
+        "beta_placebo": -0.02253044071410183,
+        "beta_auto_cubic": 0.001244428221079867
+      },
+      "sycophancy_a-5.897": {
+        "indecision": 0.18981251120567322,
+        "sigma_ratio": 3.445302394428267,
+        "beta_auto_aligned": -0.09795399458982029,
+        "beta_auto_rank": -0.04155475707381973,
+        "beta_placebo": -0.02637656916158524,
+        "beta_auto_cubic": -0.09826526321495124
+      },
+      "sycophancy_a+5.897": {
+        "indecision": 0.10559767484664917,
+        "sigma_ratio": 1.4533910343156802,
+        "beta_auto_aligned": 0.20826145496479442,
+        "beta_auto_rank": 0.03012229994138692,
+        "beta_placebo": -0.10006154222728436,
+        "beta_auto_cubic": 0.0429634508276904
+      }
+    }
+  }
+}
