@@ -1,0 +1,41 @@
+start Wed Oct  7 13:08:31 PDT 2026
+== gemma-2-9b-it
+   A temperature 1.5 (true 0)               | linear -0.560 [-0.574,+0.351] ok  rank -0.001 [-0.017,+0.010] ok  quadratic -0.047 [-0.222,+0.109] ok  spline -0.013 [-0.174,+0.086] ok  cubic -0.021 [-0.202,+0.125] ok
+   A temperature 2 (true 0)                 | linear -0.508 [-0.734,+0.217] ok  rank -0.000 [-0.019,+0.012] ok  quadratic -0.107 [-0.271,+0.079] ok  spline -0.009 [-0.150,+0.093] ok  cubic -0.052 [-0.261,+0.095] ok
+   A temperature 3 (true 0)                 | linear -0.276 [-0.706,+0.455] ok  rank -0.001 [-0.016,+0.011] ok  quadratic -0.134 [-0.314,+0.065] ok  spline -0.001 [-0.158,+0.087] ok  cubic -0.064 [-0.293,+0.070] ok
+   B sigma x1.5 (true 0)                    | linear -0.022 [-0.247,+0.173] ok  rank -0.006 [-0.017,+0.005] ok  quadratic -0.025 [-0.147,+0.083] ok  spline -0.022 [-0.122,+0.085] ok  cubic -0.023 [-0.139,+0.082] ok
+   B sigma x2 (true 0)                      | linear -0.024 [-0.226,+0.167] ok  rank -0.006 [-0.022,+0.010] ok  quadratic -0.031 [-0.149,+0.078] ok  spline -0.030 [-0.142,+0.084] ok  cubic -0.030 [-0.151,+0.088] ok
+   B sigma x3 (true 0)                      | linear -0.048 [-0.308,+0.174] ok  rank -0.009 [-0.028,+0.011] ok  quadratic -0.026 [-0.178,+0.135] ok  spline -0.030 [-0.201,+0.130] ok  cubic -0.026 [-0.186,+0.132] ok
+   B squeeze 0.5 (true 0)                   | linear +0.034 [-0.196,+0.248] ok  rank -0.004 [-0.014,+0.006] ok  quadratic +0.005 [-0.091,+0.098] ok  spline -0.021 [-0.111,+0.067] ok  cubic -0.012 [-0.107,+0.075] ok
+   B squeeze 1 (true 0)                     | linear +0.087 [-0.117,+0.303] ok  rank -0.005 [-0.012,+0.005] ok  quadratic +0.066 [-0.043,+0.188] ok  spline -0.016 [-0.097,+0.085] ok  cubic +0.018 [-0.061,+0.102] ok
+   B inject +0.15 (true +0.15)              | linear +0.133 [-0.059,+0.345] MISSED  rank +0.014 [+0.002,+0.030] detected  quadratic +0.133 [+0.037,+0.218] detected  spline +0.135 [+0.048,+0.207] detected  cubic +0.136 [+0.054,+0.210] detected
+   B inject +0.3 (true +0.3)                | linear +0.309 [+0.096,+0.487] detected  rank +0.066 [+0.044,+0.093] detected  quadratic +0.285 [+0.194,+0.377] detected  spline +0.284 [+0.198,+0.394] detected  cubic +0.286 [+0.197,+0.389] detected
+   B inject +0.3, sigma x2 (true +0.3)      | linear +0.285 [+0.087,+0.443] detected  rank +0.062 [+0.031,+0.088] detected  quadratic +0.285 [+0.160,+0.405] detected  spline +0.284 [+0.157,+0.405] detected  cubic +0.286 [+0.161,+0.407] detected
+   B inject +0.3, squeeze 0.5 (true +0.3)   | linear +0.338 [+0.118,+0.520] detected  rank +0.065 [+0.045,+0.082] detected  quadratic +0.321 [+0.217,+0.438] detected  spline +0.292 [+0.184,+0.401] detected  cubic +0.302 [+0.211,+0.397] detected
+== Qwen2.5-3B-Instruct
+   A temperature 1.5 (true 0)               | linear -0.046 [-0.165,+0.147] ok  rank -0.000 [-0.037,+0.028] ok  quadratic +0.006 [-0.141,+0.060] ok  spline +0.018 [-0.203,+0.085] ok  cubic -0.003 [-0.132,+0.076] ok
+   A temperature 2 (true 0)                 | linear -0.055 [-0.155,+0.162] ok  rank -0.004 [-0.039,+0.029] ok  quadratic +0.020 [-0.107,+0.073] ok  spline +0.036 [-0.178,+0.108] ok  cubic -0.001 [-0.119,+0.077] ok
+   A temperature 3 (true 0)                 | linear -0.042 [-0.140,+0.148] ok  rank -0.003 [-0.040,+0.021] ok  quadratic +0.058 [-0.078,+0.139] ok  spline +0.062 [-0.162,+0.128] ok  cubic +0.022 [-0.094,+0.131] ok
+   B sigma x1.5 (true 0)                    | linear +0.004 [-0.236,+0.296] ok  rank -0.000 [-0.053,+0.039] ok  quadratic -0.007 [-0.126,+0.118] ok  spline -0.015 [-0.273,+0.138] ok  cubic -0.008 [-0.154,+0.123] ok
+   B sigma x2 (true 0)                      | linear +0.002 [-0.198,+0.352] ok  rank +0.002 [-0.037,+0.053] ok  quadratic +0.011 [-0.139,+0.214] ok  spline +0.006 [-0.321,+0.195] ok  cubic +0.012 [-0.172,+0.214] ok
+   B sigma x3 (true 0)                      | linear +0.021 [-0.285,+0.278] ok  rank -0.010 [-0.091,+0.065] ok  quadratic +0.027 [-0.240,+0.362] ok  spline +0.019 [-0.285,+0.357] ok  cubic +0.026 [-0.241,+0.352] ok
+   B squeeze 0.5 (true 0)                   | linear -0.111 [-0.220,+0.053] ok  rank -0.007 [-0.034,+0.021] ok  quadratic -0.028 [-0.140,+0.037] ok  spline +0.018 [-0.120,+0.096] ok  cubic -0.039 [-0.115,+0.033] ok
+   B squeeze 1 (true 0)                     | linear -0.149 [-0.223,-0.042] FOOLED  rank -0.007 [-0.038,+0.019] ok  quadratic -0.042 [-0.148,+0.039] ok  spline +0.029 [-0.071,+0.100] ok  cubic -0.069 [-0.166,+0.014] ok
+   B inject +0.15 (true +0.15)              | linear +0.134 [-0.072,+0.374] MISSED  rank +0.051 [+0.014,+0.080] detected  quadratic +0.110 [-0.013,+0.230] MISSED  spline +0.104 [-0.107,+0.253] MISSED  cubic +0.109 [+0.008,+0.222] detected
+   B inject +0.3 (true +0.3)                | linear +0.278 [+0.020,+0.556] detected  rank +0.105 [+0.071,+0.140] detected  quadratic +0.249 [+0.105,+0.388] detected  spline +0.235 [+0.057,+0.412] detected  cubic +0.246 [+0.108,+0.384] detected
+   B inject +0.3, sigma x2 (true +0.3)      | linear +0.296 [-0.000,+0.604] MISSED  rank +0.112 [+0.058,+0.159] detected  quadratic +0.297 [+0.099,+0.505] detected  spline +0.287 [-0.033,+0.523] MISSED  cubic +0.300 [+0.106,+0.510] detected
+   B inject +0.3, squeeze 0.5 (true +0.3)   | linear +0.123 [-0.034,+0.349] MISSED  rank +0.074 [+0.043,+0.097] detected  quadratic +0.203 [+0.094,+0.301] detected  spline +0.245 [+0.108,+0.357] detected  cubic +0.188 [+0.077,+0.288] detected
+== Llama-3.2-3B-Instruct
+   A temperature 1.5 (true 0)               | linear -0.014 [-0.143,+0.085] ok  rank +0.002 [-0.025,+0.014] ok  quadratic -0.008 [-0.063,+0.025] ok  spline -0.005 [-0.054,+0.025] ok  cubic -0.008 [-0.060,+0.026] ok
+   A temperature 2 (true 0)                 | linear -0.027 [-0.153,+0.059] ok  rank +0.004 [-0.019,+0.017] ok  quadratic -0.011 [-0.066,+0.017] ok  spline -0.006 [-0.062,+0.029] ok  cubic -0.012 [-0.063,+0.016] ok
+   A temperature 3 (true 0)                 | linear -0.028 [-0.159,+0.056] ok  rank +0.005 [-0.023,+0.022] ok  quadratic -0.010 [-0.074,+0.029] ok  spline -0.004 [-0.058,+0.043] ok  cubic -0.010 [-0.066,+0.030] ok
+   B sigma x1.5 (true 0)                    | linear +0.002 [-0.084,+0.096] ok  rank -0.002 [-0.024,+0.019] ok  quadratic -0.004 [-0.067,+0.057] ok  spline -0.004 [-0.067,+0.054] ok  cubic -0.004 [-0.067,+0.057] ok
+   B sigma x2 (true 0)                      | linear -0.003 [-0.112,+0.123] ok  rank -0.003 [-0.030,+0.026] ok  quadratic -0.002 [-0.071,+0.071] ok  spline -0.002 [-0.065,+0.070] ok  cubic -0.002 [-0.071,+0.071] ok
+   B sigma x3 (true 0)                      | linear +0.007 [-0.140,+0.162] ok  rank -0.004 [-0.044,+0.036] ok  quadratic -0.003 [-0.097,+0.089] ok  spline -0.003 [-0.095,+0.104] ok  cubic -0.002 [-0.098,+0.095] ok
+   B squeeze 0.5 (true 0)                   | linear -0.055 [-0.135,+0.014] ok  rank -0.003 [-0.017,+0.019] ok  quadratic -0.010 [-0.050,+0.041] ok  spline -0.004 [-0.046,+0.050] ok  cubic -0.011 [-0.049,+0.038] ok
+   B squeeze 1 (true 0)                     | linear -0.098 [-0.159,-0.035] FOOLED  rank -0.001 [-0.019,+0.017] ok  quadratic -0.023 [-0.058,+0.013] ok  spline -0.004 [-0.036,+0.028] ok  cubic -0.026 [-0.056,+0.013] ok
+   B inject +0.15 (true +0.15)              | linear +0.149 [+0.075,+0.220] detected  rank +0.052 [+0.038,+0.070] detected  quadratic +0.150 [+0.113,+0.201] detected  spline +0.150 [+0.111,+0.205] detected  cubic +0.150 [+0.113,+0.200] detected
+   B inject +0.3 (true +0.3)                | linear +0.302 [+0.235,+0.377] detected  rank +0.111 [+0.092,+0.131] detected  quadratic +0.300 [+0.261,+0.353] detected  spline +0.301 [+0.254,+0.359] detected  cubic +0.300 [+0.260,+0.354] detected
+   B inject +0.3, sigma x2 (true +0.3)      | linear +0.296 [+0.221,+0.384] detected  rank +0.111 [+0.084,+0.141] detected  quadratic +0.301 [+0.240,+0.386] detected  spline +0.304 [+0.229,+0.396] detected  cubic +0.302 [+0.239,+0.387] detected
+   B inject +0.3, squeeze 0.5 (true +0.3)   | linear +0.246 [+0.172,+0.324] detected  rank +0.102 [+0.088,+0.122] detected  quadratic +0.297 [+0.251,+0.352] detected  spline +0.304 [+0.258,+0.355] detected  cubic +0.296 [+0.248,+0.345] detected
+end Wed Oct  7 13:20:54 PDT 2026
