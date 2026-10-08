@@ -43,6 +43,9 @@ the resulting reading on new models whose data do not exist yet.
   probabilities finite. Mistral-7B-v0.3: not run before the freeze (queued behind
   other GPU jobs); its load-only check may finish after this commit and is then recorded
   in results/replication_smoke.log only.
+  *Erratum (added after the freeze, before any utility was analysed):* the Mistral check
+  had in fact finished at 04:11 on 2026-10-08, before the freeze: 32 layers, 0.61 s,
+  probabilities finite. Nothing else changed.
 
 ## Questions
 

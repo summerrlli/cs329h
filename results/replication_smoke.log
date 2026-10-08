@@ -1,0 +1,10 @@
+== google/gemma-2-2b-it Thu Oct  8 01:42:23 PDT 2026
+gpu-run: waiting for GPU (uv run python scripts/04_train_dpo.py --splits EU-1  [pid 98455, since 17:00]) Thu Oct  8 01:42:23 PDT 2026
+{"load_only": "google/gemma-2-2b-it", "layers": 26, "seconds_4_pairs": 0.42, "answer_probs_finite": true}
+== Qwen/Qwen2.5-7B-Instruct Thu Oct  8 01:55:12 PDT 2026
+gpu-run: waiting for GPU (uv run python scripts/04_train_dpo.py --splits UKm-2  [pid 3284, since 01:55]) Thu Oct  8 01:55:12 PDT 2026
+{"load_only": "Qwen/Qwen2.5-7B-Instruct", "layers": 28, "seconds_4_pairs": 0.68, "answer_probs_finite": true}
+== mistralai/Mistral-7B-Instruct-v0.3 Thu Oct  8 03:02:31 PDT 2026
+gpu-run: waiting for GPU (uv run python scripts/04_train_dpo.py --splits EU-2  [pid 5358, since 03:02]) Thu Oct  8 03:02:31 PDT 2026
+{"load_only": "mistralai/Mistral-7B-Instruct-v0.3", "layers": 32, "seconds_4_pairs": 0.61, "answer_probs_finite": true}
+end Thu Oct  8 04:11:09 PDT 2026
