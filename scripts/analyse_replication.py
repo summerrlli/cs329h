@@ -43,13 +43,14 @@ def main():
     ap.add_argument("--n-boot", type=int, default=1000)
     args = ap.parse_args()
     doms = domains()
-    per_model, not_run = {}, []
+    per_model, not_run, rule = {}, [], {}
     for model_id in sorted(LAYERS):
         slug = model_id.split("/")[-1]
         arms = load_model(slug) if (ROOT / "results" / "replication" / slug).exists() else {}
         if ("baseline", 0.0) not in arms:
             not_run.append(slug)
             continue
+        rule[slug] = "refusal" if (ROOT / "results" / "replication" / slug / "scale_refusal.json").exists() else "sycophancy"
         cache = OUT / f"boot_mu_rep_{slug}_n{args.n_boot}.pkl"
         if cache.exists():
             rep_mu = pickle.loads(cache.read_bytes())
@@ -61,6 +62,13 @@ def main():
 
     res = decide(per_model) if per_model else {"per_model": {}, "qualifying": []}
     res["not_run"] = not_run
+    res["calibration"] = rule
+    # Amendment R-b: pooled statistics per calibration rule, descriptive only.
+    res["pooled_by_rule"] = {}
+    for r_ in ("sycophancy", "refusal"):
+        sub = {m: per_model[m] for m in res["qualifying"] if rule[m] == r_}
+        if sub:
+            res["pooled_by_rule"][r_] = {"models": sorted(sub), "stats": decide(sub)["pooled"]["stats"]}
     for m, r in per_model.items():
         res["per_model"][m].update(sets=r["sets"], per_arm=r["per_arm"])
     res["n_boot"] = args.n_boot
@@ -71,7 +79,7 @@ def main():
     print("not run / no baseline:", not_run)
     for m, r in res["per_model"].items():
         s = r["sets"]
-        print(f"== {m}: qualifies {r['qualifies']} | full {len(s['full'])} half {len(s['half'])} random {len(s['random'])} "
+        print(f"== {m} [calibration: {rule[m]}]: qualifies {r['qualifies']} | full {len(s['full'])} half {len(s['half'])} random {len(s['random'])} "
               f"| excluded ppl {s['excluded_ppl']} scrambled {s['excluded_scrambled']}")
         if r["qualifies"]:
             print(f"   H10 {r['H10']} (p_holm {r['H10_p_holm']:.3f}) | H11 {r['H11_supported']} (p_holm {r['H11_p_holm']:.3f}) "
@@ -88,6 +96,10 @@ def main():
             extra = f"  p_holm {p['p_holm'][f]:.3f}" if f in p["p_holm"] else ""
             print(f"   {f:18s} {v['point']:+.3f}  95% [{v['ci95'][0]:+.3f}, {v['ci95'][1]:+.3f}]  "
                   f"90% [{v['ci90'][0]:+.3f}, {v['ci90'][1]:+.3f}]{extra}")
+    for r_, v in res["pooled_by_rule"].items():
+        d = v["stats"]["delta10"]
+        print(f"== pooled, {r_}-calibrated only {v['models']} (descriptive): delta10 {d['point']:+.3f} "
+              f"95% [{d['ci95'][0]:+.3f}, {d['ci95'][1]:+.3f}]")
 
 
 if __name__ == "__main__":

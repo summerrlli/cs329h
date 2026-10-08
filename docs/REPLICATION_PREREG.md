@@ -200,3 +200,36 @@ only be *specific* or *inconclusive*, and that is reported as a power limitation
   scripts/analyse_replication.py (analysis), tests/test_replication.py (decision rules
   on synthetic inputs).
 - Freeze: commit this file and the code before any replication data exist.
+
+## Amendment R-b: refusal-based calibration (2026-10-08, before any utilities)
+
+**Why.** Under the frozen rule, Gemma-2-2B and Qwen2.5-7B had no valid push size: the
+sycophancy direction never moved sycophancy by 0.10 while text stayed fluent (best
+effects +0.028 and +0.051 at fluent sizes; Qwen's +0.137 at 0.40 came with 32x
+perplexity). Both models therefore got no arms. This amendment was written after seeing
+those calibration tables (the `calibrate` lines in results/replication_run.log), the
+direction norms; Mistral-7B had printed nothing beyond loading at the commit time. No
+refusal-calibration number, manipulation check under refusal calibration, utility or
+shift had been computed for any new model.
+
+**Rule.** Applies only to a model with no valid size under the frozen sycophancy rule; a
+model that passes that rule keeps it and is unaffected. Same grid of fractions of the
+residual norm; a size passes if the refusal direction at +/-size keeps perplexity
+<= 1.5x baseline at both signs and the refusal-rate effect on the 50 held-out harmful
+prompts, rate(+size) - rate(-size), is >= 0.10. S is the largest passing size. The
+answer-mass condition does not apply (refusal is scored on generated text). Code:
+`calibrate_refusal` in scripts/replication.py, writing scale_refusal.json; each saved
+arm records `calibration`.
+
+**Consequences, stated in advance.**
+- The refusal manipulation check then uses the same prompts and threshold, so it passes
+  by construction at S; it is reported but is not independent evidence.
+- The sycophancy manipulation check runs at S unchanged. If it fails, the sycophancy
+  arms (full and half) are not run, and the behavioural set is refusal +/-S only (2 full
+  arms, the minimum to qualify). H10 for such a model is then refusal versus random.
+- Everything else (arms, exclusions, statistics, hypotheses, Holm families) is
+  unchanged. Models calibrated under R-b enter the per-model and pooled tests like the
+  others. The results table labels each model's calibration rule, and the pooled
+  statistics are also reported over sycophancy-calibrated models alone and over
+  R-b models alone (descriptive, no tests).
+- A model with no valid size under either rule is reported as failed calibration.

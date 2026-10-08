@@ -122,3 +122,11 @@ def test_pooled_is_mean_of_models():
     a, b = run(make_arms(beh=0.8, seed=0)), run(make_arms(beh=0.0, seed=1))
     out = decide({"a": a, "b": b})
     assert out["pooled"]["stats"]["delta10"]["point"] == pytest.approx((a["point"]["delta10"] + b["point"]["delta10"]) / 2)
+
+
+def test_refusal_only_model_qualifies():
+    """Amendment R-b: sycophancy manipulation failed, so only refusal arms exist."""
+    arms = {k: v for k, v in make_arms().items() if k[0] != "sycophancy"}
+    s = arm_sets(arms)
+    assert s["full"] == [("refusal", -2.0), ("refusal", 2.0)] and s["half"] == [("refusal", -1.0), ("refusal", 1.0)]
+    assert s["qualifies"]

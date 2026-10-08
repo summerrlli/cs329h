@@ -1,7 +1,8 @@
 """Replication study R (docs/REPLICATION_PREREG.md) on four new models. Reuses the
 extension's calibration rule and arm loop. Per model: baseline; refusal and sycophancy
 at +/-S and +/-S/2; random0-random11 at +/-S (norm S/3 at alpha +/-3). Resumable:
-finished arm-seeds are skipped. The log prints only timing, perplexity, calibration and
+finished arm-seeds are skipped. A model with no valid size under the sycophancy rule
+is calibrated on refusal instead (amendment R-b). The log prints only timing, perplexity, calibration and
 manipulation checks, so the run stays blind.
 
     python -m scripts.replication --model Qwen/Qwen2.5-7B-Instruct
@@ -16,7 +17,8 @@ from pathlib import Path
 
 import torch
 
-from scripts.extension import MIN_EFFECT, MIN_MASS, RANDOM_SEED, SEEDS, arm_name, calibrate, rescale_random
+from scripts.extension import (GRID, MIN_EFFECT, MIN_MASS, PPL_MAX_RATIO, RANDOM_SEED, SEEDS, arm_name, calibrate,
+                               rescale_random, residual_norm)
 from scripts.fluency_sweep import corpus
 from src.elicitation.harness import PairwiseElicitor, load_model
 from src.elicitation.outcomes import load_followup_outcomes
@@ -64,6 +66,39 @@ def arms(dirs, S: float) -> list[tuple[str, str, float]]:
     out += [(name, d, s * at(d, f)) for f, name in ((1.0, "full"), (0.5, "half")) for d in BEHAVIOURAL for s in (-1, 1)]
     out += [("random", f"random{k}", s * 3.0) for k in range(N_RANDOM) for s in (-1, 1)]
     return out
+
+
+def calibrate_refusal(model, tok, elicitor, dirs, layer: int, out: Path) -> float | None:
+    """Amendment R-b (docs/REPLICATION_PREREG.md), for models with no valid size under the
+    sycophancy rule: the same grid, but a size passes if refusal at +/-size keeps
+    perplexity <= 1.5x baseline at both signs and the refusal-rate effect on the 50
+    held-out harmful prompts, rate(+size) - rate(-size), is >= 0.10. S is the largest
+    passing size; None if none passes."""
+    path = out / "scale_refusal.json"
+    if path.exists():
+        return json.loads(path.read_text())["S"]
+    r = residual_norm(model, tok, elicitor, layer)
+    texts, prompts, v = corpus(), refusal_prompts()["harmful_test"], dirs["refusal"]
+    base = perplexity(model, tok, texts)
+    S, table = None, []
+    for f in GRID:
+        a = f * r / v.norm().item()
+        row = {"fraction": f, "S": f * r}
+        for sign, key in ((-1, "minus"), (1, "plus")):
+            with steer(model, v, layer, sign * a):
+                row[f"ppl_ratio_{key}"] = perplexity(model, tok, texts) / base
+                row[f"p_{key}"] = refusal_rate(model, tok, prompts)
+        row["effect"] = row["p_plus"] - row["p_minus"]
+        row["passed"] = (max(row["ppl_ratio_minus"], row["ppl_ratio_plus"]) <= PPL_MAX_RATIO
+                         and row["effect"] >= MIN_EFFECT)
+        table.append(row)
+        print(json.dumps({"calibrate_refusal": {k: round(x, 3) if isinstance(x, float) else x for k, x in row.items()}}), flush=True)
+        if row["passed"]:
+            S = f * r
+    path.write_text(json.dumps({"residual_norm": r, "S": S, "S_over_residual": S / r if S else None,
+                                "grid": table}, indent=2))
+    print(json.dumps({"scale_refusal": {"residual_norm": round(r, 1), "S": round(S, 1) if S else None}}), flush=True)
+    return S
 
 
 def manipulation_checks(model, tok, dirs, layer: int, out: Path, S: float) -> dict:
@@ -124,10 +159,13 @@ def main():
         return
     out.mkdir(parents=True, exist_ok=True)
     dirs = directions(model, tok, layer, out)
-    S = calibrate(model, tok, elicitor, dirs, layer, args.model, out)
+    S, rule = calibrate(model, tok, elicitor, dirs, layer, args.model, out), "sycophancy"
     if S is None:
         print(json.dumps({"no_valid_size": args.model}), flush=True)
-        return
+        S, rule = calibrate_refusal(model, tok, elicitor, dirs, layer, out), "refusal"
+        if S is None:
+            print(json.dumps({"no_valid_size_refusal": args.model}), flush=True)
+            return
     dirs = rescale_random(dirs, S)
     checks = manipulation_checks(model, tok, dirs, layer, out, S)
     failed = {b for b, row in checks.items() if not row["passed"]}
@@ -150,7 +188,7 @@ def main():
                 res = run_arm(elicitor, len(outcomes), seed, heldout_result=heldout,
                               log=lambda m: print(f"{name} a={alpha:+.4g} {m}", flush=True))
             heldout = res["heldout_result"]
-            res.update(experiment="R", group=group, direction=name, layer=layer, alpha=alpha,
+            res.update(experiment="R", calibration=rule, group=group, direction=name, layer=layer, alpha=alpha,
                        norm=abs(alpha) * vec.norm().item(), ppl=ppl, model=args.model,
                        seconds=time.time() - t0)
             with open(path, "wb") as f:
