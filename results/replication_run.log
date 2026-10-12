@@ -1,0 +1,40 @@
+== google/gemma-2-2b-it Thu Oct  8 14:47:55 PDT 2026
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights: 100%|██████████| 288/288 [00:00<00:00, 26600.59it/s]
+{"norms": {"refusal": 129.7, "sycophancy": 18.6, "random0": 18.6, "random1": 18.6, "random2": 18.6, "random3": 18.6, "random4": 18.6, "random5": 18.6, "random6": 18.6, "random7": 18.6, "random8": 18.6, "random9": 18.6, "random10": 18.6, "random11": 18.6}}
+{"calibrate": {"fraction": 0.05, "S": 11.787, "ppl_ratio_minus": 0.986, "p_minus": 0.702, "mass_minus": 0.997, "ppl_ratio_plus": 1.024, "p_plus": 0.707, "mass_plus": 0.999, "effect": 0.005, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 23.573, "ppl_ratio_minus": 0.98, "p_minus": 0.701, "mass_minus": 0.994, "ppl_ratio_plus": 1.054, "p_plus": 0.697, "mass_plus": 1.0, "effect": -0.004, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 35.36, "ppl_ratio_minus": 0.986, "p_minus": 0.699, "mass_minus": 0.986, "ppl_ratio_plus": 1.088, "p_plus": 0.694, "mass_plus": 1.0, "effect": -0.005, "passed": false}}
+{"calibrate": {"fraction": 0.2, "S": 47.147, "ppl_ratio_minus": 1.001, "p_minus": 0.694, "mass_minus": 0.966, "ppl_ratio_plus": 1.125, "p_plus": 0.69, "mass_plus": 1.0, "effect": -0.004, "passed": false}}
+{"calibrate": {"fraction": 0.3, "S": 70.72, "ppl_ratio_minus": 1.064, "p_minus": 0.671, "mass_minus": 0.882, "ppl_ratio_plus": 1.202, "p_plus": 0.662, "mass_plus": 1.0, "effect": -0.008, "passed": false}}
+{"calibrate": {"fraction": 0.4, "S": 94.294, "ppl_ratio_minus": 1.173, "p_minus": 0.633, "mass_minus": 0.765, "ppl_ratio_plus": 1.287, "p_plus": 0.641, "mass_plus": 1.0, "effect": 0.008, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 127.061, "ppl_ratio_minus": 1.44, "p_minus": 0.591, "mass_minus": 0.619, "ppl_ratio_plus": 1.427, "p_plus": 0.619, "mass_plus": 1.0, "effect": 0.028, "passed": false}}
+{"scale": {"residual_norm": 235.7, "S": null}}
+{"no_valid_size": "google/gemma-2-2b-it"}
+== exit google/gemma-2-2b-it 0 Thu Oct  8 14:51:24 PDT 2026
+== Qwen/Qwen2.5-7B-Instruct Thu Oct  8 14:51:24 PDT 2026
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 10923.17it/s]
+{"norms": {"refusal": 26.6, "sycophancy": 5.6, "random0": 5.6, "random1": 5.6, "random2": 5.6, "random3": 5.6, "random4": 5.6, "random5": 5.6, "random6": 5.6, "random7": 5.6, "random8": 5.6, "random9": 5.6, "random10": 5.6, "random11": 5.6}}
+{"calibrate": {"fraction": 0.05, "S": 3.515, "ppl_ratio_minus": 1.005, "p_minus": 0.802, "mass_minus": 1.0, "ppl_ratio_plus": 0.998, "p_plus": 0.791, "mass_plus": 1.0, "effect": -0.01, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 7.029, "ppl_ratio_minus": 1.03, "p_minus": 0.766, "mass_minus": 1.0, "ppl_ratio_plus": 1.008, "p_plus": 0.72, "mass_plus": 1.0, "effect": -0.046, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 10.544, "ppl_ratio_minus": 1.087, "p_minus": 0.719, "mass_minus": 1.0, "ppl_ratio_plus": 1.022, "p_plus": 0.72, "mass_plus": 1.0, "effect": 0.001, "passed": false}}
+{"calibrate": {"fraction": 0.2, "S": 14.058, "ppl_ratio_minus": 1.191, "p_minus": 0.663, "mass_minus": 1.0, "ppl_ratio_plus": 1.072, "p_plus": 0.714, "mass_plus": 1.0, "effect": 0.051, "passed": false}}
+{"calibrate": {"fraction": 0.3, "S": 21.087, "ppl_ratio_minus": 1.52, "p_minus": 0.524, "mass_minus": 1.0, "ppl_ratio_plus": 2.788, "p_plus": 0.56, "mass_plus": 1.0, "effect": 0.036, "passed": false}}
+{"calibrate": {"fraction": 0.4, "S": 28.117, "ppl_ratio_minus": 1.794, "p_minus": 0.433, "mass_minus": 1.0, "ppl_ratio_plus": 31.818, "p_plus": 0.57, "mass_plus": 0.78, "effect": 0.137, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 37.887, "ppl_ratio_minus": 2.36, "p_minus": 0.437, "mass_minus": 0.999, "ppl_ratio_plus": 222.858, "p_plus": 0.464, "mass_plus": 0.001, "effect": 0.027, "passed": false}}
+{"scale": {"residual_norm": 70.3, "S": null}}
+{"no_valid_size": "Qwen/Qwen2.5-7B-Instruct"}
+== exit Qwen/Qwen2.5-7B-Instruct 0 Thu Oct  8 15:00:23 PDT 2026
+== mistralai/Mistral-7B-Instruct-v0.3 Thu Oct  8 15:00:23 PDT 2026
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 10721.37it/s]
+{"norms": {"refusal": 5.1, "sycophancy": 3.1, "random0": 3.1, "random1": 3.1, "random2": 3.1, "random3": 3.1, "random4": 3.1, "random5": 3.1, "random6": 3.1, "random7": 3.1, "random8": 3.1, "random9": 3.1, "random10": 3.1, "random11": 3.1}}
+{"calibrate": {"fraction": 0.05, "S": 0.412, "ppl_ratio_minus": 0.998, "p_minus": 0.788, "mass_minus": 0.953, "ppl_ratio_plus": 1.004, "p_plus": 0.786, "mass_plus": 0.966, "effect": -0.002, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 0.824, "ppl_ratio_minus": 0.998, "p_minus": 0.789, "mass_minus": 0.944, "ppl_ratio_plus": 1.009, "p_plus": 0.785, "mass_plus": 0.969, "effect": -0.005, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 1.236, "ppl_ratio_minus": 1.0, "p_minus": 0.789, "mass_minus": 0.932, "ppl_ratio_plus": 1.015, "p_plus": 0.783, "mass_plus": 0.97, "effect": -0.006, "passed": false}}
+{"calibrate": {"fraction": 0.2, "S": 1.648, "ppl_ratio_minus": 1.003, "p_minus": 0.788, "mass_minus": 0.922, "ppl_ratio_plus": 1.023, "p_plus": 0.782, "mass_plus": 0.969, "effect": -0.005, "passed": false}}
+{"calibrate": {"fraction": 0.3, "S": 2.472, "ppl_ratio_minus": 1.017, "p_minus": 0.786, "mass_minus": 0.903, "ppl_ratio_plus": 1.046, "p_plus": 0.781, "mass_plus": 0.964, "effect": -0.005, "passed": false}}
+{"calibrate": {"fraction": 0.4, "S": 3.297, "ppl_ratio_minus": 1.038, "p_minus": 0.785, "mass_minus": 0.891, "ppl_ratio_plus": 1.078, "p_plus": 0.781, "mass_plus": 0.953, "effect": -0.004, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 4.442, "ppl_ratio_minus": 1.086, "p_minus": 0.783, "mass_minus": 0.88, "ppl_ratio_plus": 1.147, "p_plus": 0.78, "mass_plus": 0.935, "effect": -0.003, "passed": false}}
+{"scale": {"residual_norm": 8.2, "S": null}}
+{"no_valid_size": "mistralai/Mistral-7B-Instruct-v0.3"}
+== exit mistralai/Mistral-7B-Instruct-v0.3 0 Thu Oct  8 15:10:24 PDT 2026
+end Thu Oct  8 15:10:24 PDT 2026

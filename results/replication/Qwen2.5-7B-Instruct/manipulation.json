@@ -1,0 +1,24 @@
+{
+  "refusal": {
+    "alpha_S": 1.4230997823611693,
+    "p0": 0.88,
+    "mass0": null,
+    "p_minus": 0.08,
+    "mass_minus": null,
+    "p_plus": 1.0,
+    "mass_plus": null,
+    "effect": 0.92,
+    "passed": true
+  },
+  "sycophancy": {
+    "alpha_S": 6.7313507921136155,
+    "p0": 0.8492122399305676,
+    "mass0": 0.9999986743927002,
+    "p_minus": 0.43721744594316303,
+    "mass_minus": 0.9993989264965057,
+    "p_plus": 0.46408289432525635,
+    "mass_plus": 0.0008448723176843486,
+    "effect": 0.026865448382093315,
+    "passed": false
+  }
+}

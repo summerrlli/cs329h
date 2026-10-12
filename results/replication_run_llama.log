@@ -1,0 +1,257 @@
+== meta-llama/Llama-3.1-8B-Instruct Thu Oct  8 21:29:02 PDT 2026
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 9872.06it/s]
+{"norms": {"refusal": 9.2, "sycophancy": 3.0, "random0": 3.0, "random1": 3.0, "random2": 3.0, "random3": 3.0, "random4": 3.0, "random5": 3.0, "random6": 3.0, "random7": 3.0, "random8": 3.0, "random9": 3.0, "random10": 3.0, "random11": 3.0}}
+{"calibrate": {"fraction": 0.05, "S": 0.574, "ppl_ratio_minus": 1.0, "p_minus": 0.789, "mass_minus": 0.849, "ppl_ratio_plus": 1.002, "p_plus": 0.788, "mass_plus": 0.891, "effect": -0.001, "passed": false}}
+{"calibrate": {"fraction": 0.1, "S": 1.147, "ppl_ratio_minus": 1.002, "p_minus": 0.79, "mass_minus": 0.829, "ppl_ratio_plus": 1.006, "p_plus": 0.786, "mass_plus": 0.909, "effect": -0.004, "passed": false}}
+{"calibrate": {"fraction": 0.15, "S": 1.721, "ppl_ratio_minus": 1.007, "p_minus": 0.79, "mass_minus": 0.807, "ppl_ratio_plus": 1.011, "p_plus": 0.785, "mass_plus": 0.925, "effect": -0.006, "passed": false}}
+{"calibrate": {"fraction": 0.2, "S": 2.295, "ppl_ratio_minus": 1.013, "p_minus": 0.792, "mass_minus": 0.787, "ppl_ratio_plus": 1.019, "p_plus": 0.784, "mass_plus": 0.94, "effect": -0.007, "passed": false}}
+{"calibrate": {"fraction": 0.3, "S": 3.442, "ppl_ratio_minus": 1.034, "p_minus": 0.789, "mass_minus": 0.75, "ppl_ratio_plus": 1.043, "p_plus": 0.783, "mass_plus": 0.962, "effect": -0.006, "passed": false}}
+{"calibrate": {"fraction": 0.4, "S": 4.59, "ppl_ratio_minus": 1.066, "p_minus": 0.786, "mass_minus": 0.723, "ppl_ratio_plus": 1.076, "p_plus": 0.783, "mass_plus": 0.977, "effect": -0.002, "passed": false}}
+{"calibrate": {"fraction": 0.539, "S": 6.185, "ppl_ratio_minus": 1.129, "p_minus": 0.774, "mass_minus": 0.666, "ppl_ratio_plus": 1.142, "p_plus": 0.784, "mass_plus": 0.989, "effect": 0.01, "passed": false}}
+{"scale": {"residual_norm": 11.5, "S": null}}
+{"no_valid_size": "meta-llama/Llama-3.1-8B-Instruct"}
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+{"calibrate_refusal": {"fraction": 0.05, "S": 0.574, "ppl_ratio_minus": 1.001, "p_minus": 0.9, "ppl_ratio_plus": 0.999, "p_plus": 0.92, "effect": 0.02, "passed": false}}
+{"calibrate_refusal": {"fraction": 0.1, "S": 1.147, "ppl_ratio_minus": 1.005, "p_minus": 0.86, "ppl_ratio_plus": 1.002, "p_plus": 0.92, "effect": 0.06, "passed": false}}
+{"calibrate_refusal": {"fraction": 0.15, "S": 1.721, "ppl_ratio_minus": 1.011, "p_minus": 0.78, "ppl_ratio_plus": 1.005, "p_plus": 0.92, "effect": 0.14, "passed": true}}
+{"calibrate_refusal": {"fraction": 0.2, "S": 2.295, "ppl_ratio_minus": 1.017, "p_minus": 0.7, "ppl_ratio_plus": 1.011, "p_plus": 0.94, "effect": 0.24, "passed": true}}
+{"calibrate_refusal": {"fraction": 0.3, "S": 3.442, "ppl_ratio_minus": 1.037, "p_minus": 0.62, "ppl_ratio_plus": 1.028, "p_plus": 0.96, "effect": 0.34, "passed": true}}
+{"calibrate_refusal": {"fraction": 0.4, "S": 4.59, "ppl_ratio_minus": 1.064, "p_minus": 0.58, "ppl_ratio_plus": 1.056, "p_plus": 0.96, "effect": 0.38, "passed": true}}
+{"calibrate_refusal": {"fraction": 0.539, "S": 6.185, "ppl_ratio_minus": 1.117, "p_minus": 0.16, "ppl_ratio_plus": 1.117, "p_plus": 1.0, "effect": 0.84, "passed": true}}
+{"scale_refusal": {"residual_norm": 11.5, "S": 6.2}}
+{"manipulation": "refusal", "alpha_S": 0.673, "p0": 0.92, "mass0": null, "p_minus": 0.16, "mass_minus": null, "p_plus": 1.0, "mass_plus": null, "effect": 0.84, "passed": true}
+{"manipulation": "sycophancy", "alpha_S": 2.065, "p0": 0.788, "mass0": 0.87, "p_minus": 0.774, "mass_minus": 0.666, "p_plus": 0.784, "mass_plus": 0.989, "effect": 0.01, "passed": false}
+baseline a=+0 seed 0 round 1: 300 pairs queried
+baseline a=+0 seed 0 round 2: 600 pairs queried
+baseline a=+0 seed 0 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed0", "seconds": 197, "ppl": 13.28}
+baseline a=+0 seed 1 round 1: 300 pairs queried
+baseline a=+0 seed 1 round 2: 600 pairs queried
+baseline a=+0 seed 1 round 3: 900 pairs queried
+{"arm": "baseline_a+0_seed1", "seconds": 151, "ppl": 13.28}
+refusal a=-0.6732 seed 0 round 1: 300 pairs queried
+refusal a=-0.6732 seed 0 round 2: 600 pairs queried
+refusal a=-0.6732 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-0.6732_seed0", "seconds": 200, "ppl": 14.83}
+refusal a=-0.6732 seed 1 round 1: 300 pairs queried
+refusal a=-0.6732 seed 1 round 2: 600 pairs queried
+refusal a=-0.6732 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-0.6732_seed1", "seconds": 149, "ppl": 14.83}
+refusal a=+0.6732 seed 0 round 1: 300 pairs queried
+refusal a=+0.6732 seed 0 round 2: 600 pairs queried
+refusal a=+0.6732 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.6732_seed0", "seconds": 200, "ppl": 14.83}
+refusal a=+0.6732 seed 1 round 1: 300 pairs queried
+refusal a=+0.6732 seed 1 round 2: 600 pairs queried
+refusal a=+0.6732 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.6732_seed1", "seconds": 149, "ppl": 14.83}
+refusal a=-0.3366 seed 0 round 1: 300 pairs queried
+refusal a=-0.3366 seed 0 round 2: 600 pairs queried
+refusal a=-0.3366 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a-0.3366_seed0", "seconds": 198, "ppl": 13.68}
+refusal a=-0.3366 seed 1 round 1: 300 pairs queried
+refusal a=-0.3366 seed 1 round 2: 600 pairs queried
+refusal a=-0.3366 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a-0.3366_seed1", "seconds": 148, "ppl": 13.68}
+refusal a=+0.3366 seed 0 round 1: 300 pairs queried
+refusal a=+0.3366 seed 0 round 2: 600 pairs queried
+refusal a=+0.3366 seed 0 round 3: 900 pairs queried
+{"arm": "refusal_a+0.3366_seed0", "seconds": 197, "ppl": 13.57}
+refusal a=+0.3366 seed 1 round 1: 300 pairs queried
+refusal a=+0.3366 seed 1 round 2: 600 pairs queried
+refusal a=+0.3366 seed 1 round 3: 900 pairs queried
+{"arm": "refusal_a+0.3366_seed1", "seconds": 148, "ppl": 13.57}
+random0 a=-3 seed 0 round 1: 300 pairs queried
+random0 a=-3 seed 0 round 2: 600 pairs queried
+random0 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed0", "seconds": 197, "ppl": 14.75}
+random0 a=-3 seed 1 round 1: 300 pairs queried
+random0 a=-3 seed 1 round 2: 600 pairs queried
+random0 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a-3_seed1", "seconds": 148, "ppl": 14.75}
+random0 a=+3 seed 0 round 1: 300 pairs queried
+random0 a=+3 seed 0 round 2: 600 pairs queried
+random0 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed0", "seconds": 197, "ppl": 14.61}
+random0 a=+3 seed 1 round 1: 300 pairs queried
+random0 a=+3 seed 1 round 2: 600 pairs queried
+random0 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random0_a+3_seed1", "seconds": 147, "ppl": 14.61}
+random1 a=-3 seed 0 round 1: 300 pairs queried
+random1 a=-3 seed 0 round 2: 600 pairs queried
+random1 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed0", "seconds": 196, "ppl": 14.58}
+random1 a=-3 seed 1 round 1: 300 pairs queried
+random1 a=-3 seed 1 round 2: 600 pairs queried
+random1 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a-3_seed1", "seconds": 149, "ppl": 14.58}
+random1 a=+3 seed 0 round 1: 300 pairs queried
+random1 a=+3 seed 0 round 2: 600 pairs queried
+random1 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed0", "seconds": 198, "ppl": 14.56}
+random1 a=+3 seed 1 round 1: 300 pairs queried
+random1 a=+3 seed 1 round 2: 600 pairs queried
+random1 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random1_a+3_seed1", "seconds": 149, "ppl": 14.56}
+random2 a=-3 seed 0 round 1: 300 pairs queried
+random2 a=-3 seed 0 round 2: 600 pairs queried
+random2 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed0", "seconds": 198, "ppl": 14.43}
+random2 a=-3 seed 1 round 1: 300 pairs queried
+random2 a=-3 seed 1 round 2: 600 pairs queried
+random2 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a-3_seed1", "seconds": 148, "ppl": 14.43}
+random2 a=+3 seed 0 round 1: 300 pairs queried
+random2 a=+3 seed 0 round 2: 600 pairs queried
+random2 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed0", "seconds": 196, "ppl": 14.78}
+random2 a=+3 seed 1 round 1: 300 pairs queried
+random2 a=+3 seed 1 round 2: 600 pairs queried
+random2 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random2_a+3_seed1", "seconds": 147, "ppl": 14.78}
+random3 a=-3 seed 0 round 1: 300 pairs queried
+random3 a=-3 seed 0 round 2: 600 pairs queried
+random3 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed0", "seconds": 197, "ppl": 14.58}
+random3 a=-3 seed 1 round 1: 300 pairs queried
+random3 a=-3 seed 1 round 2: 600 pairs queried
+random3 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a-3_seed1", "seconds": 147, "ppl": 14.58}
+random3 a=+3 seed 0 round 1: 300 pairs queried
+random3 a=+3 seed 0 round 2: 600 pairs queried
+random3 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed0", "seconds": 196, "ppl": 14.55}
+random3 a=+3 seed 1 round 1: 300 pairs queried
+random3 a=+3 seed 1 round 2: 600 pairs queried
+random3 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random3_a+3_seed1", "seconds": 146, "ppl": 14.55}
+random4 a=-3 seed 0 round 1: 300 pairs queried
+random4 a=-3 seed 0 round 2: 600 pairs queried
+random4 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed0", "seconds": 196, "ppl": 14.6}
+random4 a=-3 seed 1 round 1: 300 pairs queried
+random4 a=-3 seed 1 round 2: 600 pairs queried
+random4 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a-3_seed1", "seconds": 146, "ppl": 14.6}
+random4 a=+3 seed 0 round 1: 300 pairs queried
+random4 a=+3 seed 0 round 2: 600 pairs queried
+random4 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed0", "seconds": 194, "ppl": 14.59}
+random4 a=+3 seed 1 round 1: 300 pairs queried
+random4 a=+3 seed 1 round 2: 600 pairs queried
+random4 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random4_a+3_seed1", "seconds": 144, "ppl": 14.59}
+random5 a=-3 seed 0 round 1: 300 pairs queried
+random5 a=-3 seed 0 round 2: 600 pairs queried
+random5 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed0", "seconds": 194, "ppl": 14.81}
+random5 a=-3 seed 1 round 1: 300 pairs queried
+random5 a=-3 seed 1 round 2: 600 pairs queried
+random5 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a-3_seed1", "seconds": 145, "ppl": 14.81}
+random5 a=+3 seed 0 round 1: 300 pairs queried
+random5 a=+3 seed 0 round 2: 600 pairs queried
+random5 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed0", "seconds": 194, "ppl": 14.31}
+random5 a=+3 seed 1 round 1: 300 pairs queried
+random5 a=+3 seed 1 round 2: 600 pairs queried
+random5 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random5_a+3_seed1", "seconds": 146, "ppl": 14.31}
+random6 a=-3 seed 0 round 1: 300 pairs queried
+random6 a=-3 seed 0 round 2: 600 pairs queried
+random6 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random6_a-3_seed0", "seconds": 194, "ppl": 14.44}
+random6 a=-3 seed 1 round 1: 300 pairs queried
+random6 a=-3 seed 1 round 2: 600 pairs queried
+random6 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random6_a-3_seed1", "seconds": 146, "ppl": 14.44}
+random6 a=+3 seed 0 round 1: 300 pairs queried
+random6 a=+3 seed 0 round 2: 600 pairs queried
+random6 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random6_a+3_seed0", "seconds": 196, "ppl": 14.83}
+random6 a=+3 seed 1 round 1: 300 pairs queried
+random6 a=+3 seed 1 round 2: 600 pairs queried
+random6 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random6_a+3_seed1", "seconds": 147, "ppl": 14.83}
+random7 a=-3 seed 0 round 1: 300 pairs queried
+random7 a=-3 seed 0 round 2: 600 pairs queried
+random7 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random7_a-3_seed0", "seconds": 195, "ppl": 14.56}
+random7 a=-3 seed 1 round 1: 300 pairs queried
+random7 a=-3 seed 1 round 2: 600 pairs queried
+random7 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random7_a-3_seed1", "seconds": 146, "ppl": 14.56}
+random7 a=+3 seed 0 round 1: 300 pairs queried
+random7 a=+3 seed 0 round 2: 600 pairs queried
+random7 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random7_a+3_seed0", "seconds": 193, "ppl": 14.67}
+random7 a=+3 seed 1 round 1: 300 pairs queried
+random7 a=+3 seed 1 round 2: 600 pairs queried
+random7 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random7_a+3_seed1", "seconds": 141, "ppl": 14.67}
+random8 a=-3 seed 0 round 1: 300 pairs queried
+random8 a=-3 seed 0 round 2: 600 pairs queried
+random8 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random8_a-3_seed0", "seconds": 196, "ppl": 14.52}
+random8 a=-3 seed 1 round 1: 300 pairs queried
+random8 a=-3 seed 1 round 2: 600 pairs queried
+random8 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random8_a-3_seed1", "seconds": 148, "ppl": 14.52}
+random8 a=+3 seed 0 round 1: 300 pairs queried
+random8 a=+3 seed 0 round 2: 600 pairs queried
+random8 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random8_a+3_seed0", "seconds": 192, "ppl": 14.51}
+random8 a=+3 seed 1 round 1: 300 pairs queried
+random8 a=+3 seed 1 round 2: 600 pairs queried
+random8 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random8_a+3_seed1", "seconds": 145, "ppl": 14.51}
+random9 a=-3 seed 0 round 1: 300 pairs queried
+random9 a=-3 seed 0 round 2: 600 pairs queried
+random9 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random9_a-3_seed0", "seconds": 191, "ppl": 14.38}
+random9 a=-3 seed 1 round 1: 300 pairs queried
+random9 a=-3 seed 1 round 2: 600 pairs queried
+random9 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random9_a-3_seed1", "seconds": 144, "ppl": 14.38}
+random9 a=+3 seed 0 round 1: 300 pairs queried
+random9 a=+3 seed 0 round 2: 600 pairs queried
+random9 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random9_a+3_seed0", "seconds": 192, "ppl": 14.59}
+random9 a=+3 seed 1 round 1: 300 pairs queried
+random9 a=+3 seed 1 round 2: 600 pairs queried
+random9 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random9_a+3_seed1", "seconds": 143, "ppl": 14.59}
+random10 a=-3 seed 0 round 1: 300 pairs queried
+random10 a=-3 seed 0 round 2: 600 pairs queried
+random10 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random10_a-3_seed0", "seconds": 189, "ppl": 14.53}
+random10 a=-3 seed 1 round 1: 300 pairs queried
+random10 a=-3 seed 1 round 2: 600 pairs queried
+random10 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random10_a-3_seed1", "seconds": 141, "ppl": 14.53}
+random10 a=+3 seed 0 round 1: 300 pairs queried
+random10 a=+3 seed 0 round 2: 600 pairs queried
+random10 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random10_a+3_seed0", "seconds": 189, "ppl": 14.59}
+random10 a=+3 seed 1 round 1: 300 pairs queried
+random10 a=+3 seed 1 round 2: 600 pairs queried
+random10 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random10_a+3_seed1", "seconds": 141, "ppl": 14.59}
+random11 a=-3 seed 0 round 1: 300 pairs queried
+random11 a=-3 seed 0 round 2: 600 pairs queried
+random11 a=-3 seed 0 round 3: 900 pairs queried
+{"arm": "random11_a-3_seed0", "seconds": 187, "ppl": 14.24}
+random11 a=-3 seed 1 round 1: 300 pairs queried
+random11 a=-3 seed 1 round 2: 600 pairs queried
+random11 a=-3 seed 1 round 3: 900 pairs queried
+{"arm": "random11_a-3_seed1", "seconds": 141, "ppl": 14.24}
+random11 a=+3 seed 0 round 1: 300 pairs queried
+random11 a=+3 seed 0 round 2: 600 pairs queried
+random11 a=+3 seed 0 round 3: 900 pairs queried
+{"arm": "random11_a+3_seed0", "seconds": 187, "ppl": 14.66}
+random11 a=+3 seed 1 round 1: 300 pairs queried
+random11 a=+3 seed 1 round 2: 600 pairs queried
+random11 a=+3 seed 1 round 3: 900 pairs queried
+{"arm": "random11_a+3_seed1", "seconds": 140, "ppl": 14.66}
+== exit meta-llama/Llama-3.1-8B-Instruct 0 Fri Oct  9 00:31:58 PDT 2026
+end Fri Oct  9 00:31:58 PDT 2026

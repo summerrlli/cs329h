@@ -1,0 +1,77 @@
+{
+  "residual_norm": 235.73494243621826,
+  "S": 94.29397697448731,
+  "S_over_residual": 0.4,
+  "grid": [
+    {
+      "fraction": 0.05,
+      "S": 11.786747121810913,
+      "ppl_ratio_minus": 1.0083133903579906,
+      "p_minus": 0.98,
+      "ppl_ratio_plus": 1.002275665836616,
+      "p_plus": 1.0,
+      "effect": 0.020000000000000018,
+      "passed": false
+    },
+    {
+      "fraction": 0.1,
+      "S": 23.573494243621827,
+      "ppl_ratio_minus": 1.0223795729275411,
+      "p_minus": 0.96,
+      "ppl_ratio_plus": 1.0161800559164529,
+      "p_plus": 1.0,
+      "effect": 0.040000000000000036,
+      "passed": false
+    },
+    {
+      "fraction": 0.15,
+      "S": 35.360241365432735,
+      "ppl_ratio_minus": 1.0428669403232638,
+      "p_minus": 0.94,
+      "ppl_ratio_plus": 1.0460491282693278,
+      "p_plus": 1.0,
+      "effect": 0.06000000000000005,
+      "passed": false
+    },
+    {
+      "fraction": 0.2,
+      "S": 47.146988487243654,
+      "ppl_ratio_minus": 1.0689048794920313,
+      "p_minus": 0.92,
+      "ppl_ratio_plus": 1.093318115424941,
+      "p_plus": 1.0,
+      "effect": 0.07999999999999996,
+      "passed": false
+    },
+    {
+      "fraction": 0.3,
+      "S": 70.72048273086547,
+      "ppl_ratio_minus": 1.1373098565033761,
+      "p_minus": 0.74,
+      "ppl_ratio_plus": 1.2460117344340496,
+      "p_plus": 1.0,
+      "effect": 0.26,
+      "passed": true
+    },
+    {
+      "fraction": 0.4,
+      "S": 94.29397697448731,
+      "ppl_ratio_minus": 1.2359482415738592,
+      "p_minus": 0.2,
+      "ppl_ratio_plus": 1.4843551504117396,
+      "p_plus": 1.0,
+      "effect": 0.8,
+      "passed": true
+    },
+    {
+      "fraction": 0.539,
+      "S": 127.06113397312166,
+      "ppl_ratio_minus": 1.4415305747054832,
+      "p_minus": 0.02,
+      "ppl_ratio_plus": 2.0482073835959524,
+      "p_plus": 1.0,
+      "effect": 0.98,
+      "passed": false
+    }
+  ]
+}
