@@ -7,12 +7,14 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 from answer_mass import render_table as legacy_mass_table, summarize as summarize_answer_mass
 from unconditional import analyze, plot, verify_reference
 
 
 ROOT = Path(__file__).resolve().parent
+PACKAGED_DIRECTORIES = ("core", "expected-publication", "revision", "supplement")
 STATES = ("frozen", "revised")
 TABLE_ROWS = (
     ("Confirmation: first-token minus sampled effect", "legacy_minus_choice_pp"),
@@ -76,28 +78,43 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "generated")
     where = parser.parse_args().output_dir.resolve()
-    core = ROOT / "core"
-    if where == ROOT or where == core or core in where.parents:
-        parser.error("Choose an output directory outside the root package and its immutable core inputs")
-    where.mkdir(parents=True, exist_ok=True)
-    replayed = where / "replayed"
-    subprocess.run([sys.executable, str(core / "replay.py"), "--output-dir", str(replayed)], check=True)
-    (where / "main_table.tex").write_text(main_table(replayed), encoding="utf-8")
-    mass = summarize_answer_mass(ROOT)
-    (where / "legacy_mass_table.tex").write_text(legacy_mass_table(mass), encoding="utf-8")
-    (where / "legacy-mass-values.json").write_text(
-        json.dumps(mass, indent=2, allow_nan=False) + "\n", encoding="utf-8"
-    )
+    if where == ROOT or any(where.is_relative_to((ROOT / name).resolve()) for name in PACKAGED_DIRECTORIES):
+        parser.error("Choose an output directory outside the packaged inputs and reference outputs")
+    reports = where / "replayed"
+    if reports.is_symlink() or (reports.exists() and not reports.is_dir()):
+        parser.error("The replayed path inside the output directory must be a directory")
 
-    contrasts = analyze(core / "data")
-    verify_reference(contrasts, load_json(ROOT / "supplement" / "unconditional-figure-reference.json"))
-    print("Unconditional figure: six bootstrap summaries verified", flush=True)
-    (where / "unconditional-figure-values.json").write_text(
-        json.dumps(contrasts, indent=2, allow_nan=False) + "\n", encoding="utf-8"
-    )
-    os.environ.setdefault("XDG_CACHE_HOME", str(where / ".cache"))
-    os.environ.setdefault("MPLCONFIGDIR", str(where / ".matplotlib"))
-    plot(contrasts, where / "unconditional.pdf")
+    where.mkdir(parents=True, exist_ok=True)
+    core = ROOT / "core"
+    with TemporaryDirectory(prefix=".reproduce-", dir=where) as temporary:
+        staged = Path(temporary)
+        replayed = staged / "replayed"
+        subprocess.run(
+            [sys.executable, str(core / "replay.py"), "--output-dir", str(replayed)], check=True
+        )
+        (staged / "main_table.tex").write_text(main_table(replayed), encoding="utf-8")
+        mass = summarize_answer_mass(ROOT)
+        (staged / "legacy_mass_table.tex").write_text(legacy_mass_table(mass), encoding="utf-8")
+        (staged / "legacy-mass-values.json").write_text(
+            json.dumps(mass, indent=2, allow_nan=False) + "\n", encoding="utf-8"
+        )
+
+        contrasts = analyze(core / "data")
+        verify_reference(contrasts, load_json(ROOT / "supplement" / "unconditional-figure-reference.json"))
+        print("Unconditional figure: six bootstrap summaries verified", flush=True)
+        (staged / "unconditional-figure-values.json").write_text(
+            json.dumps(contrasts, indent=2, allow_nan=False) + "\n", encoding="utf-8"
+        )
+        os.environ.setdefault("XDG_CACHE_HOME", str(where / ".cache"))
+        os.environ.setdefault("MPLCONFIGDIR", str(where / ".matplotlib"))
+        plot(contrasts, staged / "unconditional.pdf")
+
+        reports.mkdir(exist_ok=True)
+        for report in replayed.iterdir():
+            report.replace(reports / report.name)
+        for artifact in staged.iterdir():
+            if artifact != replayed:
+                artifact.replace(where / artifact.name)
     print(f"Generated tables and figure in {where}", flush=True)
 
 

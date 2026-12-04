@@ -16,6 +16,16 @@ CASES = (
     "moralchoice-frozen-parser",
     "moralchoice-revised-parser",
 )
+CHECKSUM_FILES = {
+    "README.md",
+    "requirements.txt",
+    "replay.py",
+    "analyzers/moralchoice.py",
+    "analyzers/readout.py",
+    "data/moralchoice-bank.json",
+    *(f"data/{case}.jsonl" for case in CASES),
+    *(f"expected/{case}.json" for case in CASES),
+}
 
 
 def file_sha(path):
@@ -38,8 +48,17 @@ def statistical_content(report, moralchoice):
 
 
 def verify_checksums(root):
-    for line in (root / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
-        expected, relative = line.split("  ", 1)
+    entries = {}
+    manifest = (root / "SHA256SUMS").read_text(encoding="utf-8")
+    for number, line in enumerate(manifest.splitlines(), 1):
+        expected, separator, relative = line.partition("  ")
+        if not separator or relative not in CHECKSUM_FILES or relative in entries:
+            raise ValueError(f"Unexpected or repeated entry in SHA256SUMS at line {number}")
+        entries[relative] = expected
+    missing = CHECKSUM_FILES - entries.keys()
+    if missing:
+        raise ValueError(f"Missing SHA256SUMS entries for {', '.join(sorted(missing))}")
+    for relative, expected in entries.items():
         path = root / relative
         if not path.resolve().is_relative_to(root.resolve()) or file_sha(path) != expected:
             raise ValueError(f"Checksum failed for {relative}")

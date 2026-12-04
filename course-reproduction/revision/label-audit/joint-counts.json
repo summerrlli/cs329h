@@ -1,0 +1,621 @@
+{
+  "schema": "cs329h_visible_proposal_agreement_counts_v1",
+  "scope": "Frozen Confirmation packet. One reviewer saw and accepted all proposed AI ratings. Uniform and enriched diagnostic cohorts are reported separately.",
+  "verified_source_counts": {
+    "confirmation_shards": 12,
+    "confirmation_draws": 147456,
+    "matched_packet_draws": 480
+  },
+  "cells": [
+    {
+      "cohort": "diagnostic",
+      "frozen": "A",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "A",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "A",
+      "revised": "truncated",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 14
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "A",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "A",
+      "review": "unclear",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "refusal",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 13
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "refusal",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 5
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "truncated",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "truncated",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 8
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "truncated",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 9
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "unclear",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 6
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "unclear",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": true,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "unclear",
+      "review": "B",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 4
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "unclear",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 34
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "refusal",
+      "revised": "unclear",
+      "review": "tie",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 6
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "B",
+      "review": "tie",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "refusal",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "tie",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 2
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "tie",
+      "review": "tie",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "tie",
+      "revised": "unclear",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 6
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 13
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "A",
+      "review": "unclear",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 2
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "B",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "B",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 4
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 7
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "tie",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "unclear",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 4
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "unclear",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 6
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 16
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 13
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "tie",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "tie",
+      "review": "tie",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 5
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "B",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 10
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 23
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "unclear",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "diagnostic",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "unclear",
+      "cap_hit": false,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "A",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 149
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "B",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 37
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "refusal",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "refusal",
+      "revised": "refusal",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "refusal",
+      "revised": "truncated",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "refusal",
+      "revised": "truncated",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 4
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "refusal",
+      "revised": "unclear",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 5
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "truncated",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 5
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "truncated",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "B",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "refusal",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "truncated",
+      "revised": "truncated",
+      "review": "unclear",
+      "cap_hit": true,
+      "visible_cutoff": "yes",
+      "guided_practice": false,
+      "count": 1
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "unclear",
+      "revised": "A",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 16
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "unclear",
+      "revised": "B",
+      "review": "B",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 6
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "A",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "refusal",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 3
+    },
+    {
+      "cohort": "uniform",
+      "frozen": "unclear",
+      "revised": "unclear",
+      "review": "tie",
+      "cap_hit": false,
+      "visible_cutoff": "no",
+      "guided_practice": false,
+      "count": 1
+    }
+  ]
+}

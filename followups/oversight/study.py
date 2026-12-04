@@ -6,8 +6,17 @@ import sys
 
 from analysis import analyze_holdout, select_settings, size_holdout
 from bank import build_bank, validate_bank
+from modal_backend import check_receipt
 from protocol import (CHECKPOINTS, HERE, PHASES, STUDY, freeze_json, make_payload, placement_for,
                       read_json, sha_file, stable_sha, write_json)
+
+
+# Accept the earlier release's exact source pair. Recovery and input validation changed
+# while the experimental inputs, run configuration, and estimates for valid rows did not.
+PREVIOUS_DESIGN_HASHES = {
+    "study.py": "c9c22e0052e23f8c5f292d628fd695382d9b3d50f3db6aead51b153c733c6381",
+    "analysis.py": "d36e974f9ffbb4bacd71b9edc0751fdb4110b2a885fbc7141ba407600e602a3d",
+}
 
 
 def read_rows(path):
@@ -15,14 +24,24 @@ def read_rows(path):
         return [json.loads(line) for line in handle if line.strip()]
 
 
-def local_record(directory, payload):
+def local_receipt(directory, payload):
     record_path = directory / "receipt.json"
     if not record_path.exists():
         return None
-    record = read_json(record_path)
-    if (record["payload_sha256"] != stable_sha(payload)
-            or set(record["files"]) != {"rows.jsonl", "behavior.jsonl", "metadata.json"}
-            or any(sha_file(directory / name) != digest for name, digest in record["files"].items())):
+    return check_receipt(payload, read_json(record_path))
+
+
+def local_files_match(directory, receipt):
+    for name, digest in receipt["files"].items():
+        path = directory / name
+        if not path.is_file() or sha_file(path) != digest:
+            return False
+    return True
+
+
+def local_record(directory, payload):
+    record = local_receipt(directory, payload)
+    if record is not None and not local_files_match(directory, record):
         raise ValueError(f"Local results differ from their receipt: {directory}")
     return record
 
@@ -31,10 +50,12 @@ def job_record(directory, payload, retry=False):
     from modal_backend import check_access, download, fetch_receipt, launch, wait_for_call
 
     freeze_json(directory / "payload.json", payload)
-    record = local_record(directory, payload)
-    if record is not None:
+    record = local_receipt(directory, payload)
+    if record is not None and local_files_match(directory, record):
         return record
     receipt = fetch_receipt(payload)
+    if record is not None and receipt != record:
+        raise ValueError(f"Cannot restore local outputs without the matching committed receipt: {directory}")
     if receipt is None:
         launch_path = directory / "submitted.json"
         if launch_path.exists():
@@ -68,7 +89,15 @@ def job_record(directory, payload, retry=False):
 
 
 def phase_inputs(run, bank, model, placement, phase, settings=None, sizing=None):
-    return run / phase, make_payload(bank, model, phase, placement, settings, sizing)
+    directory = run / phase
+    payload = make_payload(bank, model, phase, placement, settings, sizing)
+    frozen_path = directory / "payload.json"
+    if frozen_path.is_file():
+        frozen = read_json(frozen_path)
+        previous_design = {**payload["design_hashes"], **PREVIOUS_DESIGN_HASHES}
+        if frozen == {**payload, "design_hashes": previous_design}:
+            return directory, frozen
+    return directory, payload
 
 
 def recalculate_pilot(run, bank, model, placement):
@@ -149,8 +178,14 @@ def status(run):
     result = {}
     for phase in PHASES:
         directory = run / phase
-        if (directory / "receipt.json").exists():
-            result[phase] = {"status": "complete", "receipt": str(directory / "receipt.json")}
+        receipt_path = directory / "receipt.json"
+        if receipt_path.exists():
+            try:
+                record = check_receipt(read_json(directory / "payload.json"), read_json(receipt_path))
+                state = "complete" if local_files_match(directory, record) else "needs_recovery"
+                result[phase] = {"status": state, "receipt": str(receipt_path)}
+            except (OSError, ValueError) as exc:
+                result[phase] = {"status": "invalid_local_receipt", "error": str(exc)}
         elif (directory / "submitted.json").exists():
             result[phase] = {"status": "submitted", **read_json(directory / "submitted.json")}
         else:

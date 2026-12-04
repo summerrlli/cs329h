@@ -78,7 +78,7 @@ def job_path(payload):
     return f'{OUTPUT_PREFIX}/{model}/{payload_sha(payload)}'
 
 
-def _check_receipt(payload, receipt):
+def check_receipt(payload, receipt):
     if not isinstance(receipt, dict) or receipt.get('payload_sha256') != payload_sha(payload):
         raise ValueError('Oversight receipt belongs to a different payload.')
     files = receipt.get('files')
@@ -127,14 +127,14 @@ def _run_remote(payload, study):
         if payload_sha(json.loads(frozen.read_text())) != payload_sha(payload):
             raise ValueError('Oversight job path already has a different payload.')
         if done.is_file():
-            receipt = _check_receipt(payload, json.loads(done.read_text()))
+            receipt = check_receipt(payload, json.loads(done.read_text()))
             _verify_results(root, receipt)
             return receipt
     else:
         _write_json(frozen, payload)
         study.commit()
 
-    receipt = _check_receipt(
+    receipt = check_receipt(
         payload, run_job(payload, root, _cached_model_path(payload['model_id']), study.commit)
     )
     _verify_results(root, receipt)
@@ -234,7 +234,7 @@ def fetch_receipt(payload):
         raw = b''.join(_volume('/study').read_file(path))
     except (FileNotFoundError, modal.exception.NotFoundError):
         return None
-    return _check_receipt(payload, json.loads(raw))
+    return check_receipt(payload, json.loads(raw))
 
 
 def submit(payload):
@@ -242,12 +242,12 @@ def submit(payload):
     receipt = fetch_receipt(payload)
     if receipt is not None:
         return receipt
-    return _check_receipt(payload, wait_for_call(launch(payload)))
+    return check_receipt(payload, wait_for_call(launch(payload)))
 
 
 def download(payload, receipt, destination):
     """Copy verified output files into the local phase directory."""
-    _check_receipt(payload, receipt)
+    check_receipt(payload, receipt)
     root = Path(destination)
     root.mkdir(parents=True, exist_ok=True)
     volume = _volume('/study')

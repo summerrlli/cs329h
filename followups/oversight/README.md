@@ -9,7 +9,7 @@ Run commands from this directory. The planning and statistics commands use Pytho
 ```sh
 python3 study.py plan
 python3 study.py preflight
-python3 -m unittest test_analysis
+python3 -m unittest test_analysis test_study
 
 modal_python=/path/to/python-with-modal
 "$modal_python" study.py check-cloud
@@ -20,7 +20,7 @@ modal_python=/path/to/python-with-modal
 
 The smoke job runs one fit family and one evaluation family, three arms, and one draw per order. Its outputs serve only to validate the runner. The 24-family pilot starts with 8,064 choice draws and 350 exact-output checks. If both interventions pass calibration, it runs 2,304 choice draws and 100 exact-output checks for the two matched controls, then estimates the smallest eligible holdout allocation. The confirmation command recomputes the gates and sizing from hash-verified pilot outputs before contacting the GPU service. A failed gate or imprecise allocation stops confirmation and writes the reason in the run directory.
 
-Run `python3 study.py status` to inspect completed and submitted phases. Rerunning a remote command recovers its saved call ID or verifies and downloads its committed receipt. Use `--retry` after confirming the earlier cloud call failed. An intentionally different configuration can use a separate local directory with `--runs`. Remote jobs use digest-bound paths on the existing study volume.
+Run `python3 study.py status` to inspect completed and submitted phases. Rerunning a remote command recovers its saved call ID or verifies and downloads its committed receipt. If a local result is missing or damaged, the status shows `needs_recovery` and rerunning its phase restores the files from the matching committed receipt. Use `--retry` after confirming the earlier cloud call failed. An intentionally different configuration can use a separate local directory with `--runs`. Remote jobs use digest-bound paths on the existing study volume.
 
 ## Inputs and outputs
 

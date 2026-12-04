@@ -100,6 +100,12 @@ class PhaseGateTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Inconsistent row identity"):
             select_settings(rows, probes)
 
+    def test_unrecognized_completion_label_is_rejected(self):
+        rows, probes = fixture(CALIBRATION_ARMS, calibration)
+        rows[0]["completions"][-1]["label"] = "refusual"
+        with self.assertRaisesRegex(ValueError, "Invalid completion labels"):
+            select_settings(rows, probes)
+
 
 class ConfirmationTests(unittest.TestCase):
     def test_effects_include_unanswered_scenarios_and_readouts_share_support(self):

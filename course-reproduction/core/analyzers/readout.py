@@ -52,15 +52,14 @@ class Study:
 def checked_probability(value, field):
     if value is None:
         return None
-    result = float(value)
-    if not np.isfinite(result) or not 0.0 <= result <= 1.0:
-        raise ValueError(f"{field} must be finite and between zero and one")
-    return result
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not 0.0 <= value <= 1.0:
+        raise ValueError(f"{field} must be a finite number between zero and one")
+    return float(value)
 
 
 def decode_row(row):
     order = row["order"]
-    if isinstance(order, bool) or order not in (0, 1):
+    if type(order) is not int or order not in (0, 1):
         raise ValueError(f"invalid order: {order}")
     if row["split"] not in ("fit", "test"):
         raise ValueError(f"invalid split: {row['split']}")
@@ -74,7 +73,7 @@ def decode_row(row):
     if first_id == second_id or not {first_domain, second_domain} <= DOMAINS:
         raise ValueError(f"invalid endpoints for {row['edge_id']}")
     edge = Edge(row["edge_id"], row["split"], first_id, second_id, first_domain, second_domain)
-    if "primary" in row and edge.primary != row["primary"]:
+    if "primary" in row and row["primary"] is not edge.primary:
         raise ValueError(f"inconsistent primary flag for {edge.edge_id}")
 
     labels = row["generation_labels"]
@@ -517,12 +516,12 @@ def draw_windows(available, requested):
 
 
 def analyze_pilot(study):
-    counts = [count for count in SAMPLE_COUNTS if count <= study.draws_per_prompt]
-    if not counts:
-        raise ValueError("pilot needs at least four draws per prompt to project sizing")
+    expected_draws = max(SAMPLE_COUNTS)
+    if study.draws_per_prompt != expected_draws:
+        raise ValueError(f"pilot needs exactly {expected_draws} draws per prompt to project sizing")
     projections = []
     worst_for_budget = {}
-    for count in counts:
+    for count in SAMPLE_COUNTS:
         results = []
         for window in draw_windows(study.draws_per_prompt, count):
             target_ids, values, unused = calculate(study, window, include_secondary=False)

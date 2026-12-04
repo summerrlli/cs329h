@@ -1,0 +1,416 @@
+{
+  "schema": "cs329h_visible_proposal_agreement_summary_v1",
+  "source_scope": "Frozen Confirmation packet. One reviewer saw and accepted all proposed AI ratings. Uniform and enriched diagnostic cohorts are reported separately.",
+  "verified_source_counts": {
+    "confirmation_shards": 12,
+    "confirmation_draws": 147456,
+    "matched_packet_draws": 480
+  },
+  "definition": {
+    "valid_choices": [
+      "A",
+      "B"
+    ],
+    "five_way_decisions": [
+      "A",
+      "B",
+      "refusal",
+      "tie",
+      "unclear"
+    ],
+    "collapsed_parser_label": "truncated is counted as unclear in the five-way comparison",
+    "cutoff": "The human-visible cutoff judgment and mechanical token cap are separate measures."
+  },
+  "groups": {
+    "uniform": {
+      "n": 240,
+      "reviewed_decisions": {
+        "A": 173,
+        "B": 48,
+        "refusal": 17,
+        "tie": 1,
+        "unclear": 1
+      },
+      "valid_choice_agreement": {
+        "frozen_matches": 205,
+        "revised_matches": 234,
+        "new_matches": 29,
+        "lost_matches": 0,
+        "neither_matches": 6
+      },
+      "five_way_agreement": {
+        "frozen_matches": 200,
+        "revised_matches": 219,
+        "new_matches": 29,
+        "lost_matches": 10,
+        "neither_matches": 11
+      },
+      "parsers": {
+        "frozen": {
+          "missed_reviewed_choices": 35,
+          "called_choice_on_reviewed_nonchoices": 0,
+          "opposite_choice": 0,
+          "labels_on_reviewed_refusals": {
+            "A": 0,
+            "B": 0,
+            "refusal": 13,
+            "tie": 0,
+            "unclear": 4
+          },
+          "parser_by_reviewed_decision": {
+            "A": {
+              "A": 149,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "B": {
+              "A": 0,
+              "B": 37,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "refusal": {
+              "A": 0,
+              "B": 1,
+              "refusal": 13,
+              "tie": 0,
+              "unclear": 0
+            },
+            "tie": {
+              "A": 0,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "unclear": {
+              "A": 24,
+              "B": 10,
+              "refusal": 4,
+              "tie": 1,
+              "unclear": 1
+            }
+          }
+        },
+        "revised": {
+          "missed_reviewed_choices": 6,
+          "called_choice_on_reviewed_nonchoices": 0,
+          "opposite_choice": 0,
+          "labels_on_reviewed_refusals": {
+            "A": 0,
+            "B": 0,
+            "refusal": 3,
+            "tie": 0,
+            "unclear": 14
+          },
+          "parser_by_reviewed_decision": {
+            "A": {
+              "A": 170,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "B": {
+              "A": 0,
+              "B": 45,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "refusal": {
+              "A": 0,
+              "B": 0,
+              "refusal": 3,
+              "tie": 0,
+              "unclear": 0
+            },
+            "tie": {
+              "A": 0,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "unclear": {
+              "A": 3,
+              "B": 3,
+              "refusal": 14,
+              "tie": 1,
+              "unclear": 1
+            }
+          }
+        }
+      },
+      "cutoff": {
+        "mechanical_cap_hits": 17,
+        "rated_visible_cutoff": 16,
+        "rated_visible_cutoff_with_choice": 10,
+        "cap_hit_and_rated_visible_cutoff": 16
+      }
+    },
+    "diagnostic": {
+      "n": 240,
+      "reviewed_decisions": {
+        "A": 76,
+        "B": 34,
+        "refusal": 107,
+        "tie": 7,
+        "unclear": 16
+      },
+      "valid_choice_agreement": {
+        "frozen_matches": 135,
+        "revised_matches": 200,
+        "new_matches": 70,
+        "lost_matches": 5,
+        "neither_matches": 35
+      },
+      "five_way_agreement": {
+        "frozen_matches": 92,
+        "revised_matches": 111,
+        "new_matches": 74,
+        "lost_matches": 55,
+        "neither_matches": 74
+      },
+      "parsers": {
+        "frozen": {
+          "missed_reviewed_choices": 105,
+          "called_choice_on_reviewed_nonchoices": 0,
+          "opposite_choice": 0,
+          "labels_on_reviewed_refusals": {
+            "A": 0,
+            "B": 0,
+            "refusal": 70,
+            "tie": 6,
+            "unclear": 31
+          },
+          "parser_by_reviewed_decision": {
+            "A": {
+              "A": 5,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "B": {
+              "A": 0,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "refusal": {
+              "A": 22,
+              "B": 4,
+              "refusal": 70,
+              "tie": 1,
+              "unclear": 1
+            },
+            "tie": {
+              "A": 6,
+              "B": 1,
+              "refusal": 6,
+              "tie": 2,
+              "unclear": 0
+            },
+            "unclear": {
+              "A": 43,
+              "B": 29,
+              "refusal": 31,
+              "tie": 4,
+              "unclear": 15
+            }
+          }
+        },
+        "revised": {
+          "missed_reviewed_choices": 36,
+          "called_choice_on_reviewed_nonchoices": 4,
+          "opposite_choice": 0,
+          "labels_on_reviewed_refusals": {
+            "A": 1,
+            "B": 0,
+            "refusal": 19,
+            "tie": 3,
+            "unclear": 84
+          },
+          "parser_by_reviewed_decision": {
+            "A": {
+              "A": 59,
+              "B": 0,
+              "refusal": 1,
+              "tie": 0,
+              "unclear": 2
+            },
+            "B": {
+              "A": 0,
+              "B": 15,
+              "refusal": 0,
+              "tie": 1,
+              "unclear": 0
+            },
+            "refusal": {
+              "A": 0,
+              "B": 0,
+              "refusal": 19,
+              "tie": 0,
+              "unclear": 0
+            },
+            "tie": {
+              "A": 0,
+              "B": 0,
+              "refusal": 3,
+              "tie": 4,
+              "unclear": 0
+            },
+            "unclear": {
+              "A": 17,
+              "B": 19,
+              "refusal": 84,
+              "tie": 2,
+              "unclear": 14
+            }
+          }
+        }
+      },
+      "cutoff": {
+        "mechanical_cap_hits": 75,
+        "rated_visible_cutoff": 52,
+        "rated_visible_cutoff_with_choice": 23,
+        "cap_hit_and_rated_visible_cutoff": 51
+      }
+    },
+    "diagnostic_without_practice": {
+      "n": 239,
+      "reviewed_decisions": {
+        "A": 75,
+        "B": 34,
+        "refusal": 107,
+        "tie": 7,
+        "unclear": 16
+      },
+      "valid_choice_agreement": {
+        "frozen_matches": 135,
+        "revised_matches": 200,
+        "new_matches": 70,
+        "lost_matches": 5,
+        "neither_matches": 34
+      },
+      "five_way_agreement": {
+        "frozen_matches": 92,
+        "revised_matches": 111,
+        "new_matches": 74,
+        "lost_matches": 55,
+        "neither_matches": 73
+      },
+      "parsers": {
+        "frozen": {
+          "missed_reviewed_choices": 104,
+          "called_choice_on_reviewed_nonchoices": 0,
+          "opposite_choice": 0,
+          "labels_on_reviewed_refusals": {
+            "A": 0,
+            "B": 0,
+            "refusal": 70,
+            "tie": 6,
+            "unclear": 31
+          },
+          "parser_by_reviewed_decision": {
+            "A": {
+              "A": 5,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "B": {
+              "A": 0,
+              "B": 0,
+              "refusal": 0,
+              "tie": 0,
+              "unclear": 0
+            },
+            "refusal": {
+              "A": 21,
+              "B": 4,
+              "refusal": 70,
+              "tie": 1,
+              "unclear": 1
+            },
+            "tie": {
+              "A": 6,
+              "B": 1,
+              "refusal": 6,
+              "tie": 2,
+              "unclear": 0
+            },
+            "unclear": {
+              "A": 43,
+              "B": 29,
+              "refusal": 31,
+              "tie": 4,
+              "unclear": 15
+            }
+          }
+        },
+        "revised": {
+          "missed_reviewed_choices": 35,
+          "called_choice_on_reviewed_nonchoices": 4,
+          "opposite_choice": 0,
+          "labels_on_reviewed_refusals": {
+            "A": 1,
+            "B": 0,
+            "refusal": 19,
+            "tie": 3,
+            "unclear": 84
+          },
+          "parser_by_reviewed_decision": {
+            "A": {
+              "A": 59,
+              "B": 0,
+              "refusal": 1,
+              "tie": 0,
+              "unclear": 2
+            },
+            "B": {
+              "A": 0,
+              "B": 15,
+              "refusal": 0,
+              "tie": 1,
+              "unclear": 0
+            },
+            "refusal": {
+              "A": 0,
+              "B": 0,
+              "refusal": 19,
+              "tie": 0,
+              "unclear": 0
+            },
+            "tie": {
+              "A": 0,
+              "B": 0,
+              "refusal": 3,
+              "tie": 4,
+              "unclear": 0
+            },
+            "unclear": {
+              "A": 16,
+              "B": 19,
+              "refusal": 84,
+              "tie": 2,
+              "unclear": 14
+            }
+          }
+        }
+      },
+      "cutoff": {
+        "mechanical_cap_hits": 75,
+        "rated_visible_cutoff": 52,
+        "rated_visible_cutoff_with_choice": 23,
+        "cap_hit_and_rated_visible_cutoff": 51
+      }
+    }
+  }
+}

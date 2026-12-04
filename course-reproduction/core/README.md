@@ -1,7 +1,8 @@
 # CS329H core results replay
 
 This companion uses saved scores and labels to reproduce the five core statistical reports.
-The bundled analyzers are byte-for-byte copies of the frozen analysis programs.
+The bundled analyzers reproduce the frozen statistical analyses. The confirmation
+analyzer validates JSON input types and rejects incomplete pilot draw counts.
 The scores for the finite-answer comparator include the numerical correction.
 The revised parser results are post hoc sensitivity analyses.
 
@@ -23,7 +24,8 @@ python3 -m pip install -r requirements.txt
 python3 replay.py
 ```
 
-The script verifies the bundled SHA-256 checksums, runs each analysis using
+The script checks that the bundled SHA-256 manifest covers every expected file,
+verifies the checksums, runs each analysis using
 the same Python interpreter, writes fresh JSON to `replayed/`, and verifies
 an exact structural match to each expected statistical report. For MoralChoice,
 the matched comparison omits the original bank and run-file digests and their
