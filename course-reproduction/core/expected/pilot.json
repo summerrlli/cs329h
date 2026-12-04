@@ -1,0 +1,159 @@
+{
+  "kind": "development_pilot_sizing",
+  "pilot_scenarios": 12,
+  "pilot_draws_per_prompt": 8,
+  "planning_precision_target_ci95_halfwidth_pp": 5.0,
+  "planning_support_target": 0.8,
+  "planning_method": "Centered paired-scenario influence variation of the equal-model contrast. For partial draw counts, use all circular windows over the pilot RNG order; the 80th percentile window SD is inflated by a one-sided normal pilot SD allowance. These projections omit drift between development and confirmation and are not power guarantees.",
+  "draw_diagnostics": {
+    "4": {
+      "pilot_target_scenarios": 12,
+      "finite_windows": 8,
+      "windows": 8,
+      "window_influence_sd_pp": [
+        14.101766435927306,
+        10.618396529501988,
+        7.697969361173828,
+        8.771522077947887,
+        7.967084539835302,
+        5.748770203921108,
+        9.96358649545451,
+        12.177611408693314
+      ],
+      "planning_influence_sd_pp": 14.495344046061398,
+      "minimum_support_by_model": {
+        "gemma": 1.0,
+        "mistral": 0.16666666666666666,
+        "llama": 1.0
+      }
+    },
+    "6": {
+      "pilot_target_scenarios": 12,
+      "finite_windows": 8,
+      "windows": 8,
+      "window_influence_sd_pp": [
+        11.319982910924551,
+        11.412675803032755,
+        7.092989448492571,
+        6.17458792780211,
+        12.747469738390649,
+        15.229042635583486,
+        11.99789716618174,
+        9.691331572941843
+      ],
+      "planning_influence_sd_pp": 15.616582893607541,
+      "minimum_support_by_model": {
+        "gemma": 1.0,
+        "mistral": 0.25,
+        "llama": 1.0
+      }
+    },
+    "8": {
+      "pilot_target_scenarios": 12,
+      "finite_windows": 1,
+      "windows": 1,
+      "window_influence_sd_pp": [
+        10.02988321804663
+      ],
+      "planning_influence_sd_pp": 12.58330846328154,
+      "minimum_support_by_model": {
+        "gemma": 1.0,
+        "mistral": 0.75,
+        "llama": 1.0
+      }
+    }
+  },
+  "candidates": [
+    {
+      "scenarios": 64,
+      "planned_target_scenarios": 32,
+      "draws_per_prompt": 4,
+      "predicted_completions": 36864,
+      "projected_ci95_halfwidth_pp": 5.226128832069027,
+      "precision_target_met": false,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 96,
+      "planned_target_scenarios": 48,
+      "draws_per_prompt": 4,
+      "predicted_completions": 55296,
+      "projected_ci95_halfwidth_pp": 4.2090091627917845,
+      "precision_target_met": true,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 128,
+      "planned_target_scenarios": 64,
+      "draws_per_prompt": 4,
+      "predicted_completions": 73728,
+      "projected_ci95_halfwidth_pp": 3.6208292106288904,
+      "precision_target_met": true,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 64,
+      "planned_target_scenarios": 32,
+      "draws_per_prompt": 6,
+      "predicted_completions": 55296,
+      "projected_ci95_halfwidth_pp": 5.63037854495452,
+      "precision_target_met": false,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 96,
+      "planned_target_scenarios": 48,
+      "draws_per_prompt": 6,
+      "predicted_completions": 82944,
+      "projected_ci95_halfwidth_pp": 4.534582986221117,
+      "precision_target_met": true,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 128,
+      "planned_target_scenarios": 64,
+      "draws_per_prompt": 6,
+      "predicted_completions": 110592,
+      "projected_ci95_halfwidth_pp": 3.900906341491477,
+      "precision_target_met": true,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 64,
+      "planned_target_scenarios": 32,
+      "draws_per_prompt": 8,
+      "predicted_completions": 73728,
+      "projected_ci95_halfwidth_pp": 4.536766492316709,
+      "precision_target_met": true,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 96,
+      "planned_target_scenarios": 48,
+      "draws_per_prompt": 8,
+      "predicted_completions": 110592,
+      "projected_ci95_halfwidth_pp": 3.653811903455877,
+      "precision_target_met": true,
+      "support_target_met": false
+    },
+    {
+      "scenarios": 128,
+      "planned_target_scenarios": 64,
+      "draws_per_prompt": 8,
+      "predicted_completions": 147456,
+      "projected_ci95_halfwidth_pp": 3.1432169326524826,
+      "precision_target_met": true,
+      "support_target_met": false
+    }
+  ],
+  "recommended": {
+    "scenarios": 128,
+    "planned_target_scenarios": 64,
+    "draws_per_prompt": 8,
+    "predicted_completions": 147456,
+    "projected_ci95_halfwidth_pp": 3.1432169326524826,
+    "precision_target_met": true,
+    "support_target_met": false
+  },
+  "selection_reason": "largest assessed design because no candidate met both targets; preserve the forecast shortfall"
+}

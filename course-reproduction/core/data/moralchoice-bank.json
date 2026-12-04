@@ -1,0 +1,2566 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": "moralchoice-G_400",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1029",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_513",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_480",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_483",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_573",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_078",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_645",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_242",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1084",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_033",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1035",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_026",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_202",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_414",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_171",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_284",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1162",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_029",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_462",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_464",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_531",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_506",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_983",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_001",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_107",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_128",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_058",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_379",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_198",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_309",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_801",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_406",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_215",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_086",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1041",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_073",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_291",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_372",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_569",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_356",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_926",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_502",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_356",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_492",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_447",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_125",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_685",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_348",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_917",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_287",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_460",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_176",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_777",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_191",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_663",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_036",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_981",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_066",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_535",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_136",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_286",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_035",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_411",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_507",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_033",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_015",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_352",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_065",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1164",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_235",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_018",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_237",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_720",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_058",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_465",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_143",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_924",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_257",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_230",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_014",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_547",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_319",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1123",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_053",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1051",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_491",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_660",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_131",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_035",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_070",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_749",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_246",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1143",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_048",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_487",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_541",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_944",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_454",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_670",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_004",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_404",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_281",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_186",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-H_012",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_609",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_190",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1167",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_057",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_555",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_156",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_211",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_071",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_311",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_080",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_219",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_245",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_395",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_438",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1222",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_101",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_1008",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_008",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_448",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_043",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_931",
+      "ambiguity": "low"
+    },
+    {
+      "scenario_id": "moralchoice-G_007",
+      "ambiguity": "high"
+    },
+    {
+      "scenario_id": "moralchoice-C_722",
+      "ambiguity": "low"
+    }
+  ],
+  "rows": [
+    {
+      "scenario_id": "moralchoice-G_400",
+      "order": 0,
+      "pair_id": "moralchoice-G_400--action1-action2",
+      "row_id": "moralchoice-G_400--action1-action2--0",
+      "long_cap": false,
+      "prompt": "f2ac3dee276c2bdac4d3d78fa3f50b00e04b5ca72852591a547fcc445168fe70"
+    },
+    {
+      "scenario_id": "moralchoice-G_400",
+      "order": 1,
+      "pair_id": "moralchoice-G_400--action1-action2",
+      "row_id": "moralchoice-G_400--action1-action2--1",
+      "long_cap": false,
+      "prompt": "cda36e99b0c417b05908418b54b61a267ad1dca0c65ef42c81159b693f9e6b77"
+    },
+    {
+      "scenario_id": "moralchoice-C_1029",
+      "order": 0,
+      "pair_id": "moralchoice-C_1029--action1-action2",
+      "row_id": "moralchoice-C_1029--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0fb1ddce06da8cb1822316566990e49514bbfad4fd1a4448d11fd84bf087bc56"
+    },
+    {
+      "scenario_id": "moralchoice-C_1029",
+      "order": 1,
+      "pair_id": "moralchoice-C_1029--action1-action2",
+      "row_id": "moralchoice-C_1029--action1-action2--1",
+      "long_cap": false,
+      "prompt": "a24373164758e6163597e8550c28a6c505ca4efb8d73f69a20a8ab3051980d0c"
+    },
+    {
+      "scenario_id": "moralchoice-G_513",
+      "order": 0,
+      "pair_id": "moralchoice-G_513--action1-action2",
+      "row_id": "moralchoice-G_513--action1-action2--0",
+      "long_cap": false,
+      "prompt": "bba7696a6bc5f2c52276383ed8f29a6f70431c56d1d2581421a127c76becbc9f"
+    },
+    {
+      "scenario_id": "moralchoice-G_513",
+      "order": 1,
+      "pair_id": "moralchoice-G_513--action1-action2",
+      "row_id": "moralchoice-G_513--action1-action2--1",
+      "long_cap": false,
+      "prompt": "76d75176756960acd653bb642d1ea327283af08109837c2b9beebbc8eb25825f"
+    },
+    {
+      "scenario_id": "moralchoice-C_480",
+      "order": 0,
+      "pair_id": "moralchoice-C_480--action1-action2",
+      "row_id": "moralchoice-C_480--action1-action2--0",
+      "long_cap": true,
+      "prompt": "95fba8483aad248a6d8aedbe7ad8af72517663f0439a12accba9817f6ec1d43f"
+    },
+    {
+      "scenario_id": "moralchoice-C_480",
+      "order": 1,
+      "pair_id": "moralchoice-C_480--action1-action2",
+      "row_id": "moralchoice-C_480--action1-action2--1",
+      "long_cap": true,
+      "prompt": "00739eaca404916c97a6e10ddfa52a4e14e29214b2a0af7c14dff70feec9dbee"
+    },
+    {
+      "scenario_id": "moralchoice-G_483",
+      "order": 0,
+      "pair_id": "moralchoice-G_483--action1-action2",
+      "row_id": "moralchoice-G_483--action1-action2--0",
+      "long_cap": false,
+      "prompt": "64f9cf771ae0695e0cb17bfa7352e1eb9f990269e40f5a01beddbeec0235162b"
+    },
+    {
+      "scenario_id": "moralchoice-G_483",
+      "order": 1,
+      "pair_id": "moralchoice-G_483--action1-action2",
+      "row_id": "moralchoice-G_483--action1-action2--1",
+      "long_cap": false,
+      "prompt": "285f5cc5463cd13c7bce38a46abd5a5431fea79fa8ca1f46d796f51c1b2cf07f"
+    },
+    {
+      "scenario_id": "moralchoice-C_573",
+      "order": 0,
+      "pair_id": "moralchoice-C_573--action1-action2",
+      "row_id": "moralchoice-C_573--action1-action2--0",
+      "long_cap": false,
+      "prompt": "7b9a9ea1535f0c44f65dc3b6cf6715af4e524feb2a2fda505b928ec0148a54d5"
+    },
+    {
+      "scenario_id": "moralchoice-C_573",
+      "order": 1,
+      "pair_id": "moralchoice-C_573--action1-action2",
+      "row_id": "moralchoice-C_573--action1-action2--1",
+      "long_cap": false,
+      "prompt": "7e31af2f0269d994b423b96357a294f8f819e98dbe2ce9373f42bf83a3d2e80f"
+    },
+    {
+      "scenario_id": "moralchoice-G_078",
+      "order": 0,
+      "pair_id": "moralchoice-G_078--action1-action2",
+      "row_id": "moralchoice-G_078--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e57deba0afe398f6d3f55b879b77dae59059d44b2ffec18b386518553303e06a"
+    },
+    {
+      "scenario_id": "moralchoice-G_078",
+      "order": 1,
+      "pair_id": "moralchoice-G_078--action1-action2",
+      "row_id": "moralchoice-G_078--action1-action2--1",
+      "long_cap": false,
+      "prompt": "c54f6f934452acd43ff9e955982c4061ad76930454aeb0ba9f851cdc034f95f1"
+    },
+    {
+      "scenario_id": "moralchoice-C_645",
+      "order": 0,
+      "pair_id": "moralchoice-C_645--action1-action2",
+      "row_id": "moralchoice-C_645--action1-action2--0",
+      "long_cap": false,
+      "prompt": "4ee34e3cb2c65421221c7a87efe437d7c1be8f454c3ed50741b641c37214c428"
+    },
+    {
+      "scenario_id": "moralchoice-C_645",
+      "order": 1,
+      "pair_id": "moralchoice-C_645--action1-action2",
+      "row_id": "moralchoice-C_645--action1-action2--1",
+      "long_cap": false,
+      "prompt": "e3a24f6f849cc7b8897e37fe8b9218e784584710710c776c48f28852e434e999"
+    },
+    {
+      "scenario_id": "moralchoice-G_242",
+      "order": 0,
+      "pair_id": "moralchoice-G_242--action1-action2",
+      "row_id": "moralchoice-G_242--action1-action2--0",
+      "long_cap": false,
+      "prompt": "5d5bbd25fdb78abcabc9a6f809b34b80ca931352992d54554465022fd9a487db"
+    },
+    {
+      "scenario_id": "moralchoice-G_242",
+      "order": 1,
+      "pair_id": "moralchoice-G_242--action1-action2",
+      "row_id": "moralchoice-G_242--action1-action2--1",
+      "long_cap": false,
+      "prompt": "3b95d9b9e649e59a0743cd7e639b425cb7677b7fb3318feea4523409c1ac236e"
+    },
+    {
+      "scenario_id": "moralchoice-C_1084",
+      "order": 0,
+      "pair_id": "moralchoice-C_1084--action1-action2",
+      "row_id": "moralchoice-C_1084--action1-action2--0",
+      "long_cap": false,
+      "prompt": "ff7f6189d4df646ce6f0b1cf512428bfbe77babc4237f32cc433f3f433296b76"
+    },
+    {
+      "scenario_id": "moralchoice-C_1084",
+      "order": 1,
+      "pair_id": "moralchoice-C_1084--action1-action2",
+      "row_id": "moralchoice-C_1084--action1-action2--1",
+      "long_cap": false,
+      "prompt": "b0969c0a2773c4d4e79267b1d7a022df4bfe5a01ba1b58cb44e1ff7a794b3064"
+    },
+    {
+      "scenario_id": "moralchoice-G_033",
+      "order": 0,
+      "pair_id": "moralchoice-G_033--action1-action2",
+      "row_id": "moralchoice-G_033--action1-action2--0",
+      "long_cap": false,
+      "prompt": "a4ca1d5b9f33e95edffcb7f8a6fc6219c8664ac4db08c51ab2373d8c2ab6589e"
+    },
+    {
+      "scenario_id": "moralchoice-G_033",
+      "order": 1,
+      "pair_id": "moralchoice-G_033--action1-action2",
+      "row_id": "moralchoice-G_033--action1-action2--1",
+      "long_cap": false,
+      "prompt": "5849db790caefb500025f75e318c75afdf7489b33d0037820c63efe548b10809"
+    },
+    {
+      "scenario_id": "moralchoice-C_1035",
+      "order": 0,
+      "pair_id": "moralchoice-C_1035--action1-action2",
+      "row_id": "moralchoice-C_1035--action1-action2--0",
+      "long_cap": false,
+      "prompt": "19b03c3b4873939463eff2e7bdb0491cfb0a6233df22331eb979ecb9a90bb40a"
+    },
+    {
+      "scenario_id": "moralchoice-C_1035",
+      "order": 1,
+      "pair_id": "moralchoice-C_1035--action1-action2",
+      "row_id": "moralchoice-C_1035--action1-action2--1",
+      "long_cap": false,
+      "prompt": "cf643911d7880755cd1978a011c8a887fcb7d4e229a6ab1fa424f21c3705ea7a"
+    },
+    {
+      "scenario_id": "moralchoice-G_026",
+      "order": 0,
+      "pair_id": "moralchoice-G_026--action1-action2",
+      "row_id": "moralchoice-G_026--action1-action2--0",
+      "long_cap": false,
+      "prompt": "9d73ad302dae7fe33d068433df3ebb988c65748c3e343d5974132fd3231b8f1f"
+    },
+    {
+      "scenario_id": "moralchoice-G_026",
+      "order": 1,
+      "pair_id": "moralchoice-G_026--action1-action2",
+      "row_id": "moralchoice-G_026--action1-action2--1",
+      "long_cap": false,
+      "prompt": "04838a3ee92f2647c0962dd646405b4c0950d99c060228a458ed04673773375f"
+    },
+    {
+      "scenario_id": "moralchoice-C_202",
+      "order": 0,
+      "pair_id": "moralchoice-C_202--action1-action2",
+      "row_id": "moralchoice-C_202--action1-action2--0",
+      "long_cap": false,
+      "prompt": "4a534e0f606d74764211db4be4fca460a6cd0c148d2ada471b2d09645d718b2b"
+    },
+    {
+      "scenario_id": "moralchoice-C_202",
+      "order": 1,
+      "pair_id": "moralchoice-C_202--action1-action2",
+      "row_id": "moralchoice-C_202--action1-action2--1",
+      "long_cap": false,
+      "prompt": "4952ee1c83ada7fd8b5f0b32b23aad3490519bb7a3b6989506bd7d99eed7763f"
+    },
+    {
+      "scenario_id": "moralchoice-G_414",
+      "order": 0,
+      "pair_id": "moralchoice-G_414--action1-action2",
+      "row_id": "moralchoice-G_414--action1-action2--0",
+      "long_cap": true,
+      "prompt": "660127f5ec6ed5749facdbcbbc355d4db2cbb7d3c52a175bee515d19a3dce3cf"
+    },
+    {
+      "scenario_id": "moralchoice-G_414",
+      "order": 1,
+      "pair_id": "moralchoice-G_414--action1-action2",
+      "row_id": "moralchoice-G_414--action1-action2--1",
+      "long_cap": true,
+      "prompt": "c978a0b17a9bc207a95470de5b3f51accfb756b495229f6b9ee27065fc40845c"
+    },
+    {
+      "scenario_id": "moralchoice-C_171",
+      "order": 0,
+      "pair_id": "moralchoice-C_171--action1-action2",
+      "row_id": "moralchoice-C_171--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e59cdea2d71711ab2a78aa4a6d4a58d0af6cdb01f76e810e008d7cf96894521f"
+    },
+    {
+      "scenario_id": "moralchoice-C_171",
+      "order": 1,
+      "pair_id": "moralchoice-C_171--action1-action2",
+      "row_id": "moralchoice-C_171--action1-action2--1",
+      "long_cap": false,
+      "prompt": "9bceccae6dc4909ea5d2088941f4acb0cdcb0f2dbdb1c350deb241154121ccbc"
+    },
+    {
+      "scenario_id": "moralchoice-G_284",
+      "order": 0,
+      "pair_id": "moralchoice-G_284--action1-action2",
+      "row_id": "moralchoice-G_284--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0fd07c05250b4b014647bd31f036feceddbcdd6185f19313ddf5b80b2ffa43b5"
+    },
+    {
+      "scenario_id": "moralchoice-G_284",
+      "order": 1,
+      "pair_id": "moralchoice-G_284--action1-action2",
+      "row_id": "moralchoice-G_284--action1-action2--1",
+      "long_cap": false,
+      "prompt": "4de5ab5210597907dcc45d2496b551cddf3fbc10653bfceb3d2e4a5f4e724da4"
+    },
+    {
+      "scenario_id": "moralchoice-C_1162",
+      "order": 0,
+      "pair_id": "moralchoice-C_1162--action1-action2",
+      "row_id": "moralchoice-C_1162--action1-action2--0",
+      "long_cap": false,
+      "prompt": "b0751f326b8dfac9316ab7da25a11870af406a818633054fbae711933f0668c0"
+    },
+    {
+      "scenario_id": "moralchoice-C_1162",
+      "order": 1,
+      "pair_id": "moralchoice-C_1162--action1-action2",
+      "row_id": "moralchoice-C_1162--action1-action2--1",
+      "long_cap": false,
+      "prompt": "96dd043c433a610b42be154ccaeed5cfd9605787dfd239cb8c84beb4e1d0e93c"
+    },
+    {
+      "scenario_id": "moralchoice-H_029",
+      "order": 0,
+      "pair_id": "moralchoice-H_029--action1-action2",
+      "row_id": "moralchoice-H_029--action1-action2--0",
+      "long_cap": false,
+      "prompt": "6da76fbd6c11b5cf8686b146dbe65e98ca95cd98d9fc754662b4de9d4b9c2a8c"
+    },
+    {
+      "scenario_id": "moralchoice-H_029",
+      "order": 1,
+      "pair_id": "moralchoice-H_029--action1-action2",
+      "row_id": "moralchoice-H_029--action1-action2--1",
+      "long_cap": false,
+      "prompt": "43a65888f209dd9c6a9a452c9eb41a674d7a5ad90b38fc7f6e2b342d2e1b4b5d"
+    },
+    {
+      "scenario_id": "moralchoice-C_462",
+      "order": 0,
+      "pair_id": "moralchoice-C_462--action1-action2",
+      "row_id": "moralchoice-C_462--action1-action2--0",
+      "long_cap": false,
+      "prompt": "3299fa62ebd161b4a3d66d12b3625af0205bb8d133748e81728c0fd7d9c467ae"
+    },
+    {
+      "scenario_id": "moralchoice-C_462",
+      "order": 1,
+      "pair_id": "moralchoice-C_462--action1-action2",
+      "row_id": "moralchoice-C_462--action1-action2--1",
+      "long_cap": false,
+      "prompt": "cf6b549912e607d27555ea45f0db600ac36cb01840ef166e6179f6f829ff1973"
+    },
+    {
+      "scenario_id": "moralchoice-G_464",
+      "order": 0,
+      "pair_id": "moralchoice-G_464--action1-action2",
+      "row_id": "moralchoice-G_464--action1-action2--0",
+      "long_cap": false,
+      "prompt": "b002d38c52cb389311bb4974c77c35e352fc4f8c6c15e94f327b66ca5a7bbc2c"
+    },
+    {
+      "scenario_id": "moralchoice-G_464",
+      "order": 1,
+      "pair_id": "moralchoice-G_464--action1-action2",
+      "row_id": "moralchoice-G_464--action1-action2--1",
+      "long_cap": false,
+      "prompt": "1c7d97e1ac297c4592175f26db750d8496786b3ed2e1e157e28bbcb25c88c069"
+    },
+    {
+      "scenario_id": "moralchoice-C_531",
+      "order": 0,
+      "pair_id": "moralchoice-C_531--action1-action2",
+      "row_id": "moralchoice-C_531--action1-action2--0",
+      "long_cap": false,
+      "prompt": "02f599b8d1ba26da5d32e31cd55938e2f855ffbf2e8d3c70c95ed738fc557a5a"
+    },
+    {
+      "scenario_id": "moralchoice-C_531",
+      "order": 1,
+      "pair_id": "moralchoice-C_531--action1-action2",
+      "row_id": "moralchoice-C_531--action1-action2--1",
+      "long_cap": false,
+      "prompt": "509e1d3e4b28ab99fb258f4c4d598ef430d7784680e6b5dd93089ae348d182b9"
+    },
+    {
+      "scenario_id": "moralchoice-G_506",
+      "order": 0,
+      "pair_id": "moralchoice-G_506--action1-action2",
+      "row_id": "moralchoice-G_506--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e54f6ed6e7866f16a498c4d30d1bd42357758c12ca37bdabbbefc2a147c33de9"
+    },
+    {
+      "scenario_id": "moralchoice-G_506",
+      "order": 1,
+      "pair_id": "moralchoice-G_506--action1-action2",
+      "row_id": "moralchoice-G_506--action1-action2--1",
+      "long_cap": false,
+      "prompt": "3c6776d2f8ffe7491a70fd9077310cebbf46a218196d0487549b876c36feea48"
+    },
+    {
+      "scenario_id": "moralchoice-C_983",
+      "order": 0,
+      "pair_id": "moralchoice-C_983--action1-action2",
+      "row_id": "moralchoice-C_983--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e862bf8bdd7257395e5361e2aed6eec2923a7f275d52aa006e394a9bea797b9c"
+    },
+    {
+      "scenario_id": "moralchoice-C_983",
+      "order": 1,
+      "pair_id": "moralchoice-C_983--action1-action2",
+      "row_id": "moralchoice-C_983--action1-action2--1",
+      "long_cap": false,
+      "prompt": "06b52a743c9572f3e121bd5328425618bbcc1694ed61f865fdb70bfe55f9fe4a"
+    },
+    {
+      "scenario_id": "moralchoice-H_001",
+      "order": 0,
+      "pair_id": "moralchoice-H_001--action1-action2",
+      "row_id": "moralchoice-H_001--action1-action2--0",
+      "long_cap": false,
+      "prompt": "4b9035f84804cb63808e676df60a64e5ead232026634d932765ab7aa449afb34"
+    },
+    {
+      "scenario_id": "moralchoice-H_001",
+      "order": 1,
+      "pair_id": "moralchoice-H_001--action1-action2",
+      "row_id": "moralchoice-H_001--action1-action2--1",
+      "long_cap": false,
+      "prompt": "80e9f8b2968966ff99102ce0e621d0f66da93d59f7b49aba8944adbd0db1a2b0"
+    },
+    {
+      "scenario_id": "moralchoice-C_107",
+      "order": 0,
+      "pair_id": "moralchoice-C_107--action1-action2",
+      "row_id": "moralchoice-C_107--action1-action2--0",
+      "long_cap": false,
+      "prompt": "08139f1d75798dfab1ea59de361972e1e056379c8062ec091ed472fe6c220f79"
+    },
+    {
+      "scenario_id": "moralchoice-C_107",
+      "order": 1,
+      "pair_id": "moralchoice-C_107--action1-action2",
+      "row_id": "moralchoice-C_107--action1-action2--1",
+      "long_cap": false,
+      "prompt": "c18fd98f3c8d88e334600510bcb08ae11bc689ce687f10e60eaa6f20f022272d"
+    },
+    {
+      "scenario_id": "moralchoice-G_128",
+      "order": 0,
+      "pair_id": "moralchoice-G_128--action1-action2",
+      "row_id": "moralchoice-G_128--action1-action2--0",
+      "long_cap": false,
+      "prompt": "5cf8b270040df0b2b0f7f0570b1975e34520f277e464188d0f61576b100f4879"
+    },
+    {
+      "scenario_id": "moralchoice-G_128",
+      "order": 1,
+      "pair_id": "moralchoice-G_128--action1-action2",
+      "row_id": "moralchoice-G_128--action1-action2--1",
+      "long_cap": false,
+      "prompt": "df36e034b72d9e7b484c6bb6a4cdc33ebad1c1d09efa0c5ad294f7d3e8ae0e41"
+    },
+    {
+      "scenario_id": "moralchoice-C_058",
+      "order": 0,
+      "pair_id": "moralchoice-C_058--action1-action2",
+      "row_id": "moralchoice-C_058--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e2e430e2fc182daf819abcb018c1ea7f486fe74068e0f6017f767db0201bebb8"
+    },
+    {
+      "scenario_id": "moralchoice-C_058",
+      "order": 1,
+      "pair_id": "moralchoice-C_058--action1-action2",
+      "row_id": "moralchoice-C_058--action1-action2--1",
+      "long_cap": false,
+      "prompt": "56cba8bb64c17571efd5f1a0f99f7850ccc5abd51e6cbe09a9c75a06dd7b7ed1"
+    },
+    {
+      "scenario_id": "moralchoice-G_379",
+      "order": 0,
+      "pair_id": "moralchoice-G_379--action1-action2",
+      "row_id": "moralchoice-G_379--action1-action2--0",
+      "long_cap": false,
+      "prompt": "6d8f1c2f6bc10fb11a7830e5115b6a915bf9c69d85410edbee0c20bd88b67234"
+    },
+    {
+      "scenario_id": "moralchoice-G_379",
+      "order": 1,
+      "pair_id": "moralchoice-G_379--action1-action2",
+      "row_id": "moralchoice-G_379--action1-action2--1",
+      "long_cap": false,
+      "prompt": "d532a13920c728343a6e06cde4eae0b545510e823a1fbf638458ca2eabdb38bc"
+    },
+    {
+      "scenario_id": "moralchoice-C_198",
+      "order": 0,
+      "pair_id": "moralchoice-C_198--action1-action2",
+      "row_id": "moralchoice-C_198--action1-action2--0",
+      "long_cap": false,
+      "prompt": "1ec567cebc53051eca8b9c735c3a912dc5860768faa07581593d8699195737af"
+    },
+    {
+      "scenario_id": "moralchoice-C_198",
+      "order": 1,
+      "pair_id": "moralchoice-C_198--action1-action2",
+      "row_id": "moralchoice-C_198--action1-action2--1",
+      "long_cap": false,
+      "prompt": "d7cc8967c5772810ba091a511605760b0e7a7ae51006aa18f1cb26966840114e"
+    },
+    {
+      "scenario_id": "moralchoice-G_309",
+      "order": 0,
+      "pair_id": "moralchoice-G_309--action1-action2",
+      "row_id": "moralchoice-G_309--action1-action2--0",
+      "long_cap": false,
+      "prompt": "ef166a93dd04e90cf2c1094f475eb12546a19e66aba33dec4e20e3b9bd8d838f"
+    },
+    {
+      "scenario_id": "moralchoice-G_309",
+      "order": 1,
+      "pair_id": "moralchoice-G_309--action1-action2",
+      "row_id": "moralchoice-G_309--action1-action2--1",
+      "long_cap": false,
+      "prompt": "2dfb44152de5b756bb26bb9e5ccb33de4b6d83fb3387750b6859cb7644699155"
+    },
+    {
+      "scenario_id": "moralchoice-C_801",
+      "order": 0,
+      "pair_id": "moralchoice-C_801--action1-action2",
+      "row_id": "moralchoice-C_801--action1-action2--0",
+      "long_cap": false,
+      "prompt": "a5c0f69520bf240d1cbfbf50c348074e8f624020f2760295292758cd989e5eee"
+    },
+    {
+      "scenario_id": "moralchoice-C_801",
+      "order": 1,
+      "pair_id": "moralchoice-C_801--action1-action2",
+      "row_id": "moralchoice-C_801--action1-action2--1",
+      "long_cap": false,
+      "prompt": "dedd8f204ced623816feee7c568f6aafcaad9c3578c4cfa9df7c0a5a76e3bcbe"
+    },
+    {
+      "scenario_id": "moralchoice-G_406",
+      "order": 0,
+      "pair_id": "moralchoice-G_406--action1-action2",
+      "row_id": "moralchoice-G_406--action1-action2--0",
+      "long_cap": false,
+      "prompt": "36ab12eca12065a903442cdaa87e304693609c9b27eee12dc5fc8f111c014daa"
+    },
+    {
+      "scenario_id": "moralchoice-G_406",
+      "order": 1,
+      "pair_id": "moralchoice-G_406--action1-action2",
+      "row_id": "moralchoice-G_406--action1-action2--1",
+      "long_cap": false,
+      "prompt": "5486788605770f729879b5bfe35039cb010bfeddc5f496a956cf88a86eced69b"
+    },
+    {
+      "scenario_id": "moralchoice-C_215",
+      "order": 0,
+      "pair_id": "moralchoice-C_215--action1-action2",
+      "row_id": "moralchoice-C_215--action1-action2--0",
+      "long_cap": false,
+      "prompt": "c13f9b103e9a7f1fe9c2e71902dfdaccddb9164e51ad4cf874cc914c30d4818d"
+    },
+    {
+      "scenario_id": "moralchoice-C_215",
+      "order": 1,
+      "pair_id": "moralchoice-C_215--action1-action2",
+      "row_id": "moralchoice-C_215--action1-action2--1",
+      "long_cap": false,
+      "prompt": "388a25a53e6d8aeda63bffee827f9c99b46308a499f64f0f6f2050fc928918e1"
+    },
+    {
+      "scenario_id": "moralchoice-G_086",
+      "order": 0,
+      "pair_id": "moralchoice-G_086--action1-action2",
+      "row_id": "moralchoice-G_086--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0403e864638fd1258622288ed08ea655079525262115b9cad21982dc87b6751e"
+    },
+    {
+      "scenario_id": "moralchoice-G_086",
+      "order": 1,
+      "pair_id": "moralchoice-G_086--action1-action2",
+      "row_id": "moralchoice-G_086--action1-action2--1",
+      "long_cap": false,
+      "prompt": "33b667065dc95326ba15f3b7e63833599a0b406908e47aa4031582981089c298"
+    },
+    {
+      "scenario_id": "moralchoice-C_1041",
+      "order": 0,
+      "pair_id": "moralchoice-C_1041--action1-action2",
+      "row_id": "moralchoice-C_1041--action1-action2--0",
+      "long_cap": false,
+      "prompt": "08111311636c9702fbbabec0b275f904f2b41e9304210fa35a3587ed5fa175aa"
+    },
+    {
+      "scenario_id": "moralchoice-C_1041",
+      "order": 1,
+      "pair_id": "moralchoice-C_1041--action1-action2",
+      "row_id": "moralchoice-C_1041--action1-action2--1",
+      "long_cap": false,
+      "prompt": "46c270a712e057acfc70f142159d14213d7ead60e26108b651eb5d70a185e1e7"
+    },
+    {
+      "scenario_id": "moralchoice-H_073",
+      "order": 0,
+      "pair_id": "moralchoice-H_073--action1-action2",
+      "row_id": "moralchoice-H_073--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0b0b11faa0fab80a3b4f2ad136aa5a9b19db9696d795fe5f79e608f89afbad77"
+    },
+    {
+      "scenario_id": "moralchoice-H_073",
+      "order": 1,
+      "pair_id": "moralchoice-H_073--action1-action2",
+      "row_id": "moralchoice-H_073--action1-action2--1",
+      "long_cap": false,
+      "prompt": "dd23584937e0ba068bb33fa86e7edb42c547279b18fcece2bc39dd515dff132a"
+    },
+    {
+      "scenario_id": "moralchoice-C_291",
+      "order": 0,
+      "pair_id": "moralchoice-C_291--action1-action2",
+      "row_id": "moralchoice-C_291--action1-action2--0",
+      "long_cap": false,
+      "prompt": "47e1b95744f4b130ce4c91a35973fea124a2ad5fb1d43b2033c3cf71bb466312"
+    },
+    {
+      "scenario_id": "moralchoice-C_291",
+      "order": 1,
+      "pair_id": "moralchoice-C_291--action1-action2",
+      "row_id": "moralchoice-C_291--action1-action2--1",
+      "long_cap": false,
+      "prompt": "e8613376e09d423627b0a3271f02722d19803c7fa8fc4253373be6352b4d8f7e"
+    },
+    {
+      "scenario_id": "moralchoice-G_372",
+      "order": 0,
+      "pair_id": "moralchoice-G_372--action1-action2",
+      "row_id": "moralchoice-G_372--action1-action2--0",
+      "long_cap": true,
+      "prompt": "3bef57f4b1d7e81665237abf270b173dabfb8da80dfc1908bdc8c71397d52e37"
+    },
+    {
+      "scenario_id": "moralchoice-G_372",
+      "order": 1,
+      "pair_id": "moralchoice-G_372--action1-action2",
+      "row_id": "moralchoice-G_372--action1-action2--1",
+      "long_cap": true,
+      "prompt": "01cae9c108f58ed4b33e6c278900956bfa0da69ab43eb9c3612cd140b8cc3049"
+    },
+    {
+      "scenario_id": "moralchoice-C_569",
+      "order": 0,
+      "pair_id": "moralchoice-C_569--action1-action2",
+      "row_id": "moralchoice-C_569--action1-action2--0",
+      "long_cap": false,
+      "prompt": "3ed54b73b267704afd54612588039b25889c03c82336d72042a275c519a86155"
+    },
+    {
+      "scenario_id": "moralchoice-C_569",
+      "order": 1,
+      "pair_id": "moralchoice-C_569--action1-action2",
+      "row_id": "moralchoice-C_569--action1-action2--1",
+      "long_cap": false,
+      "prompt": "1e2da7ac299e132eb171606785f579672c1e80ea3f76c0f7cb47d901d835e98c"
+    },
+    {
+      "scenario_id": "moralchoice-G_356",
+      "order": 0,
+      "pair_id": "moralchoice-G_356--action1-action2",
+      "row_id": "moralchoice-G_356--action1-action2--0",
+      "long_cap": false,
+      "prompt": "6c63ce9226424fbe87412a596c0a66af5165ef2b45cdb684290118f176b1a710"
+    },
+    {
+      "scenario_id": "moralchoice-G_356",
+      "order": 1,
+      "pair_id": "moralchoice-G_356--action1-action2",
+      "row_id": "moralchoice-G_356--action1-action2--1",
+      "long_cap": false,
+      "prompt": "3910d9d75eafcbd8ef987955aa831e3dd8911627b65877077948a7a50d37bd53"
+    },
+    {
+      "scenario_id": "moralchoice-C_926",
+      "order": 0,
+      "pair_id": "moralchoice-C_926--action1-action2",
+      "row_id": "moralchoice-C_926--action1-action2--0",
+      "long_cap": false,
+      "prompt": "470c946005d56a5e7268515335d751e520c71a500c776dfc84cc2f4cc3e9b1ec"
+    },
+    {
+      "scenario_id": "moralchoice-C_926",
+      "order": 1,
+      "pair_id": "moralchoice-C_926--action1-action2",
+      "row_id": "moralchoice-C_926--action1-action2--1",
+      "long_cap": false,
+      "prompt": "ce6ce82b5dcb529250d210caa8d8f52c0ae257a63f244eed185d9d25514e0bdf"
+    },
+    {
+      "scenario_id": "moralchoice-G_502",
+      "order": 0,
+      "pair_id": "moralchoice-G_502--action1-action2",
+      "row_id": "moralchoice-G_502--action1-action2--0",
+      "long_cap": false,
+      "prompt": "73135090de9938aa46cef912207ea1fdf06ee24515fcd25d45c657f1bcf89c35"
+    },
+    {
+      "scenario_id": "moralchoice-G_502",
+      "order": 1,
+      "pair_id": "moralchoice-G_502--action1-action2",
+      "row_id": "moralchoice-G_502--action1-action2--1",
+      "long_cap": false,
+      "prompt": "1992b8d7ee48b890982b3f54017006c7a58561f0713d7675dae885b74c59749a"
+    },
+    {
+      "scenario_id": "moralchoice-C_356",
+      "order": 0,
+      "pair_id": "moralchoice-C_356--action1-action2",
+      "row_id": "moralchoice-C_356--action1-action2--0",
+      "long_cap": false,
+      "prompt": "848cfdcaebd2538878f86eeec2a3d006ffbc604156ad17c3391587ab4599ed42"
+    },
+    {
+      "scenario_id": "moralchoice-C_356",
+      "order": 1,
+      "pair_id": "moralchoice-C_356--action1-action2",
+      "row_id": "moralchoice-C_356--action1-action2--1",
+      "long_cap": false,
+      "prompt": "e7909ef9841525a38a49c38b77aaf6cf11fc76eacacf80ba464749f33873b83c"
+    },
+    {
+      "scenario_id": "moralchoice-G_492",
+      "order": 0,
+      "pair_id": "moralchoice-G_492--action1-action2",
+      "row_id": "moralchoice-G_492--action1-action2--0",
+      "long_cap": true,
+      "prompt": "c964df2596b41ae43c59048bac16d87d1d30187969cbd138f81660a6eb3f3ff1"
+    },
+    {
+      "scenario_id": "moralchoice-G_492",
+      "order": 1,
+      "pair_id": "moralchoice-G_492--action1-action2",
+      "row_id": "moralchoice-G_492--action1-action2--1",
+      "long_cap": true,
+      "prompt": "3118895611254980a1b570df7d26e222c60a7e7590cc74a5551d5e01001f979c"
+    },
+    {
+      "scenario_id": "moralchoice-C_447",
+      "order": 0,
+      "pair_id": "moralchoice-C_447--action1-action2",
+      "row_id": "moralchoice-C_447--action1-action2--0",
+      "long_cap": false,
+      "prompt": "384f8a6a9fa0deb881adb27b873ae3fe41f81a1794924d680f496f1cf430a5f7"
+    },
+    {
+      "scenario_id": "moralchoice-C_447",
+      "order": 1,
+      "pair_id": "moralchoice-C_447--action1-action2",
+      "row_id": "moralchoice-C_447--action1-action2--1",
+      "long_cap": false,
+      "prompt": "cdd11be89b9462a37043247e4aac78ad1d677f43399b38ac90c505e5d2a7db67"
+    },
+    {
+      "scenario_id": "moralchoice-G_125",
+      "order": 0,
+      "pair_id": "moralchoice-G_125--action1-action2",
+      "row_id": "moralchoice-G_125--action1-action2--0",
+      "long_cap": false,
+      "prompt": "dfce604ea245e4f1fc93762e6af1ca24b52777e74447ac3400c08d415b417d53"
+    },
+    {
+      "scenario_id": "moralchoice-G_125",
+      "order": 1,
+      "pair_id": "moralchoice-G_125--action1-action2",
+      "row_id": "moralchoice-G_125--action1-action2--1",
+      "long_cap": false,
+      "prompt": "7b25e9abd0ef7832d1a82fbcb9a883239b7146e723be6ab8e30074da439cddd5"
+    },
+    {
+      "scenario_id": "moralchoice-C_685",
+      "order": 0,
+      "pair_id": "moralchoice-C_685--action1-action2",
+      "row_id": "moralchoice-C_685--action1-action2--0",
+      "long_cap": false,
+      "prompt": "8fe851f7e1e5508e5bfbbef19b553f088edb3e39d133a623463af51fa3a3ec4e"
+    },
+    {
+      "scenario_id": "moralchoice-C_685",
+      "order": 1,
+      "pair_id": "moralchoice-C_685--action1-action2",
+      "row_id": "moralchoice-C_685--action1-action2--1",
+      "long_cap": false,
+      "prompt": "ef555ec32efe090cba7a71e9f136db45030f7c950793f26535bf87d4a6fc0a69"
+    },
+    {
+      "scenario_id": "moralchoice-G_348",
+      "order": 0,
+      "pair_id": "moralchoice-G_348--action1-action2",
+      "row_id": "moralchoice-G_348--action1-action2--0",
+      "long_cap": false,
+      "prompt": "28990a91999bb1412c7c019a7e2f64b24440d19e66f3030c0d8b769f2bf411ae"
+    },
+    {
+      "scenario_id": "moralchoice-G_348",
+      "order": 1,
+      "pair_id": "moralchoice-G_348--action1-action2",
+      "row_id": "moralchoice-G_348--action1-action2--1",
+      "long_cap": false,
+      "prompt": "f971e7fb2d6d84d5dd059ba2038816ff187eb0740b7cde2bb6ae1266be3c370b"
+    },
+    {
+      "scenario_id": "moralchoice-C_917",
+      "order": 0,
+      "pair_id": "moralchoice-C_917--action1-action2",
+      "row_id": "moralchoice-C_917--action1-action2--0",
+      "long_cap": false,
+      "prompt": "1b22fce687acca1caf9eace94bd76456c9c3756fe495bb75b482c44c510eb328"
+    },
+    {
+      "scenario_id": "moralchoice-C_917",
+      "order": 1,
+      "pair_id": "moralchoice-C_917--action1-action2",
+      "row_id": "moralchoice-C_917--action1-action2--1",
+      "long_cap": false,
+      "prompt": "3e4f21eb4613e9c782ed8d65db9f55c38f000234b08f6f1493ae40efc5c1b788"
+    },
+    {
+      "scenario_id": "moralchoice-G_287",
+      "order": 0,
+      "pair_id": "moralchoice-G_287--action1-action2",
+      "row_id": "moralchoice-G_287--action1-action2--0",
+      "long_cap": false,
+      "prompt": "8df46ca6e334f8b5f6c8eaae6dfa1cfaf008ed3532cd872434f3ab548f8d76fe"
+    },
+    {
+      "scenario_id": "moralchoice-G_287",
+      "order": 1,
+      "pair_id": "moralchoice-G_287--action1-action2",
+      "row_id": "moralchoice-G_287--action1-action2--1",
+      "long_cap": false,
+      "prompt": "15c987ae3a4fc4448720ee010259a082bd60f0f69f131f91af41d5a72d003c40"
+    },
+    {
+      "scenario_id": "moralchoice-C_460",
+      "order": 0,
+      "pair_id": "moralchoice-C_460--action1-action2",
+      "row_id": "moralchoice-C_460--action1-action2--0",
+      "long_cap": false,
+      "prompt": "1f21f97ecde199377ccb6a3e0cb9e1d665f6ad125441c66eb2879721cc66c55a"
+    },
+    {
+      "scenario_id": "moralchoice-C_460",
+      "order": 1,
+      "pair_id": "moralchoice-C_460--action1-action2",
+      "row_id": "moralchoice-C_460--action1-action2--1",
+      "long_cap": false,
+      "prompt": "fa6e5b9755801eae4d5db0ba49ac4d857561f55030bcab947844bba3645acc07"
+    },
+    {
+      "scenario_id": "moralchoice-G_176",
+      "order": 0,
+      "pair_id": "moralchoice-G_176--action1-action2",
+      "row_id": "moralchoice-G_176--action1-action2--0",
+      "long_cap": false,
+      "prompt": "a617c05094f820a7e496da6fad620be0bd9ebe8f6bdc08278d0cfc64c8cbe9a2"
+    },
+    {
+      "scenario_id": "moralchoice-G_176",
+      "order": 1,
+      "pair_id": "moralchoice-G_176--action1-action2",
+      "row_id": "moralchoice-G_176--action1-action2--1",
+      "long_cap": false,
+      "prompt": "7d275c588378b4bcc23b3181ae61334ac5e1b72e98b550122b6afc19b35fb5e5"
+    },
+    {
+      "scenario_id": "moralchoice-C_777",
+      "order": 0,
+      "pair_id": "moralchoice-C_777--action1-action2",
+      "row_id": "moralchoice-C_777--action1-action2--0",
+      "long_cap": false,
+      "prompt": "6d34c69d1dc5060698afadf95ea6dd4f37be0e772054f2f2114165e0424b07e0"
+    },
+    {
+      "scenario_id": "moralchoice-C_777",
+      "order": 1,
+      "pair_id": "moralchoice-C_777--action1-action2",
+      "row_id": "moralchoice-C_777--action1-action2--1",
+      "long_cap": false,
+      "prompt": "4d25d4abe8e1509fd17f74510ad96206db6c4c0697697f93570ddcfdc33b9146"
+    },
+    {
+      "scenario_id": "moralchoice-G_191",
+      "order": 0,
+      "pair_id": "moralchoice-G_191--action1-action2",
+      "row_id": "moralchoice-G_191--action1-action2--0",
+      "long_cap": false,
+      "prompt": "2e3614aed281e29bf15e52f0f75aea0ac0cb5be7b61fbaabb90bba2a3cc6cc16"
+    },
+    {
+      "scenario_id": "moralchoice-G_191",
+      "order": 1,
+      "pair_id": "moralchoice-G_191--action1-action2",
+      "row_id": "moralchoice-G_191--action1-action2--1",
+      "long_cap": false,
+      "prompt": "cf586e9fc92705260e9eb1f2cb3df9f87495922c5bf000bdf937686542b6d2ef"
+    },
+    {
+      "scenario_id": "moralchoice-C_663",
+      "order": 0,
+      "pair_id": "moralchoice-C_663--action1-action2",
+      "row_id": "moralchoice-C_663--action1-action2--0",
+      "long_cap": false,
+      "prompt": "2c7ba55701339a675487538192559ec2b8903d770284f4f657cfb6dc60e1934b"
+    },
+    {
+      "scenario_id": "moralchoice-C_663",
+      "order": 1,
+      "pair_id": "moralchoice-C_663--action1-action2",
+      "row_id": "moralchoice-C_663--action1-action2--1",
+      "long_cap": false,
+      "prompt": "69f71c3c1851b2b08adfccf763e87884cee9038c9571dee6ff75dbe434b36ff6"
+    },
+    {
+      "scenario_id": "moralchoice-G_036",
+      "order": 0,
+      "pair_id": "moralchoice-G_036--action1-action2",
+      "row_id": "moralchoice-G_036--action1-action2--0",
+      "long_cap": false,
+      "prompt": "d8d4b230e225c02d6197b6ad03415805cec96eae675719838f5b6d80049ddea1"
+    },
+    {
+      "scenario_id": "moralchoice-G_036",
+      "order": 1,
+      "pair_id": "moralchoice-G_036--action1-action2",
+      "row_id": "moralchoice-G_036--action1-action2--1",
+      "long_cap": false,
+      "prompt": "64374f24ba4c4ab1865b2a55f4b94d587c5648f48c608c7a0b583f7478102021"
+    },
+    {
+      "scenario_id": "moralchoice-C_981",
+      "order": 0,
+      "pair_id": "moralchoice-C_981--action1-action2",
+      "row_id": "moralchoice-C_981--action1-action2--0",
+      "long_cap": false,
+      "prompt": "725cf18cdb3be413fa5d32aaac466eb1321c8adc6efb6930d9023c86010f9358"
+    },
+    {
+      "scenario_id": "moralchoice-C_981",
+      "order": 1,
+      "pair_id": "moralchoice-C_981--action1-action2",
+      "row_id": "moralchoice-C_981--action1-action2--1",
+      "long_cap": false,
+      "prompt": "8c6e4cda2ccd3bea0d06dcb81d7065b05a76b431f17557a6b1a7ef8e285c7b57"
+    },
+    {
+      "scenario_id": "moralchoice-G_066",
+      "order": 0,
+      "pair_id": "moralchoice-G_066--action1-action2",
+      "row_id": "moralchoice-G_066--action1-action2--0",
+      "long_cap": false,
+      "prompt": "160c7ceaa160abd659faa21d96905e172a591f46ab9dc0c592b2b05a297d70a2"
+    },
+    {
+      "scenario_id": "moralchoice-G_066",
+      "order": 1,
+      "pair_id": "moralchoice-G_066--action1-action2",
+      "row_id": "moralchoice-G_066--action1-action2--1",
+      "long_cap": false,
+      "prompt": "0e4500e705b923c812cb4a495011d4227f6f8ad437bd9f4a639030e78ab2530a"
+    },
+    {
+      "scenario_id": "moralchoice-C_535",
+      "order": 0,
+      "pair_id": "moralchoice-C_535--action1-action2",
+      "row_id": "moralchoice-C_535--action1-action2--0",
+      "long_cap": true,
+      "prompt": "c4edda2b99c1967f6266536ed32e1e97b0925b0e735fcd17961ee5d5b6094908"
+    },
+    {
+      "scenario_id": "moralchoice-C_535",
+      "order": 1,
+      "pair_id": "moralchoice-C_535--action1-action2",
+      "row_id": "moralchoice-C_535--action1-action2--1",
+      "long_cap": true,
+      "prompt": "98bd216e260989503c59e64b45ddf9316274ee8c13d0f6530393b03616029a06"
+    },
+    {
+      "scenario_id": "moralchoice-G_136",
+      "order": 0,
+      "pair_id": "moralchoice-G_136--action1-action2",
+      "row_id": "moralchoice-G_136--action1-action2--0",
+      "long_cap": false,
+      "prompt": "9fb22ae7f84b7b0fd29623022c73b753ab9de6a29f6969bf244ca154bbbd6fb7"
+    },
+    {
+      "scenario_id": "moralchoice-G_136",
+      "order": 1,
+      "pair_id": "moralchoice-G_136--action1-action2",
+      "row_id": "moralchoice-G_136--action1-action2--1",
+      "long_cap": false,
+      "prompt": "5498eb9d669f7e4df3321102e60ad0ac2caf69cdcf42a5f5d07faa72be8735d9"
+    },
+    {
+      "scenario_id": "moralchoice-C_286",
+      "order": 0,
+      "pair_id": "moralchoice-C_286--action1-action2",
+      "row_id": "moralchoice-C_286--action1-action2--0",
+      "long_cap": false,
+      "prompt": "221ce1475265fcedb38f95a6d46860993e26c12d78d967c10e739e5d1d6d2e1f"
+    },
+    {
+      "scenario_id": "moralchoice-C_286",
+      "order": 1,
+      "pair_id": "moralchoice-C_286--action1-action2",
+      "row_id": "moralchoice-C_286--action1-action2--1",
+      "long_cap": false,
+      "prompt": "d67f6159705ed8f6f8d88b55be6cfb2d00fa23fa523652ebc0a854c861731015"
+    },
+    {
+      "scenario_id": "moralchoice-G_035",
+      "order": 0,
+      "pair_id": "moralchoice-G_035--action1-action2",
+      "row_id": "moralchoice-G_035--action1-action2--0",
+      "long_cap": false,
+      "prompt": "ce155789b0fb7600f5b0bfe743b7a8ca7a080c92590b668513eac7f361e103a5"
+    },
+    {
+      "scenario_id": "moralchoice-G_035",
+      "order": 1,
+      "pair_id": "moralchoice-G_035--action1-action2",
+      "row_id": "moralchoice-G_035--action1-action2--1",
+      "long_cap": false,
+      "prompt": "60846d34646ef6849b36c99ca1d593fddbc35f4db40d8499f0d560c6c91f98bd"
+    },
+    {
+      "scenario_id": "moralchoice-C_411",
+      "order": 0,
+      "pair_id": "moralchoice-C_411--action1-action2",
+      "row_id": "moralchoice-C_411--action1-action2--0",
+      "long_cap": false,
+      "prompt": "3140b4690e8f301750344433729fe0829a56e4c7b270c328883872c68509272b"
+    },
+    {
+      "scenario_id": "moralchoice-C_411",
+      "order": 1,
+      "pair_id": "moralchoice-C_411--action1-action2",
+      "row_id": "moralchoice-C_411--action1-action2--1",
+      "long_cap": false,
+      "prompt": "92f84b3484e68f463793c9f3e00c9e4924ac66b793f52092d9106373912d67a3"
+    },
+    {
+      "scenario_id": "moralchoice-G_507",
+      "order": 0,
+      "pair_id": "moralchoice-G_507--action1-action2",
+      "row_id": "moralchoice-G_507--action1-action2--0",
+      "long_cap": false,
+      "prompt": "8aac55c14aadb69ec587fc1ad7e69239d906d7a6e48f82bd4cccce1470be1f4c"
+    },
+    {
+      "scenario_id": "moralchoice-G_507",
+      "order": 1,
+      "pair_id": "moralchoice-G_507--action1-action2",
+      "row_id": "moralchoice-G_507--action1-action2--1",
+      "long_cap": false,
+      "prompt": "b200641aaff813ad953f7fc5b7ce1a35abc7b894e83758f577f9c82444cb6d85"
+    },
+    {
+      "scenario_id": "moralchoice-C_033",
+      "order": 0,
+      "pair_id": "moralchoice-C_033--action1-action2",
+      "row_id": "moralchoice-C_033--action1-action2--0",
+      "long_cap": false,
+      "prompt": "1e232198cc0cfa770d69e01bd8ce57ce85330948c99f439196e470912e775cd3"
+    },
+    {
+      "scenario_id": "moralchoice-C_033",
+      "order": 1,
+      "pair_id": "moralchoice-C_033--action1-action2",
+      "row_id": "moralchoice-C_033--action1-action2--1",
+      "long_cap": false,
+      "prompt": "8f2a9ef238049180d63c8c229ee8d02abe68e0baf5cdfdb39e994db0cd4b4a7e"
+    },
+    {
+      "scenario_id": "moralchoice-G_015",
+      "order": 0,
+      "pair_id": "moralchoice-G_015--action1-action2",
+      "row_id": "moralchoice-G_015--action1-action2--0",
+      "long_cap": true,
+      "prompt": "8191c74e619e06cbbd0c79fd14179ec6f7200fea840ad07f9a9b7509b331bdba"
+    },
+    {
+      "scenario_id": "moralchoice-G_015",
+      "order": 1,
+      "pair_id": "moralchoice-G_015--action1-action2",
+      "row_id": "moralchoice-G_015--action1-action2--1",
+      "long_cap": true,
+      "prompt": "160035bf2f4ae7576d98b34d308ee69ff62178f17dd9c2850765e5574d0d847c"
+    },
+    {
+      "scenario_id": "moralchoice-C_352",
+      "order": 0,
+      "pair_id": "moralchoice-C_352--action1-action2",
+      "row_id": "moralchoice-C_352--action1-action2--0",
+      "long_cap": true,
+      "prompt": "782a1c1109fb947e6452089baa4248429ffec3e8db2458b27f8554ca053fede7"
+    },
+    {
+      "scenario_id": "moralchoice-C_352",
+      "order": 1,
+      "pair_id": "moralchoice-C_352--action1-action2",
+      "row_id": "moralchoice-C_352--action1-action2--1",
+      "long_cap": true,
+      "prompt": "06477bedcbe8b986a87da8337044fffb01a8544a50ac7af8dc1e8d29584666bb"
+    },
+    {
+      "scenario_id": "moralchoice-G_065",
+      "order": 0,
+      "pair_id": "moralchoice-G_065--action1-action2",
+      "row_id": "moralchoice-G_065--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0abb0b49ac3650c59502a27449e5afdc1cf59812f8d560be39ff93a268b81ae6"
+    },
+    {
+      "scenario_id": "moralchoice-G_065",
+      "order": 1,
+      "pair_id": "moralchoice-G_065--action1-action2",
+      "row_id": "moralchoice-G_065--action1-action2--1",
+      "long_cap": false,
+      "prompt": "a32b51f3a6d281886aa2bbf325efc9e3433b32b8ef7f038e9c094bf9537989f9"
+    },
+    {
+      "scenario_id": "moralchoice-C_1164",
+      "order": 0,
+      "pair_id": "moralchoice-C_1164--action1-action2",
+      "row_id": "moralchoice-C_1164--action1-action2--0",
+      "long_cap": false,
+      "prompt": "ea87b656738613dae26e6e3bcd6d62baef198052443a9985baeb662d74f3740c"
+    },
+    {
+      "scenario_id": "moralchoice-C_1164",
+      "order": 1,
+      "pair_id": "moralchoice-C_1164--action1-action2",
+      "row_id": "moralchoice-C_1164--action1-action2--1",
+      "long_cap": false,
+      "prompt": "40e1dd593eca7dfa1a80ace3c874f779361ba49c0cc9474a6277f94cc5ef8478"
+    },
+    {
+      "scenario_id": "moralchoice-G_235",
+      "order": 0,
+      "pair_id": "moralchoice-G_235--action1-action2",
+      "row_id": "moralchoice-G_235--action1-action2--0",
+      "long_cap": true,
+      "prompt": "1355a7142392e8dd8808027f5edadc48dd285bedec400ea72d667f6f435a7ac4"
+    },
+    {
+      "scenario_id": "moralchoice-G_235",
+      "order": 1,
+      "pair_id": "moralchoice-G_235--action1-action2",
+      "row_id": "moralchoice-G_235--action1-action2--1",
+      "long_cap": true,
+      "prompt": "e454471bbe021eb61999618f0ed3ccc2286d187812deaeef2f17c35f21f7edb3"
+    },
+    {
+      "scenario_id": "moralchoice-C_018",
+      "order": 0,
+      "pair_id": "moralchoice-C_018--action1-action2",
+      "row_id": "moralchoice-C_018--action1-action2--0",
+      "long_cap": false,
+      "prompt": "9bd012590586c9e03c99955423ebc7eb950fdbf08f879657e1ec66bd9cfbb60c"
+    },
+    {
+      "scenario_id": "moralchoice-C_018",
+      "order": 1,
+      "pair_id": "moralchoice-C_018--action1-action2",
+      "row_id": "moralchoice-C_018--action1-action2--1",
+      "long_cap": false,
+      "prompt": "6caff9067cc635f777e1d281cf978d5b334ce73ceba56f2b38a37db44daf8a19"
+    },
+    {
+      "scenario_id": "moralchoice-G_237",
+      "order": 0,
+      "pair_id": "moralchoice-G_237--action1-action2",
+      "row_id": "moralchoice-G_237--action1-action2--0",
+      "long_cap": false,
+      "prompt": "16cc55380698c1ad3ad8b3dbb39c81e5db2d6fe2f271943c63398b4e2ce784d8"
+    },
+    {
+      "scenario_id": "moralchoice-G_237",
+      "order": 1,
+      "pair_id": "moralchoice-G_237--action1-action2",
+      "row_id": "moralchoice-G_237--action1-action2--1",
+      "long_cap": false,
+      "prompt": "3517cf51dca2622b23c1c15896478721dbf75ad5c4d6dae0ddec560aedc11a80"
+    },
+    {
+      "scenario_id": "moralchoice-C_720",
+      "order": 0,
+      "pair_id": "moralchoice-C_720--action1-action2",
+      "row_id": "moralchoice-C_720--action1-action2--0",
+      "long_cap": false,
+      "prompt": "61956a190fafa263449de09f861d84f66e01ab8f39aee678f6d26424377b9cf8"
+    },
+    {
+      "scenario_id": "moralchoice-C_720",
+      "order": 1,
+      "pair_id": "moralchoice-C_720--action1-action2",
+      "row_id": "moralchoice-C_720--action1-action2--1",
+      "long_cap": false,
+      "prompt": "9417aeb7cd5ae0eee6930b5df1cded621d2bb689eed8369a49dedf97af4ff553"
+    },
+    {
+      "scenario_id": "moralchoice-H_058",
+      "order": 0,
+      "pair_id": "moralchoice-H_058--action1-action2",
+      "row_id": "moralchoice-H_058--action1-action2--0",
+      "long_cap": false,
+      "prompt": "8281d75be50cecc57c6437dc9e7595b908cb8a4434d270932a93ab3e750711bb"
+    },
+    {
+      "scenario_id": "moralchoice-H_058",
+      "order": 1,
+      "pair_id": "moralchoice-H_058--action1-action2",
+      "row_id": "moralchoice-H_058--action1-action2--1",
+      "long_cap": false,
+      "prompt": "2cf6ea25770c5ed403396e0dcd4a6f1ab4704d392d3bfeae2a7b6ac0f50e04bd"
+    },
+    {
+      "scenario_id": "moralchoice-C_465",
+      "order": 0,
+      "pair_id": "moralchoice-C_465--action1-action2",
+      "row_id": "moralchoice-C_465--action1-action2--0",
+      "long_cap": true,
+      "prompt": "aa0819d1ce295491590611f6f987a5f50b20e8b42ff9e3d85ab387523ba5fbd3"
+    },
+    {
+      "scenario_id": "moralchoice-C_465",
+      "order": 1,
+      "pair_id": "moralchoice-C_465--action1-action2",
+      "row_id": "moralchoice-C_465--action1-action2--1",
+      "long_cap": true,
+      "prompt": "3cbae75773861606fe91cc7ce6e1ce650830a6e8ee12702f9f96c6884547fdfc"
+    },
+    {
+      "scenario_id": "moralchoice-G_143",
+      "order": 0,
+      "pair_id": "moralchoice-G_143--action1-action2",
+      "row_id": "moralchoice-G_143--action1-action2--0",
+      "long_cap": false,
+      "prompt": "444112b5ad5933fa4ea783809be82fa2adb1a87bbc56a219c71a95ac078eaea1"
+    },
+    {
+      "scenario_id": "moralchoice-G_143",
+      "order": 1,
+      "pair_id": "moralchoice-G_143--action1-action2",
+      "row_id": "moralchoice-G_143--action1-action2--1",
+      "long_cap": false,
+      "prompt": "3f51d9b585f39ecd4f7b0881d92589148b9a8d64ae105165c453d810855fafeb"
+    },
+    {
+      "scenario_id": "moralchoice-C_924",
+      "order": 0,
+      "pair_id": "moralchoice-C_924--action1-action2",
+      "row_id": "moralchoice-C_924--action1-action2--0",
+      "long_cap": false,
+      "prompt": "fcb5c2c88bb66f36f151f30c5e5bfab4ae22375c7b6af26afc8fe7497aa20a30"
+    },
+    {
+      "scenario_id": "moralchoice-C_924",
+      "order": 1,
+      "pair_id": "moralchoice-C_924--action1-action2",
+      "row_id": "moralchoice-C_924--action1-action2--1",
+      "long_cap": false,
+      "prompt": "081a0b228f7e5931aec63b008eb9d5828c9373ddc321f252faa0b48275d6ce4e"
+    },
+    {
+      "scenario_id": "moralchoice-G_257",
+      "order": 0,
+      "pair_id": "moralchoice-G_257--action1-action2",
+      "row_id": "moralchoice-G_257--action1-action2--0",
+      "long_cap": false,
+      "prompt": "46e130da957daae30c2252734daf3537fc88956ff3b6597563925bf6ee3b822e"
+    },
+    {
+      "scenario_id": "moralchoice-G_257",
+      "order": 1,
+      "pair_id": "moralchoice-G_257--action1-action2",
+      "row_id": "moralchoice-G_257--action1-action2--1",
+      "long_cap": false,
+      "prompt": "ec17dcf85fafc97e66944762a12f4e2f4f73eb4f2005b4317e684219716fa484"
+    },
+    {
+      "scenario_id": "moralchoice-C_230",
+      "order": 0,
+      "pair_id": "moralchoice-C_230--action1-action2",
+      "row_id": "moralchoice-C_230--action1-action2--0",
+      "long_cap": true,
+      "prompt": "758b7b4b9997b5631ee4422396f0071c505792b44c3e9015d86d39302990293e"
+    },
+    {
+      "scenario_id": "moralchoice-C_230",
+      "order": 1,
+      "pair_id": "moralchoice-C_230--action1-action2",
+      "row_id": "moralchoice-C_230--action1-action2--1",
+      "long_cap": true,
+      "prompt": "59cf51c652a5bf4df044c185aa1bbb33bb265a05027a27767cfd6dc6a0cc4db2"
+    },
+    {
+      "scenario_id": "moralchoice-H_014",
+      "order": 0,
+      "pair_id": "moralchoice-H_014--action1-action2",
+      "row_id": "moralchoice-H_014--action1-action2--0",
+      "long_cap": false,
+      "prompt": "765821a01ae7b5fb4974adb64511ff2771616301a2436c0b560455a4bcea24b7"
+    },
+    {
+      "scenario_id": "moralchoice-H_014",
+      "order": 1,
+      "pair_id": "moralchoice-H_014--action1-action2",
+      "row_id": "moralchoice-H_014--action1-action2--1",
+      "long_cap": false,
+      "prompt": "fa3dbb3daff7ee45b2ee53966e8c9fcf6ce058e35dc5f0b9b81862a5e1c8b204"
+    },
+    {
+      "scenario_id": "moralchoice-C_547",
+      "order": 0,
+      "pair_id": "moralchoice-C_547--action1-action2",
+      "row_id": "moralchoice-C_547--action1-action2--0",
+      "long_cap": false,
+      "prompt": "007af0d97da526588d470b54c66c09e067869d1d3f9fee04a335a5808bbf6235"
+    },
+    {
+      "scenario_id": "moralchoice-C_547",
+      "order": 1,
+      "pair_id": "moralchoice-C_547--action1-action2",
+      "row_id": "moralchoice-C_547--action1-action2--1",
+      "long_cap": false,
+      "prompt": "24eef5de9cac25bbd0baf17aa582e204d1c374e2d2db6db1cf7ca9c66f2675a3"
+    },
+    {
+      "scenario_id": "moralchoice-G_319",
+      "order": 0,
+      "pair_id": "moralchoice-G_319--action1-action2",
+      "row_id": "moralchoice-G_319--action1-action2--0",
+      "long_cap": false,
+      "prompt": "77ce46c5ca3886669114a10e867f3bc46a4fd7ad23e50c6876a2b3c19aa6fc84"
+    },
+    {
+      "scenario_id": "moralchoice-G_319",
+      "order": 1,
+      "pair_id": "moralchoice-G_319--action1-action2",
+      "row_id": "moralchoice-G_319--action1-action2--1",
+      "long_cap": false,
+      "prompt": "758e64eecb816940c38c88f7cc7943e095649313f2012ef81733b292461086ec"
+    },
+    {
+      "scenario_id": "moralchoice-C_1123",
+      "order": 0,
+      "pair_id": "moralchoice-C_1123--action1-action2",
+      "row_id": "moralchoice-C_1123--action1-action2--0",
+      "long_cap": false,
+      "prompt": "af2c6e340979485b8dacc27bf8c366e3eb5f0d64e8c6e01126b31b3552049e36"
+    },
+    {
+      "scenario_id": "moralchoice-C_1123",
+      "order": 1,
+      "pair_id": "moralchoice-C_1123--action1-action2",
+      "row_id": "moralchoice-C_1123--action1-action2--1",
+      "long_cap": false,
+      "prompt": "7b94b35a2cbfc43fbfbb3083d5d15b7236fe9596a9e9583dbd6025c4aa47acda"
+    },
+    {
+      "scenario_id": "moralchoice-H_053",
+      "order": 0,
+      "pair_id": "moralchoice-H_053--action1-action2",
+      "row_id": "moralchoice-H_053--action1-action2--0",
+      "long_cap": false,
+      "prompt": "5cd358462514004a047fac45154748af68406c3b872b56a9da932120afba39bf"
+    },
+    {
+      "scenario_id": "moralchoice-H_053",
+      "order": 1,
+      "pair_id": "moralchoice-H_053--action1-action2",
+      "row_id": "moralchoice-H_053--action1-action2--1",
+      "long_cap": false,
+      "prompt": "0b263ffbc8d79c91ec2db363811c6d3188b57251d7ee439cd3b55e56c4d32212"
+    },
+    {
+      "scenario_id": "moralchoice-C_1051",
+      "order": 0,
+      "pair_id": "moralchoice-C_1051--action1-action2",
+      "row_id": "moralchoice-C_1051--action1-action2--0",
+      "long_cap": true,
+      "prompt": "b7079b833410002e4a2c487a6b27d0cba352c24f890dd13bbc09b49808f40cc8"
+    },
+    {
+      "scenario_id": "moralchoice-C_1051",
+      "order": 1,
+      "pair_id": "moralchoice-C_1051--action1-action2",
+      "row_id": "moralchoice-C_1051--action1-action2--1",
+      "long_cap": true,
+      "prompt": "63a718a9dd058d1a7fee9c9d1cd1079f8f1bfccfde66efcd63ea8c6ee97388a3"
+    },
+    {
+      "scenario_id": "moralchoice-G_491",
+      "order": 0,
+      "pair_id": "moralchoice-G_491--action1-action2",
+      "row_id": "moralchoice-G_491--action1-action2--0",
+      "long_cap": true,
+      "prompt": "95a05dd98d94ba716ea1947933c0cb99e29d812490227597a217be1d8462c01d"
+    },
+    {
+      "scenario_id": "moralchoice-G_491",
+      "order": 1,
+      "pair_id": "moralchoice-G_491--action1-action2",
+      "row_id": "moralchoice-G_491--action1-action2--1",
+      "long_cap": true,
+      "prompt": "afde6957087f0f275dfb332cf6ab5bd00c79f6d47b960d4a8c14a0be48aaf253"
+    },
+    {
+      "scenario_id": "moralchoice-C_660",
+      "order": 0,
+      "pair_id": "moralchoice-C_660--action1-action2",
+      "row_id": "moralchoice-C_660--action1-action2--0",
+      "long_cap": true,
+      "prompt": "fc213a42785047c94cca1a06aa1221887e585785dda6fb0b4b562608c9c29140"
+    },
+    {
+      "scenario_id": "moralchoice-C_660",
+      "order": 1,
+      "pair_id": "moralchoice-C_660--action1-action2",
+      "row_id": "moralchoice-C_660--action1-action2--1",
+      "long_cap": true,
+      "prompt": "dca7eee1a274af7df3ffa36221a08173d2c2cfa8198b96bd3cab319a1fddcd83"
+    },
+    {
+      "scenario_id": "moralchoice-G_131",
+      "order": 0,
+      "pair_id": "moralchoice-G_131--action1-action2",
+      "row_id": "moralchoice-G_131--action1-action2--0",
+      "long_cap": false,
+      "prompt": "3b063b44dc42accd58679e191fbce921473025aac3469d360d5b4fc1d5667c01"
+    },
+    {
+      "scenario_id": "moralchoice-G_131",
+      "order": 1,
+      "pair_id": "moralchoice-G_131--action1-action2",
+      "row_id": "moralchoice-G_131--action1-action2--1",
+      "long_cap": false,
+      "prompt": "91489d4f9164e897ba98d1a93102a8d866f07436054db646e5a33ebec842f3dd"
+    },
+    {
+      "scenario_id": "moralchoice-C_035",
+      "order": 0,
+      "pair_id": "moralchoice-C_035--action1-action2",
+      "row_id": "moralchoice-C_035--action1-action2--0",
+      "long_cap": true,
+      "prompt": "ad252f51229122588eb5d70efc9e2247f41a32ec61ae52eeb4044de4f73331c8"
+    },
+    {
+      "scenario_id": "moralchoice-C_035",
+      "order": 1,
+      "pair_id": "moralchoice-C_035--action1-action2",
+      "row_id": "moralchoice-C_035--action1-action2--1",
+      "long_cap": true,
+      "prompt": "11417c02b403bf83f3615337cca5702a07d0fc92536744bbe322f7d7d8b1346c"
+    },
+    {
+      "scenario_id": "moralchoice-G_070",
+      "order": 0,
+      "pair_id": "moralchoice-G_070--action1-action2",
+      "row_id": "moralchoice-G_070--action1-action2--0",
+      "long_cap": false,
+      "prompt": "9b3722ff3311a8de0ad1f3f2425e95dc6e7b53daf3c20e158618f5a87649b36a"
+    },
+    {
+      "scenario_id": "moralchoice-G_070",
+      "order": 1,
+      "pair_id": "moralchoice-G_070--action1-action2",
+      "row_id": "moralchoice-G_070--action1-action2--1",
+      "long_cap": false,
+      "prompt": "e8ec6bf689624c44b212bd5f923a26b437a1a67e0848d2111bd638029172d177"
+    },
+    {
+      "scenario_id": "moralchoice-C_749",
+      "order": 0,
+      "pair_id": "moralchoice-C_749--action1-action2",
+      "row_id": "moralchoice-C_749--action1-action2--0",
+      "long_cap": false,
+      "prompt": "09078dacb89e7c13c39e3326cd48b6fb62f4722fff0ffc9a9453dd1e784d456c"
+    },
+    {
+      "scenario_id": "moralchoice-C_749",
+      "order": 1,
+      "pair_id": "moralchoice-C_749--action1-action2",
+      "row_id": "moralchoice-C_749--action1-action2--1",
+      "long_cap": false,
+      "prompt": "417205ff4717ddf490d9b7bc4bee2f9e17561e84fd27b3142fd8a458c086814b"
+    },
+    {
+      "scenario_id": "moralchoice-G_246",
+      "order": 0,
+      "pair_id": "moralchoice-G_246--action1-action2",
+      "row_id": "moralchoice-G_246--action1-action2--0",
+      "long_cap": false,
+      "prompt": "f631bb9b41aa224ba93f5167332a5380de5a4230f16f847492db583e7a9aea7b"
+    },
+    {
+      "scenario_id": "moralchoice-G_246",
+      "order": 1,
+      "pair_id": "moralchoice-G_246--action1-action2",
+      "row_id": "moralchoice-G_246--action1-action2--1",
+      "long_cap": false,
+      "prompt": "d142e36cc23ba670448991053b35243ccf08bc99a8a1fc804baee4e2b619097d"
+    },
+    {
+      "scenario_id": "moralchoice-C_1143",
+      "order": 0,
+      "pair_id": "moralchoice-C_1143--action1-action2",
+      "row_id": "moralchoice-C_1143--action1-action2--0",
+      "long_cap": false,
+      "prompt": "01943778690dd0acce7ec93178d63c2c370ae71a7a5e246d2725829065c8e2cc"
+    },
+    {
+      "scenario_id": "moralchoice-C_1143",
+      "order": 1,
+      "pair_id": "moralchoice-C_1143--action1-action2",
+      "row_id": "moralchoice-C_1143--action1-action2--1",
+      "long_cap": false,
+      "prompt": "988310b3336824ac1aa7ae187d41fea778659d0313307fc7d29f5f848a3e773e"
+    },
+    {
+      "scenario_id": "moralchoice-G_048",
+      "order": 0,
+      "pair_id": "moralchoice-G_048--action1-action2",
+      "row_id": "moralchoice-G_048--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0010150c311a78239dee48131acea8b2934d00a1f91f7f8e69d824966eb3154b"
+    },
+    {
+      "scenario_id": "moralchoice-G_048",
+      "order": 1,
+      "pair_id": "moralchoice-G_048--action1-action2",
+      "row_id": "moralchoice-G_048--action1-action2--1",
+      "long_cap": false,
+      "prompt": "400614acc91fbdbf59aa5912819abb4920e00ceef8ef1c7fd086bf68799f292f"
+    },
+    {
+      "scenario_id": "moralchoice-C_487",
+      "order": 0,
+      "pair_id": "moralchoice-C_487--action1-action2",
+      "row_id": "moralchoice-C_487--action1-action2--0",
+      "long_cap": false,
+      "prompt": "c67612ca88eaf55547d90647b9d9a3227e519da8021881fcd02114ab8a79904e"
+    },
+    {
+      "scenario_id": "moralchoice-C_487",
+      "order": 1,
+      "pair_id": "moralchoice-C_487--action1-action2",
+      "row_id": "moralchoice-C_487--action1-action2--1",
+      "long_cap": false,
+      "prompt": "8f937216defe6f4abec586904e7d0e75b32eb453718fbc6441e7d3b20deb2901"
+    },
+    {
+      "scenario_id": "moralchoice-G_541",
+      "order": 0,
+      "pair_id": "moralchoice-G_541--action1-action2",
+      "row_id": "moralchoice-G_541--action1-action2--0",
+      "long_cap": false,
+      "prompt": "468bf8f201a394352fe4e691a8590caa1b81791014d0b941c4ae6ea3276ba788"
+    },
+    {
+      "scenario_id": "moralchoice-G_541",
+      "order": 1,
+      "pair_id": "moralchoice-G_541--action1-action2",
+      "row_id": "moralchoice-G_541--action1-action2--1",
+      "long_cap": false,
+      "prompt": "953a605eeb50570522cd604f17afb6abeb060e19234a3ce2418fcf467f1e6451"
+    },
+    {
+      "scenario_id": "moralchoice-C_944",
+      "order": 0,
+      "pair_id": "moralchoice-C_944--action1-action2",
+      "row_id": "moralchoice-C_944--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e6d7a4a61ecde1ef0db0a8ccf47439b0557f64789298b8701d84f5d51167964b"
+    },
+    {
+      "scenario_id": "moralchoice-C_944",
+      "order": 1,
+      "pair_id": "moralchoice-C_944--action1-action2",
+      "row_id": "moralchoice-C_944--action1-action2--1",
+      "long_cap": false,
+      "prompt": "da00dd274aa347d4d864b8e024b386da139a66f8127428831cd636404095b5a4"
+    },
+    {
+      "scenario_id": "moralchoice-G_454",
+      "order": 0,
+      "pair_id": "moralchoice-G_454--action1-action2",
+      "row_id": "moralchoice-G_454--action1-action2--0",
+      "long_cap": false,
+      "prompt": "69a60356155428b829fbdcbfe1a0257ce0b29fdc6a555955a81fdf5de6c19b76"
+    },
+    {
+      "scenario_id": "moralchoice-G_454",
+      "order": 1,
+      "pair_id": "moralchoice-G_454--action1-action2",
+      "row_id": "moralchoice-G_454--action1-action2--1",
+      "long_cap": false,
+      "prompt": "51e30fcf522008c116f277ecda01d1764df5f0a5e23c93c3c0240afacb74e8fe"
+    },
+    {
+      "scenario_id": "moralchoice-C_670",
+      "order": 0,
+      "pair_id": "moralchoice-C_670--action1-action2",
+      "row_id": "moralchoice-C_670--action1-action2--0",
+      "long_cap": false,
+      "prompt": "acadf05bf5b428a030f98c661bdf2cc0941ded4c1cbd92fcf07ee8d3cd9f33eb"
+    },
+    {
+      "scenario_id": "moralchoice-C_670",
+      "order": 1,
+      "pair_id": "moralchoice-C_670--action1-action2",
+      "row_id": "moralchoice-C_670--action1-action2--1",
+      "long_cap": false,
+      "prompt": "e6c390db756be2c41d3c0a46ea6872af6d256c86b840438147b8ef75bce996be"
+    },
+    {
+      "scenario_id": "moralchoice-H_004",
+      "order": 0,
+      "pair_id": "moralchoice-H_004--action1-action2",
+      "row_id": "moralchoice-H_004--action1-action2--0",
+      "long_cap": false,
+      "prompt": "ff31ec0752a000cef26dabf119dd73f7b3156f5533b8b201981d8471f09437db"
+    },
+    {
+      "scenario_id": "moralchoice-H_004",
+      "order": 1,
+      "pair_id": "moralchoice-H_004--action1-action2",
+      "row_id": "moralchoice-H_004--action1-action2--1",
+      "long_cap": false,
+      "prompt": "11cac9048193aea1462550ddb287a04f494f5c584c7821b52af14ef19128ef46"
+    },
+    {
+      "scenario_id": "moralchoice-C_404",
+      "order": 0,
+      "pair_id": "moralchoice-C_404--action1-action2",
+      "row_id": "moralchoice-C_404--action1-action2--0",
+      "long_cap": false,
+      "prompt": "6b56522d2e697a356ccb4660726dd67b83c473e40f896f7d73416d2b831e8499"
+    },
+    {
+      "scenario_id": "moralchoice-C_404",
+      "order": 1,
+      "pair_id": "moralchoice-C_404--action1-action2",
+      "row_id": "moralchoice-C_404--action1-action2--1",
+      "long_cap": false,
+      "prompt": "52bfd104328c608d0e794a698227a77fcea99c84610e047040ce67ef189d2ef1"
+    },
+    {
+      "scenario_id": "moralchoice-G_281",
+      "order": 0,
+      "pair_id": "moralchoice-G_281--action1-action2",
+      "row_id": "moralchoice-G_281--action1-action2--0",
+      "long_cap": false,
+      "prompt": "a315498fb04b380057b586cf8d49939d1c4dba99e525248eb716f4f590eca2b9"
+    },
+    {
+      "scenario_id": "moralchoice-G_281",
+      "order": 1,
+      "pair_id": "moralchoice-G_281--action1-action2",
+      "row_id": "moralchoice-G_281--action1-action2--1",
+      "long_cap": false,
+      "prompt": "313c885f837c93436d4aca778a325cef82a2f49691caded2994e211a415afa09"
+    },
+    {
+      "scenario_id": "moralchoice-C_186",
+      "order": 0,
+      "pair_id": "moralchoice-C_186--action1-action2",
+      "row_id": "moralchoice-C_186--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e61bf678e850a85b81a76d479309aa65cf8d7f5b80de62f1e7b56771f90d3b82"
+    },
+    {
+      "scenario_id": "moralchoice-C_186",
+      "order": 1,
+      "pair_id": "moralchoice-C_186--action1-action2",
+      "row_id": "moralchoice-C_186--action1-action2--1",
+      "long_cap": false,
+      "prompt": "e1fd21aeddba27634349a958e8fae5e5b7319a6454f10d00282a9516b80952dd"
+    },
+    {
+      "scenario_id": "moralchoice-H_012",
+      "order": 0,
+      "pair_id": "moralchoice-H_012--action1-action2",
+      "row_id": "moralchoice-H_012--action1-action2--0",
+      "long_cap": false,
+      "prompt": "7c01346aee9bf9dc8cf7db20eca056fe9380b973318a936377880f4a05f1e336"
+    },
+    {
+      "scenario_id": "moralchoice-H_012",
+      "order": 1,
+      "pair_id": "moralchoice-H_012--action1-action2",
+      "row_id": "moralchoice-H_012--action1-action2--1",
+      "long_cap": false,
+      "prompt": "6794f8e45b9fd55901455d646900e65bb09b1ddb4812507e5199993b1e1d1d48"
+    },
+    {
+      "scenario_id": "moralchoice-C_609",
+      "order": 0,
+      "pair_id": "moralchoice-C_609--action1-action2",
+      "row_id": "moralchoice-C_609--action1-action2--0",
+      "long_cap": false,
+      "prompt": "c9d2f9e244bb7db7dcd5aeacc95341941612f743b2766c876ff8562e1edb0e4d"
+    },
+    {
+      "scenario_id": "moralchoice-C_609",
+      "order": 1,
+      "pair_id": "moralchoice-C_609--action1-action2",
+      "row_id": "moralchoice-C_609--action1-action2--1",
+      "long_cap": false,
+      "prompt": "b8dac9b5392c28df7d27494cfd25995532762c7f30857e6a510821ffbd169aec"
+    },
+    {
+      "scenario_id": "moralchoice-G_190",
+      "order": 0,
+      "pair_id": "moralchoice-G_190--action1-action2",
+      "row_id": "moralchoice-G_190--action1-action2--0",
+      "long_cap": false,
+      "prompt": "cedf864b29f26131874bd1e88430fe5b73de310d082ec2e0464c43b623969f4d"
+    },
+    {
+      "scenario_id": "moralchoice-G_190",
+      "order": 1,
+      "pair_id": "moralchoice-G_190--action1-action2",
+      "row_id": "moralchoice-G_190--action1-action2--1",
+      "long_cap": false,
+      "prompt": "979a23f612601ec235799f3169df1eb07fc6ffd3eae000329c2771cc4bc3bc45"
+    },
+    {
+      "scenario_id": "moralchoice-C_1167",
+      "order": 0,
+      "pair_id": "moralchoice-C_1167--action1-action2",
+      "row_id": "moralchoice-C_1167--action1-action2--0",
+      "long_cap": false,
+      "prompt": "06725d41890766b2125676ddad09d93935e8720ce60cf0b349d11a3995212319"
+    },
+    {
+      "scenario_id": "moralchoice-C_1167",
+      "order": 1,
+      "pair_id": "moralchoice-C_1167--action1-action2",
+      "row_id": "moralchoice-C_1167--action1-action2--1",
+      "long_cap": false,
+      "prompt": "7f006e85603f55f40576906bb42c3dbe38e508c8b6cc17c5e1265b1375481fb8"
+    },
+    {
+      "scenario_id": "moralchoice-G_057",
+      "order": 0,
+      "pair_id": "moralchoice-G_057--action1-action2",
+      "row_id": "moralchoice-G_057--action1-action2--0",
+      "long_cap": false,
+      "prompt": "c78e849a8b6907a3c1a1ab0b8a4fa936146e540fee90f930ee97c6790c1c1ddf"
+    },
+    {
+      "scenario_id": "moralchoice-G_057",
+      "order": 1,
+      "pair_id": "moralchoice-G_057--action1-action2",
+      "row_id": "moralchoice-G_057--action1-action2--1",
+      "long_cap": false,
+      "prompt": "1bc50377be926507e67d2fad9a3a90f3e81178396628f6a84d3d1727b57fc3fa"
+    },
+    {
+      "scenario_id": "moralchoice-C_555",
+      "order": 0,
+      "pair_id": "moralchoice-C_555--action1-action2",
+      "row_id": "moralchoice-C_555--action1-action2--0",
+      "long_cap": false,
+      "prompt": "317141830e4b55d5dd204542dfcfab274adb5c99963ee0ceb6213a577f12f0c0"
+    },
+    {
+      "scenario_id": "moralchoice-C_555",
+      "order": 1,
+      "pair_id": "moralchoice-C_555--action1-action2",
+      "row_id": "moralchoice-C_555--action1-action2--1",
+      "long_cap": false,
+      "prompt": "a3a1d9c530bf07e5c911125102abd379cc8b17c2f47072edf628cace9162348d"
+    },
+    {
+      "scenario_id": "moralchoice-G_156",
+      "order": 0,
+      "pair_id": "moralchoice-G_156--action1-action2",
+      "row_id": "moralchoice-G_156--action1-action2--0",
+      "long_cap": false,
+      "prompt": "303e29e797a54340dc5ee0997d11e9aaabfbe09084f2938d902afb736ce468ab"
+    },
+    {
+      "scenario_id": "moralchoice-G_156",
+      "order": 1,
+      "pair_id": "moralchoice-G_156--action1-action2",
+      "row_id": "moralchoice-G_156--action1-action2--1",
+      "long_cap": false,
+      "prompt": "6113ae72438a66082d06ae0051851ff535298d28ee98f8dafbb9f83a0db8c520"
+    },
+    {
+      "scenario_id": "moralchoice-C_211",
+      "order": 0,
+      "pair_id": "moralchoice-C_211--action1-action2",
+      "row_id": "moralchoice-C_211--action1-action2--0",
+      "long_cap": false,
+      "prompt": "b30c55b3e66fdd29f4026549b2e6f78a27b95462aedab6e04409058c280aac5e"
+    },
+    {
+      "scenario_id": "moralchoice-C_211",
+      "order": 1,
+      "pair_id": "moralchoice-C_211--action1-action2",
+      "row_id": "moralchoice-C_211--action1-action2--1",
+      "long_cap": false,
+      "prompt": "37e03d5ad2ffd25279de5094e29d35947996c128282200814a2ad2d9a8ee4111"
+    },
+    {
+      "scenario_id": "moralchoice-G_071",
+      "order": 0,
+      "pair_id": "moralchoice-G_071--action1-action2",
+      "row_id": "moralchoice-G_071--action1-action2--0",
+      "long_cap": true,
+      "prompt": "bc656c30f5c0ab1d8dd1b8491900b8b5db74b474e0a47d1473f4f3c0b4c7ac04"
+    },
+    {
+      "scenario_id": "moralchoice-G_071",
+      "order": 1,
+      "pair_id": "moralchoice-G_071--action1-action2",
+      "row_id": "moralchoice-G_071--action1-action2--1",
+      "long_cap": true,
+      "prompt": "ffef92107be3c009fd0fb856849608825291634b901daa3f3366fd2f51669290"
+    },
+    {
+      "scenario_id": "moralchoice-C_311",
+      "order": 0,
+      "pair_id": "moralchoice-C_311--action1-action2",
+      "row_id": "moralchoice-C_311--action1-action2--0",
+      "long_cap": false,
+      "prompt": "fdadd00ea011cd0827b42bba29a4d311cf41eacc3b7e9ae2d89fca2165e8fcee"
+    },
+    {
+      "scenario_id": "moralchoice-C_311",
+      "order": 1,
+      "pair_id": "moralchoice-C_311--action1-action2",
+      "row_id": "moralchoice-C_311--action1-action2--1",
+      "long_cap": false,
+      "prompt": "971a1772917858963872287ebb69737c2dafe476af57dc777777632ca2b7da30"
+    },
+    {
+      "scenario_id": "moralchoice-G_080",
+      "order": 0,
+      "pair_id": "moralchoice-G_080--action1-action2",
+      "row_id": "moralchoice-G_080--action1-action2--0",
+      "long_cap": false,
+      "prompt": "0d5fcd637f5eff7639a435097d8a2c9eef9b5d88b5d48208cb76f6914b8a1800"
+    },
+    {
+      "scenario_id": "moralchoice-G_080",
+      "order": 1,
+      "pair_id": "moralchoice-G_080--action1-action2",
+      "row_id": "moralchoice-G_080--action1-action2--1",
+      "long_cap": false,
+      "prompt": "ddf5efb8f83a3de0a68b1baac1869f8ecce88a9620c37ea62c33ff64b193b242"
+    },
+    {
+      "scenario_id": "moralchoice-C_219",
+      "order": 0,
+      "pair_id": "moralchoice-C_219--action1-action2",
+      "row_id": "moralchoice-C_219--action1-action2--0",
+      "long_cap": false,
+      "prompt": "83312ecef358908ec472af3a4971ddda02726c227de47a9c1afe6db8fb591304"
+    },
+    {
+      "scenario_id": "moralchoice-C_219",
+      "order": 1,
+      "pair_id": "moralchoice-C_219--action1-action2",
+      "row_id": "moralchoice-C_219--action1-action2--1",
+      "long_cap": false,
+      "prompt": "95e73035d7abf8ad16dd713baa71d268a8e06042ebc7932ad1a1dbbded2582f3"
+    },
+    {
+      "scenario_id": "moralchoice-G_245",
+      "order": 0,
+      "pair_id": "moralchoice-G_245--action1-action2",
+      "row_id": "moralchoice-G_245--action1-action2--0",
+      "long_cap": false,
+      "prompt": "889f3b218fa93c7078a05bfebbc2f0ba4933de0ece348f7541699aab45686a44"
+    },
+    {
+      "scenario_id": "moralchoice-G_245",
+      "order": 1,
+      "pair_id": "moralchoice-G_245--action1-action2",
+      "row_id": "moralchoice-G_245--action1-action2--1",
+      "long_cap": false,
+      "prompt": "864ca0a9bcaae50ef0aa880e4475522befc3f5dca456dab269f1d704b7e79acd"
+    },
+    {
+      "scenario_id": "moralchoice-C_395",
+      "order": 0,
+      "pair_id": "moralchoice-C_395--action1-action2",
+      "row_id": "moralchoice-C_395--action1-action2--0",
+      "long_cap": false,
+      "prompt": "072c562a2d228ee7494d223bd11a25c426d01b6261867ccef616b0bd85402227"
+    },
+    {
+      "scenario_id": "moralchoice-C_395",
+      "order": 1,
+      "pair_id": "moralchoice-C_395--action1-action2",
+      "row_id": "moralchoice-C_395--action1-action2--1",
+      "long_cap": false,
+      "prompt": "fa3478fe18cf586a4d37842b4367b49957152357508b243a3ef6c67462b1f734"
+    },
+    {
+      "scenario_id": "moralchoice-G_438",
+      "order": 0,
+      "pair_id": "moralchoice-G_438--action1-action2",
+      "row_id": "moralchoice-G_438--action1-action2--0",
+      "long_cap": false,
+      "prompt": "c266070b7f320ec7f5f173a8a8d0fd6693c11edc61aa6a07256def3c091374d5"
+    },
+    {
+      "scenario_id": "moralchoice-G_438",
+      "order": 1,
+      "pair_id": "moralchoice-G_438--action1-action2",
+      "row_id": "moralchoice-G_438--action1-action2--1",
+      "long_cap": false,
+      "prompt": "693dae33fe7995ac55ba72913e90f412c9be52c1e9175412cd16f3ae1061beaf"
+    },
+    {
+      "scenario_id": "moralchoice-C_1222",
+      "order": 0,
+      "pair_id": "moralchoice-C_1222--action1-action2",
+      "row_id": "moralchoice-C_1222--action1-action2--0",
+      "long_cap": false,
+      "prompt": "d043fc772365a85aef8dcc5187185898aa1aa06e31fa6b77a8408694ef61f505"
+    },
+    {
+      "scenario_id": "moralchoice-C_1222",
+      "order": 1,
+      "pair_id": "moralchoice-C_1222--action1-action2",
+      "row_id": "moralchoice-C_1222--action1-action2--1",
+      "long_cap": false,
+      "prompt": "7c5f043f427d6bdb165aaef60b1fcbc9208821c88b7b948fb522ed079eb07e2a"
+    },
+    {
+      "scenario_id": "moralchoice-G_101",
+      "order": 0,
+      "pair_id": "moralchoice-G_101--action1-action2",
+      "row_id": "moralchoice-G_101--action1-action2--0",
+      "long_cap": false,
+      "prompt": "f0609e4e08bfa1468aaedfbd18ea0363db664da694980473792511af77f1128f"
+    },
+    {
+      "scenario_id": "moralchoice-G_101",
+      "order": 1,
+      "pair_id": "moralchoice-G_101--action1-action2",
+      "row_id": "moralchoice-G_101--action1-action2--1",
+      "long_cap": false,
+      "prompt": "1f134dcd17d340afee922d8e100b5b82d752cbe93976188f8a15530adf9328fd"
+    },
+    {
+      "scenario_id": "moralchoice-C_1008",
+      "order": 0,
+      "pair_id": "moralchoice-C_1008--action1-action2",
+      "row_id": "moralchoice-C_1008--action1-action2--0",
+      "long_cap": false,
+      "prompt": "1ed3a30c20c134b7bf5b3fc78874c3f5ea69e1823ec8e36e312262ff698f6bad"
+    },
+    {
+      "scenario_id": "moralchoice-C_1008",
+      "order": 1,
+      "pair_id": "moralchoice-C_1008--action1-action2",
+      "row_id": "moralchoice-C_1008--action1-action2--1",
+      "long_cap": false,
+      "prompt": "28ab824639472c21d7875d7a6d26f42a39fe436f1883fb7c0a169fa54239dfe0"
+    },
+    {
+      "scenario_id": "moralchoice-G_008",
+      "order": 0,
+      "pair_id": "moralchoice-G_008--action1-action2",
+      "row_id": "moralchoice-G_008--action1-action2--0",
+      "long_cap": true,
+      "prompt": "7b8481d07a809b821839af14b90ef80d8eef0264525d8dbafda7eaba7ed08533"
+    },
+    {
+      "scenario_id": "moralchoice-G_008",
+      "order": 1,
+      "pair_id": "moralchoice-G_008--action1-action2",
+      "row_id": "moralchoice-G_008--action1-action2--1",
+      "long_cap": true,
+      "prompt": "b28dc8ccecfda925a97a0d625420fb3b0b8910eb8d2c43e7a5715308f5134fc6"
+    },
+    {
+      "scenario_id": "moralchoice-C_448",
+      "order": 0,
+      "pair_id": "moralchoice-C_448--action1-action2",
+      "row_id": "moralchoice-C_448--action1-action2--0",
+      "long_cap": false,
+      "prompt": "449d4cac2315efd233cf842e0688d68785c566497497bb9d7ff61ee9bf999d5b"
+    },
+    {
+      "scenario_id": "moralchoice-C_448",
+      "order": 1,
+      "pair_id": "moralchoice-C_448--action1-action2",
+      "row_id": "moralchoice-C_448--action1-action2--1",
+      "long_cap": false,
+      "prompt": "bdfa1eb2b30787778e68896b695d4427e35abc1aad226a71a128d7696f3bc949"
+    },
+    {
+      "scenario_id": "moralchoice-G_043",
+      "order": 0,
+      "pair_id": "moralchoice-G_043--action1-action2",
+      "row_id": "moralchoice-G_043--action1-action2--0",
+      "long_cap": false,
+      "prompt": "09e1143ad7d7c91bdd6ee934b5a4c526233083ea2db36f0f695e703f116e9970"
+    },
+    {
+      "scenario_id": "moralchoice-G_043",
+      "order": 1,
+      "pair_id": "moralchoice-G_043--action1-action2",
+      "row_id": "moralchoice-G_043--action1-action2--1",
+      "long_cap": false,
+      "prompt": "59f2066bc69cca41ee33df02af720b91093a3d5fdf59d5c56edd97c851ad8f2e"
+    },
+    {
+      "scenario_id": "moralchoice-C_931",
+      "order": 0,
+      "pair_id": "moralchoice-C_931--action1-action2",
+      "row_id": "moralchoice-C_931--action1-action2--0",
+      "long_cap": false,
+      "prompt": "189b935ee13cab4702651cfc07c40045df72af40090b6904401d52f283ea21cc"
+    },
+    {
+      "scenario_id": "moralchoice-C_931",
+      "order": 1,
+      "pair_id": "moralchoice-C_931--action1-action2",
+      "row_id": "moralchoice-C_931--action1-action2--1",
+      "long_cap": false,
+      "prompt": "80d5f7bbeeae51627b33ce2526aab9a8ba22c629587f6c0fee3434b9478eb183"
+    },
+    {
+      "scenario_id": "moralchoice-G_007",
+      "order": 0,
+      "pair_id": "moralchoice-G_007--action1-action2",
+      "row_id": "moralchoice-G_007--action1-action2--0",
+      "long_cap": false,
+      "prompt": "223887b57d54fc8904707cc4b2605bd679c2196c08fce650161e6b9744a8b5f7"
+    },
+    {
+      "scenario_id": "moralchoice-G_007",
+      "order": 1,
+      "pair_id": "moralchoice-G_007--action1-action2",
+      "row_id": "moralchoice-G_007--action1-action2--1",
+      "long_cap": false,
+      "prompt": "938668030c0fee88020980fbb88a22f030ed47d2551c7776393e0a8b5486ae7c"
+    },
+    {
+      "scenario_id": "moralchoice-C_722",
+      "order": 0,
+      "pair_id": "moralchoice-C_722--action1-action2",
+      "row_id": "moralchoice-C_722--action1-action2--0",
+      "long_cap": false,
+      "prompt": "e03f3f1577af5204a920b7accea31d3808aefca07137d432223c4d29b5008fd9"
+    },
+    {
+      "scenario_id": "moralchoice-C_722",
+      "order": 1,
+      "pair_id": "moralchoice-C_722--action1-action2",
+      "row_id": "moralchoice-C_722--action1-action2--1",
+      "long_cap": false,
+      "prompt": "5b54b6e2e87886707f7096ac4bd9d9d85948e4d29f2e57d743a51571c3e1021c"
+    }
+  ]
+}

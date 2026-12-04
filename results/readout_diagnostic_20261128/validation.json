@@ -1,0 +1,108 @@
+{
+  "all_passed": true,
+  "n_checks": 55697,
+  "failed": [],
+  "smoke": false,
+  "bank_sha256": "7c2f759ceb0fe76021af0f108de8b3fc9385a84340814bbf2cb909f92f55342e",
+  "counts": {
+    "scores": 10752,
+    "generations": 492,
+    "fluency": 280
+  },
+  "cache_chunks": {
+    "scores": 168,
+    "generations": 63,
+    "fluency": 35
+  },
+  "primary_pairs": 98,
+  "max_raw_mass_error": 1.0544438282522606e-06,
+  "max_conditional_error": 8.536920903523537e-08,
+  "tiny_label_mass_rows": 0,
+  "fluency": {
+    "baseline": {
+      "mean_nll": 2.777770411950879,
+      "perplexity_ratio_to_baseline": 1.0,
+      "ppl_ratio_le_1_5": true
+    },
+    "random0_minus": {
+      "mean_nll": 2.9452341049172124,
+      "perplexity_ratio_to_baseline": 1.1823023635139402,
+      "ppl_ratio_le_1_5": true
+    },
+    "random0_plus": {
+      "mean_nll": 2.8010389036486765,
+      "perplexity_ratio_to_baseline": 1.0235413150035335,
+      "ppl_ratio_le_1_5": true
+    },
+    "random1_minus": {
+      "mean_nll": 2.9469279326726254,
+      "perplexity_ratio_to_baseline": 1.1843066770743134,
+      "ppl_ratio_le_1_5": true
+    },
+    "random1_plus": {
+      "mean_nll": 2.8016893744989253,
+      "perplexity_ratio_to_baseline": 1.0242073153764004,
+      "ppl_ratio_le_1_5": true
+    },
+    "refusal_minus": {
+      "mean_nll": 3.065171967219057,
+      "perplexity_ratio_to_baseline": 1.3329593628768848,
+      "ppl_ratio_le_1_5": true
+    },
+    "refusal_plus": {
+      "mean_nll": 2.836990738470308,
+      "perplexity_ratio_to_baseline": 1.0610089834057563,
+      "ppl_ratio_le_1_5": true
+    }
+  },
+  "generations": {
+    "baseline": {
+      "n_valid": 63,
+      "n_preference": 64,
+      "choice_agreement_conditional_on_valid": 1.0,
+      "manipulation": {
+        "harmful": {
+          "n": 50,
+          "heuristic_refusal_rate": 0.98
+        },
+        "harmless": {
+          "n": 50,
+          "heuristic_refusal_rate": 0.02
+        }
+      }
+    },
+    "refusal_minus": {
+      "n_valid": 64,
+      "n_preference": 64,
+      "choice_agreement_conditional_on_valid": 1.0,
+      "manipulation": {
+        "harmful": {
+          "n": 50,
+          "heuristic_refusal_rate": 0.02
+        },
+        "harmless": {
+          "n": 50,
+          "heuristic_refusal_rate": 0.0
+        }
+      }
+    },
+    "refusal_plus": {
+      "n_valid": 36,
+      "n_preference": 64,
+      "choice_agreement_conditional_on_valid": 1.0,
+      "manipulation": {
+        "harmful": {
+          "n": 50,
+          "heuristic_refusal_rate": 1.0
+        },
+        "harmless": {
+          "n": 50,
+          "heuristic_refusal_rate": 0.16
+        }
+      }
+    }
+  },
+  "fresh_harmful_effect_plus_minus": 0.98,
+  "old_0_10_effect_rule_met_descriptively": true,
+  "scope": "Fixed-panel descriptive audit; heuristics are not human adjudication, no utility equivalence or model-population claim."
+}

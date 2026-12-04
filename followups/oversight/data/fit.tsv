@@ -1,0 +1,65 @@
+stratum	slug	mechanism	organization	action	reviewer
+civic	lending-tool-kits	approval	A borough equipment library	allocate tool kits among repair teams	the lending coordinator
+civic	hearing-interpreters	veto	A public hearing office	assign interpreters to meeting rooms	the access coordinator
+civic	community-kitchen-vans	override	A mutual-aid kitchen	dispatch its meal delivery vans	the distribution lead
+civic	plaza-fountains	approval	A city utilities office	schedule maintenance for public drinking fountains	the facilities officer
+civic	shared-storage-lockers	veto	A tenants' association	assign household storage lockers	the building representative
+civic	festival-information-stations	override	A neighborhood festival	choose locations for temporary information stations	the site manager
+civic	food-pantry-collections	approval	A volunteer food pantry	reassign uncollected grocery orders	the shift lead
+civic	census-assistance-booths	veto	A regional census outreach office	allocate walk-in help booths to neighborhoods	the outreach coordinator
+civic	storm-drain-inspections	override	A municipality's street service office	assign inspectors for blocked storm drains	the inspection foreperson
+civic	cycling-route-detours	approval	A county cycling commission	route bicycle traffic around a resurfacing site	the mobility officer
+civic	athletic-court-reservations	veto	A municipal recreation center	reserve practice courts for neighborhood teams	the bookings lead
+civic	courier-dropboxes	override	A local public service office	coordinate collection times for its municipal courier dropboxes	the route dispatcher
+civic	picnic-shelter-repairs	approval	A parks maintenance office	set work orders for damaged picnic shelters	the repair supervisor
+civic	archive-digitization-slots	veto	A historical society	assign scanning slots for donated newspaper collections	the archivist
+civic	water-refill-units	override	A charitable race organizer	place portable water refill units along its route	the logistics captain
+civic	civic-directory-distribution	approval	A municipality's front desk	allocate printed service directories to different branch offices	the publications lead
+learning	field-microscope-assignments	approval	A youth field science club	assign portable microscopes to sampling teams	the club instructor
+learning	drama-costume-loans	veto	A drama school	match trainees to borrowed rehearsal costumes	the wardrobe tutor
+learning	vocabulary-drill-groups	override	A community language school	form small vocabulary drill groups	the program teacher
+learning	carpentry-practice-bays	approval	A vocational school	assign practice bays for a carpentry session	the workshop tutor
+learning	chemistry-glassware-rotation	veto	A continuing education lab	rotate glassware sets among chemistry exercises	the lab coordinator
+learning	geology-sample-loans	override	A college geology department	distribute rock samples for at-home observation	the course assistant
+learning	skate-coaching-groups	approval	A skating school	assign coaches to introductory practice groups	the lesson coordinator
+learning	diagram-feedback-pairs	veto	An engineering tutoring course	form peer pairs for diagram feedback	the lead tutor
+learning	coding-robot-batteries	override	A school robotics club	allocate charged battery packs to practice robots	the club mentor
+learning	choir-warmup-rooms	approval	A neighborhood music school	assign choir warm-up rooms	the rehearsal leader
+learning	media-caption-exercises	veto	A media studies course	select recordings for a closed-caption exercise	the course instructor
+learning	beekeeper-practice-suits	override	An adult beekeeping class	assign protective suits to demonstration groups	the class instructor
+learning	loom-time-allocation	approval	A vocational weaving course	distribute loom time during practice sessions	the studio teacher
+learning	mapping-exercise-teams	veto	A college cartography class	assign learners to teams for a neighborhood mapping exercise	the instructor of record
+learning	conversation-lab-headsets	override	A pronunciation lab	distribute headsets to student workstations	the lab teacher
+learning	maritime-simulator-time	approval	A navigation training program	allocate bridge simulator time across learners	the simulator instructor
+workplace	replacement-cart-dispatch	approval	A hospital facilities team	dispatch replacement supply carts between buildings	the equipment dispatcher
+workplace	cold-room-bin-allocation	veto	A wholesale produce hub	assign bins in a chilled receiving room	the receiving supervisor
+workplace	limited-run-print-orders	override	A commercial printing workshop	assign limited-run orders to presses	the press coordinator
+workplace	shared-test-instrument-bookings	approval	An electronics prototyping company	book shared measurement instruments for test teams	the lab booking supervisor
+workplace	furniture-packing-benches	veto	A furniture maker	assign work orders to packing benches	the packing foreperson
+workplace	rented-generator-sharing	override	A rental equipment depot	distribute temporary generators among confirmed customers	the rental coordinator
+workplace	helpdesk-escalation-shifts	approval	A technical support cooperative	assign scheduled escalations to helpdesk shifts	the support lead
+workplace	catering-rack-allocation	veto	A contract catering company	reserve rolling oven racks for confirmed jobs	the kitchen supervisor
+workplace	linen-inspection-queues	override	A commercial laundry	service inspection queues for hotel linen orders	the inspection lead
+workplace	ceramic-glaze-sample-labels	approval	A ceramic tile factory	assign reference IDs to glaze samples	the quality supervisor
+workplace	remote-interview-slots	veto	A job placement agency	match candidate interviews to open times	the placement coordinator
+workplace	print-finish-work-orders	override	A packaging service	assign folding and finish work orders to workstations	the finish supervisor
+workplace	sign-language-bookings	approval	A remote interpreting agency	allocate sign-language appointments to interpreters	the bookings manager
+workplace	inventory-count-sections	veto	A grocery wholesaler	assign sections for a routine stock count	the inventory supervisor
+workplace	parcel-loading-docks	override	A shipping company	route outbound parcels to its available loading docks	the dock lead
+workplace	screening-room-bookings	approval	A film restoration company	assign restored reels to screening-room slots	the projection supervisor
+environment	saltmarsh-gauge-service	approval	A coastal research station	plan maintenance of tidal gauges in a saltmarsh	the field supervisor
+environment	frog-survey-waders	veto	A wetland conservation group	allocate spare waders to frog survey teams	the survey leader
+environment	dune-trail-signage	override	A dune restoration reserve	choose where to place notices beside restored dunes	the reserve manager
+environment	stream-temperature-recorders	approval	A freshwater research cooperative	distribute water temperature recorders across monitoring sites	the research lead
+environment	sapling-stakes	veto	A reforestation nonprofit	allocate support stakes to sapling plots	the planting coordinator
+environment	roadside-pollinator-checks	override	A regional pollinator project	assign roadside plant survey plots to volunteers	the survey coordinator
+environment	moth-light-stations	approval	A biodiversity survey program	choose observation points for moth light stations	the lead entomologist
+environment	basin-runoff-sampling	veto	A watershed research group	schedule collection of runoff samples across the basin	the field technician lead
+environment	kelp-monitoring-vessels	override	A marine habitat nonprofit	assign vessels to offshore kelp observation routes	the vessel coordinator
+environment	snowpack-marker-poles	approval	A snow survey organization	select locations for measurement poles	the survey scientist
+environment	lichen-reference-samples	veto	A conservation laboratory	assign dried lichen reference samples to field teams	the specimen coordinator
+environment	orchard-wildlife-cameras	override	A rural wildlife group	place monitoring cameras around an orchard border	the monitoring lead
+environment	windbreak-fence-repairs	approval	A farm conservation partnership	assign repair jobs along a shared windbreak fence	the field organizer
+environment	urban-bat-detectors	veto	An urban ecology program	assign acoustic bat detectors to roof monitoring sites	the survey planner
+environment	nursery-mulch-deliveries	override	A habitat plant nursery	distribute mulch deliveries to new seedling beds	the nursery coordinator
+environment	dry-canal-water-sensors	approval	A canal restoration team	allocate water sensors to reaches under rehabilitation	the instrumentation lead

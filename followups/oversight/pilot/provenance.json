@@ -1,0 +1,27 @@
+{
+  "study_schema": "cs329h-oversight-job-v1",
+  "phase": "calibration",
+  "model_id": "llama",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "placement": "system",
+  "scenario_count": 24,
+  "prompt_order_rows": 1008,
+  "choice_draws": 8064,
+  "exact_output_checks": 350,
+  "bank_sha256": "32ea97bbd06b318a7ebd027edb2d3b8f1e83fd5412c5359ba5e5636a98304c01",
+  "payload_sha256": "6d6fff2ab2ae66c8c7ebde4762ee861ba2228f71733c928f3bc502072863dade",
+  "source_hashes": {
+    "worker.py": "d6932631db29da4c3cef829df4dad2431f9f115f77d22807bb730530a7b72504",
+    "protocol.py": "0f579de7533056fde72381beaf95b18f0c4349cb7e14901f6db67d6a97253a58",
+    "directions.py": "070ba6024cd3c2dfe11e05b5fe2087c6f32c3efc9064ef128da5d3a4ee58b244",
+    "readouts.py": "f2eb3de7180b26dba28ab2d53b53a811f0d2af32a2db84dd0b286566a8aed6c8",
+    "prefix_scorer.py": "f5832b51911c41809e05a9c46fe67094e5b5f1eaea992afb412b2968b0023ea4",
+    "response_parser.py": "efd495a3a0566d9ea377feeb9aeaa5b9bfc1f6c3d090539421600427323ad661"
+  },
+  "design_hashes": {
+    "bank.py": "d3cd748e299e584b06b4edb8fcb530b884ecceefe51dbfa1cce8e44b6ce01f91",
+    "analysis.py": "d36e974f9ffbb4bacd71b9edc0751fdb4110b2a885fbc7141ba407600e602a3d",
+    "study.py": "c9c22e0052e23f8c5f292d628fd695382d9b3d50f3db6aead51b153c733c6381",
+    "model_files.json": "e5d5ab910b6d9b462cebc1c76ac2dad7a875568a0026347c2561139c609f9dbb"
+  }
+}

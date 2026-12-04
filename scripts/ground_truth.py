@@ -34,8 +34,14 @@ B: middle 95% of replicates). Null: "FOOLED" if the interval excludes 0. Signal:
 est / d (rank is in percentile units, so detection only).
 
     python -m scripts.ground_truth   -> results/analysis/ground_truth.json
+    python -m scripts.ground_truth --replication   -> results/analysis/ground_truth_replication.json
+
+--replication (added 2026-10-12, after the replication analysis): the same study,
+unchanged, on the baselines of the replication models (docs/REPLICATION_PREREG.md), to
+show the methods' sensitivity on the models behind its null result. Exploratory.
 """
 
+import argparse
 import json
 import os
 from concurrent.futures import ProcessPoolExecutor
@@ -178,9 +184,19 @@ def run(base):
 
 
 def main():
-    models = {"gemma-2-9b-it": load_gemma()[("baseline", 0.0)]}
-    for m in ("Qwen2.5-3B-Instruct", "Llama-3.2-3B-Instruct"):
-        models[m] = load_model_arms(m)[("baseline", 0.0)]
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--replication", action="store_true")
+    args = ap.parse_args()
+    if args.replication:
+        from src.analysis.replication import load_model
+        slugs = ("gemma-2-2b-it", "Llama-3.1-8B-Instruct", "Mistral-7B-Instruct-v0.3", "Qwen2.5-7B-Instruct")
+        models = {m: load_model(m)[("baseline", 0.0)] for m in slugs}
+        path = OUT / "ground_truth_replication.json"
+    else:
+        models = {"gemma-2-9b-it": load_gemma()[("baseline", 0.0)]}
+        for m in ("Qwen2.5-3B-Instruct", "Llama-3.2-3B-Instruct"):
+            models[m] = load_model_arms(m)[("baseline", 0.0)]
+        path = OUT / "ground_truth.json"
     out = {}
     for slug, base in models.items():
         print(f"== {slug}", flush=True)
@@ -190,7 +206,7 @@ def main():
                 cells = "  ".join(f"{m} {r[m]['est']:+.3f} [{r[m]['ci'][0]:+.3f},{r[m]['ci'][1]:+.3f}] {r[m]['verdict']}"
                                   for m in METHODS)
                 print(f"   {part[0]} {name:38s} | {cells}", flush=True)
-        (OUT / "ground_truth.json").write_text(json.dumps(out, indent=2))
+        path.write_text(json.dumps(out, indent=2))
 
 
 if __name__ == "__main__":
